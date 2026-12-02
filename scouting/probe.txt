@@ -1,0 +1,12 @@
+run=46930958013 date=2026-12-02T17:02:45Z
+vod_http=200 bytes=221140
+<title>🦩EL FINAL DE GTA 6?🦩BEST ENDING🦩92%🦩110H+🦩ATRACOS MASIVOS🦩 - Rubius on Twitch
+https://gql.twitch.tv/gql -> 400 146.75.94.214
+https://usher.ttvnw.net/api/video/hls/2946312362.m3u8 -> 403 52.85.132.52
+https://www.googleapis.com -> 404 172.217.113.4
+https://oauth2.googleapis.com -> 404 142.251.2.95
+https://huggingface.co -> 200 52.85.132.54
+/home/runner/work/_temp/64367997-d4e4-43a8-92da-e39bfc698dbc.sh: line 9: ffmpeg: command not found
+/dev/root       145G   58G   87G  41% /
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       944Mi        14Gi        44Mi       1.0Gi        14Gi
