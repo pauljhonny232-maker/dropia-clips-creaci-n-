@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.78,0:00:01.04,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}A{\r} ver, un poquito de\Nchampanada,
+Dialogue: 0,0:00:01.04,0:00:01.30,Sub,,0,0,0,{\pos(720,1144)}A {\c&H00FC84C0&\fscx108\fscy108}ver,{\r} un poquito de\Nchampanada,
+Dialogue: 0,0:00:01.30,0:00:01.30,Sub,,0,0,0,{\pos(720,1144)}A ver, {\c&H00FC84C0&\fscx108\fscy108}un{\r} poquito de\Nchampanada,
+Dialogue: 0,0:00:01.30,0:00:01.42,Sub,,0,0,0,{\pos(720,1144)}A ver, un {\c&H00FC84C0&\fscx108\fscy108}poquito{\r} de\Nchampanada,
+Dialogue: 0,0:00:01.42,0:00:01.60,Sub,,0,0,0,{\pos(720,1144)}A ver, un poquito {\c&H00FC84C0&\fscx108\fscy108}de{\r}\Nchampanada,
+Dialogue: 0,0:00:01.60,0:00:02.06,Sub,,0,0,0,{\pos(720,1144)}A ver, un poquito de\N{\c&H00FC84C0&\fscx108\fscy108}champanada,{\r}
+Dialogue: 0,0:00:02.06,0:00:03.44,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Lucía.{\r} A ver, antes de\Nllegar...
+Dialogue: 0,0:00:03.44,0:00:03.92,Sub,,0,0,0,{\pos(720,1144)}Lucía. {\c&H00FC84C0&\fscx108\fscy108}A{\r} ver, antes de\Nllegar...
+Dialogue: 0,0:00:03.92,0:00:04.20,Sub,,0,0,0,{\pos(720,1144)}Lucía. A {\c&H00FC84C0&\fscx108\fscy108}ver,{\r} antes de\Nllegar...
+Dialogue: 0,0:00:04.20,0:00:04.56,Sub,,0,0,0,{\pos(720,1144)}Lucía. A ver, {\c&H00FC84C0&\fscx108\fscy108}antes{\r} de\Nllegar...
+Dialogue: 0,0:00:04.56,0:00:04.70,Sub,,0,0,0,{\pos(720,1144)}Lucía. A ver, antes {\c&H00FC84C0&\fscx108\fscy108}de{\r}\Nllegar...
+Dialogue: 0,0:00:04.70,0:00:08.16,Sub,,0,0,0,{\pos(720,1144)}Lucía. A ver, antes de\N{\c&H00FC84C0&\fscx108\fscy108}llegar...{\r}
+Dialogue: 0,0:00:08.16,0:00:08.44,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Toma,{\r} Lucía, a sobre un\Npoco
+Dialogue: 0,0:00:08.44,0:00:08.66,Sub,,0,0,0,{\pos(720,1144)}Toma, {\c&H00FC84C0&\fscx108\fscy108}Lucía,{\r} a sobre un\Npoco
+Dialogue: 0,0:00:08.66,0:00:08.72,Sub,,0,0,0,{\pos(720,1144)}Toma, Lucía, {\c&H00FC84C0&\fscx108\fscy108}a{\r} sobre un\Npoco
+Dialogue: 0,0:00:08.72,0:00:08.86,Sub,,0,0,0,{\pos(720,1144)}Toma, Lucía, a {\c&H00FC84C0&\fscx108\fscy108}sobre{\r} un\Npoco
+Dialogue: 0,0:00:08.86,0:00:09.00,Sub,,0,0,0,{\pos(720,1144)}Toma, Lucía, a sobre {\c&H00FC84C0&\fscx108\fscy108}un{\r}\Npoco
+Dialogue: 0,0:00:09.00,0:00:09.14,Sub,,0,0,0,{\pos(720,1144)}Toma, Lucía, a sobre un\N{\c&H00FC84C0&\fscx108\fscy108}poco{\r}
+Dialogue: 0,0:00:09.14,0:00:12.86,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}quieres?{\r} Mira, qué\Nvistas.
+Dialogue: 0,0:00:12.86,0:00:17.20,Sub,,0,0,0,{\pos(720,1144)}quieres? {\c&H00FC84C0&\fscx108\fscy108}Mira,{\r} qué\Nvistas.
+Dialogue: 0,0:00:17.20,0:00:17.30,Sub,,0,0,0,{\pos(720,1144)}quieres? Mira, {\c&H00FC84C0&\fscx108\fscy108}qué{\r}\Nvistas.
+Dialogue: 0,0:00:17.30,0:00:17.84,Sub,,0,0,0,{\pos(720,1144)}quieres? Mira, qué\N{\c&H00FC84C0&\fscx108\fscy108}vistas.{\r}
+Dialogue: 0,0:00:17.84,0:00:19.54,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Oh!{\r} ¡Otra vez!
+Dialogue: 0,0:00:19.54,0:00:19.90,Sub,,0,0,0,{\pos(720,1144)}¡Oh! {\c&H00FC84C0&\fscx108\fscy108}¡Otra{\r} vez!
+Dialogue: 0,0:00:19.90,0:00:21.18,Sub,,0,0,0,{\pos(720,1144)}¡Oh! ¡Otra {\c&H00FC84C0&\fscx108\fscy108}vez!{\r}
+Dialogue: 0,0:00:21.18,0:00:21.44,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Otra{\r} vez!
+Dialogue: 0,0:00:21.44,0:00:25.40,Sub,,0,0,0,{\pos(720,1144)}¡Otra {\c&H00FC84C0&\fscx108\fscy108}vez!{\r}
+Dialogue: 0,0:00:25.40,0:00:25.88,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Espera,{\r} espera, espera.
+Dialogue: 0,0:00:25.88,0:00:26.44,Sub,,0,0,0,{\pos(720,1144)}Espera, {\c&H00FC84C0&\fscx108\fscy108}espera,{\r} espera.
+Dialogue: 0,0:00:26.44,0:00:28.20,Sub,,0,0,0,{\pos(720,1144)}Espera, espera, {\c&H00FC84C0&\fscx108\fscy108}espera.{\r}
+Dialogue: 0,0:00:28.20,0:00:31.37,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Cuidado!{\r}
+Dialogue: 0,0:00:31.37,0:00:32.01,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Vaya!{\r}
+Dialogue: 0,0:00:32.01,0:00:32.15,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Ella{\r} no sale de todo\Nbien.
+Dialogue: 0,0:00:32.15,0:00:32.29,Sub,,0,0,0,{\pos(720,1144)}Ella {\c&H00FC84C0&\fscx108\fscy108}no{\r} sale de todo\Nbien.
+Dialogue: 0,0:00:32.29,0:00:32.47,Sub,,0,0,0,{\pos(720,1144)}Ella no {\c&H00FC84C0&\fscx108\fscy108}sale{\r} de todo\Nbien.
+Dialogue: 0,0:00:32.47,0:00:32.59,Sub,,0,0,0,{\pos(720,1144)}Ella no sale {\c&H00FC84C0&\fscx108\fscy108}de{\r} todo\Nbien.
+Dialogue: 0,0:00:32.59,0:00:32.73,Sub,,0,0,0,{\pos(720,1144)}Ella no sale de {\c&H00FC84C0&\fscx108\fscy108}todo{\r}\Nbien.
+Dialogue: 0,0:00:32.73,0:00:37.73,Sub,,0,0,0,{\pos(720,1144)}Ella no sale de todo\N{\c&H00FC84C0&\fscx108\fscy108}bien.{\r}
+Dialogue: 0,0:00:37.73,0:00:39.81,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Cuidado!{\r}
+Dialogue: 0,0:00:39.81,0:00:40.19,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}creo{\r} que la otra es más\Nbonita,
+Dialogue: 0,0:00:40.19,0:00:40.31,Sub,,0,0,0,{\pos(720,1144)}creo {\c&H00FC84C0&\fscx108\fscy108}que{\r} la otra es más\Nbonita,
+Dialogue: 0,0:00:40.31,0:00:40.41,Sub,,0,0,0,{\pos(720,1144)}creo que {\c&H00FC84C0&\fscx108\fscy108}la{\r} otra es más\Nbonita,
+Dialogue: 0,0:00:40.41,0:00:40.55,Sub,,0,0,0,{\pos(720,1144)}creo que la {\c&H00FC84C0&\fscx108\fscy108}otra{\r} es más\Nbonita,
+Dialogue: 0,0:00:40.55,0:00:40.69,Sub,,0,0,0,{\pos(720,1144)}creo que la otra {\c&H00FC84C0&\fscx108\fscy108}es{\r} más\Nbonita,
+Dialogue: 0,0:00:40.69,0:00:40.85,Sub,,0,0,0,{\pos(720,1144)}creo que la otra es {\c&H00FC84C0&\fscx108\fscy108}más{\r}\Nbonita,
+Dialogue: 0,0:00:40.85,0:00:41.43,Sub,,0,0,0,{\pos(720,1144)}creo que la otra es más\N{\c&H00FC84C0&\fscx108\fscy108}bonita,{\r}
+Dialogue: 0,0:00:41.43,0:00:41.59,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}esta{\r} tiene demasiado\Nbrillo,
+Dialogue: 0,0:00:41.59,0:00:41.75,Sub,,0,0,0,{\pos(720,1144)}esta {\c&H00FC84C0&\fscx108\fscy108}tiene{\r} demasiado\Nbrillo,
+Dialogue: 0,0:00:41.75,0:00:42.03,Sub,,0,0,0,{\pos(720,1144)}esta tiene {\c&H00FC84C0&\fscx108\fscy108}demasiado{\r}\Nbrillo,
+Dialogue: 0,0:00:42.03,0:00:42.62,Sub,,0,0,0,{\pos(720,1144)}esta tiene demasiado\N{\c&H00FC84C0&\fscx108\fscy108}brillo,{\r}
+Dialogue: 0,0:00:42.62,0:00:43.50,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Nah!{\r}
+Dialogue: 0,0:00:43.50,0:00:43.95,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}mucha{\r} saturación,
+Dialogue: 0,0:00:43.95,0:00:46.46,Sub,,0,0,0,{\pos(720,1144)}mucha {\c&H00FC84C0&\fscx108\fscy108}saturación,{\r}
+Dialogue: 0,0:00:46.46,0:00:46.84,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}pero{\r} estamos ahí dale\Nque te pego.
+Dialogue: 0,0:00:46.84,0:00:47.06,Sub,,0,0,0,{\pos(720,1144)}pero {\c&H00FC84C0&\fscx108\fscy108}estamos{\r} ahí dale\Nque te pego.
+Dialogue: 0,0:00:47.06,0:00:47.32,Sub,,0,0,0,{\pos(720,1144)}pero estamos {\c&H00FC84C0&\fscx108\fscy108}ahí{\r} dale\Nque te pego.
+Dialogue: 0,0:00:47.32,0:00:47.44,Sub,,0,0,0,{\pos(720,1144)}pero estamos ahí {\c&H00FC84C0&\fscx108\fscy108}dale{\r}\Nque te pego.
+Dialogue: 0,0:00:47.44,0:00:47.60,Sub,,0,0,0,{\pos(720,1144)}pero estamos ahí dale\N{\c&H00FC84C0&\fscx108\fscy108}que{\r} te pego.
+Dialogue: 0,0:00:47.60,0:00:47.68,Sub,,0,0,0,{\pos(720,1144)}pero estamos ahí dale\Nque {\c&H00FC84C0&\fscx108\fscy108}te{\r} pego.
+Dialogue: 0,0:00:47.68,0:00:48.56,Sub,,0,0,0,{\pos(720,1144)}pero estamos ahí dale\Nque te {\c&H00FC84C0&\fscx108\fscy108}pego.{\r}
