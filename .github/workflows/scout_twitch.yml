@@ -1,0 +1,51 @@
+name: Scout Twitch VOD
+
+on:
+  workflow_dispatch:
+    inputs:
+      vod:
+        description: 'ID del VOD de Twitch'
+        required: true
+        default: '2946312362'
+      login:
+        description: 'Canal'
+        required: true
+        default: 'rubius'
+      top:
+        description: 'Número de picos'
+        required: true
+        default: '50'
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg jq zip
+          mkdir -p bin
+          curl -sSL -o /tmp/td.zip https://github.com/lay295/TwitchDownloader/releases/download/1.56.6/TwitchDownloaderCLI-1.56.6-Linux-x64.zip
+          unzip -q -o /tmp/td.zip -d bin
+          chmod +x bin/TwitchDownloaderCLI
+          bin/TwitchDownloaderCLI --version || true
+      - name: Scout chat and clips
+        run: python3 scripts/scout_twitch.py "${{ inputs.vod }}" --login "${{ inputs.login }}" --top "${{ inputs.top }}" --separacion 45 --saltar 300
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # El chat completo puede ser enorme: solo se versionan picos y metadatos.
+          rm -f scouting/${{ inputs.vod }}/chat.json
+          git add -f scouting/${{ inputs.vod }}
+          git commit -m "Scouting VOD ${{ inputs.vod }} (picos de chat y clips)" || true
+          git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"

@@ -3,6 +3,7 @@
 /*
 !.gitignore
 !.github/
+!scripts/
 !scouting/
 !app.py
 !chat_clips.py
