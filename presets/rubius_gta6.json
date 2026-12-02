@@ -16,9 +16,9 @@
   "subtitulos": {
     "split_y": 1076,
     "full_y": 1880,
-    "font": "Barlow Black",
+    "font": "Barlow Black Italic",
     "size": 114,
-    "color_rgb": "#8050F0",
+    "color_rgb": "#70D4FF",
     "outline": 16,
     "shadow": 6
   }

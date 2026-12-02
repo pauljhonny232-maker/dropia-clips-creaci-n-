@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generador de subtítulos virales Barlow con reborde negro (estilo referencia).
 
-- Barlow Black, mayúsculas, azul Rubius aproximado de la referencia (#8050F0).
+- Barlow Black Italic, mayúsculas, azul claro Rubius (#70D4FF).
 - Contorno negro grueso + sombra, centrado.
 - Pop de entrada por microfrase y resaltado de la palabra hablada.
 - Posición configurable: 1076 split-screen / 1880 pantalla completa (PlayRes 1440x2560).
@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 
 W, H = 1440, 2560
-AZUL = "&H00F05080"       # ASS &HAABBGGRR -> RGB #8050F0 (azul/violeta de referencia)
+AZUL = "&H00FFD470"       # ASS &HAABBGGRR -> RGB #70D4FF (azul claro Rubius)
 BLANCO = "&H00FFFFFF"
 NEGRO = "&H00000000"
 FONT = "Barlow Black"
@@ -58,7 +58,7 @@ def paginas(caps, juntar=900, max_chars=34, max_palabras=7):
 
 def generar(caps, y=1076, titulo=None, pop=True):
     estilo = (f"Style: Sub,{FONT},{TAM},{AZUL},{AZUL},{NEGRO},&H99000000,"
-              f"-1,0,0,0,100,100,0,0,1,{OUTLINE},{SHADOW},5,70,70,0,1")
+              f"-1,1,0,0,100,100,0,0,1,{OUTLINE},{SHADOW},5,70,70,0,1")
     lineas = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}",
         "WrapStyle: 0", "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
