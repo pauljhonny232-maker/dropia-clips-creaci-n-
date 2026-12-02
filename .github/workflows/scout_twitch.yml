@@ -42,17 +42,17 @@ jobs:
           bin/TwitchDownloaderCLI --version || true
       - name: Scout chat and clips
         run: |
-          mkdir -p scouting/${{ inputs.vod }}
+          mkdir -p scouting/${{ inputs.vod || '2946312362' }}
           set -o pipefail
-          python3 scripts/scout_twitch.py "${{ inputs.vod }}" --login "${{ inputs.login }}" --top "${{ inputs.top }}" --separacion 45 --saltar 300 2>&1 | tee scouting/${{ inputs.vod }}/run.log
+          python3 scripts/scout_twitch.py "${{ inputs.vod || '2946312362' }}" --login "${{ inputs.login || 'rubius' }}" --top "${{ inputs.top || '50' }}" --separacion 45 --saltar 300 2>&1 | tee scouting/${{ inputs.vod || '2946312362' }}/run.log
       - name: Save results
         if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           # El chat completo puede ser enorme: solo se versionan picos y metadatos.
-          rm -f scouting/${{ inputs.vod }}/chat.json
-          git add -f scouting/${{ inputs.vod }} || true
-          git commit -m "Scouting VOD ${{ inputs.vod }} (picos de chat y clips)" || true
+          rm -f scouting/${{ inputs.vod || '2946312362' }}/chat.json
+          git add -f scouting/${{ inputs.vod || '2946312362' }} || true
+          git commit -m "Scouting VOD ${{ inputs.vod || '2946312362' }} (picos de chat y clips)" || true
           git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
           git push origin "HEAD:${{ github.ref_name }}"
