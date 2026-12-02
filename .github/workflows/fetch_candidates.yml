@@ -41,8 +41,7 @@ jobs:
             echo 'MUTED_OR_SILENT_AUDIO'; exit 3
           fi
       - name: Commit source and loudness log
-        if: always()
-        run: |
+            run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -f ranges/${{ matrix.name }}.*
@@ -55,8 +54,6 @@ jobs:
   transcribe:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    needs: fetch
-    if: always()
     steps:
       - uses: actions/checkout@v4
         with: {ref: '${{ github.ref_name }}'}
