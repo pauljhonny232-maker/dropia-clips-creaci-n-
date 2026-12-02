@@ -1,0 +1,49 @@
+name: Probe VOD formats
+
+on:
+  push:
+    paths:
+      - '.github/workflows/probe_formats.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install yt-dlp and ffmpeg
+        run: pip install -q yt-dlp imageio-ffmpeg
+      - name: Probe formats and metadata
+        run: |
+          mkdir -p scouting/2946312362
+          {
+            python3 - <<'PY'
+          import imageio_ffmpeg
+          print('ffmpeg',imageio_ffmpeg.get_ffmpeg_exe())
+          PY
+            yt-dlp --no-warnings -F 'https://www.twitch.tv/videos/2946312362' || true
+            python3 - <<'PY'
+          import json,urllib.request
+          q='''query($id:ID!){video(id:$id){id title lengthSeconds createdAt viewCount game{displayName} owner{login displayName} seekPreviewsURL}}'''
+          req=urllib.request.Request('https://gql.twitch.tv/gql',data=json.dumps({'query':q,'variables':{'id':'2946312362'}}).encode(),headers={'Client-ID':'kimne78kx3ncx6brgo4mv6wki5h1ko','Content-Type':'application/json'})
+          print(urllib.request.urlopen(req,timeout=60).read().decode())
+          PY
+          } 2>&1 | tee scouting/2946312362/formats.log
+      - name: Save
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f scouting/2946312362/formats.log
+          git commit -m 'Probe VOD formats' || true
+          git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"
