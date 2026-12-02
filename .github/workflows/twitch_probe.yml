@@ -14,25 +14,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Probe Twitch public endpoints
+      - name: Probe endpoints
         run: |
-          set -x
-          curl -sS -o /tmp/vod.html -w 'vod_http=%{http_code} bytes=%{size_download}\n' https://www.twitch.tv/videos/2946312362
-          wc -c /tmp/vod.html
-          python3 - <<'PY'
-          import json, urllib.request
-          body=[{"operationName":"VideoCommentsByOffsetOrCursor","variables":{"videoID":"2946312362","contentOffsetSeconds":0},"extensions":{"persistedQuery":{"version":1,"sha256Hash":"b70a3591ff0f4e0313d126c6a1502d79a1c02baebb288227c582044aa76adf6a"}}}]
-          req=urllib.request.Request('https://gql.twitch.tv/gql',data=json.dumps(body).encode(),headers={'Client-Id':'kimne78kx3ncx6brgo4mv6wki5h1ko','Content-Type':'application/json'})
-          try:
-              data=urllib.request.urlopen(req,timeout=30).read()
-              print('gql bytes',len(data),data[:1000])
-          except Exception as e:
-              print('gql error',repr(e))
-          PY
-      - name: Publish probe result
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
+          mkdir -p scouting
+          {
+            echo "run=${{ github.run_id }} date=$(date -u +%FT%TZ)"
+            curl -sS -o /tmp/vod.html -w 'vod_http=%{http_code} bytes=%{size_download}\n' https://www.twitch.tv/videos/2946312362
+            grep -o '<title>[^<]*' /tmp/vod.html | head -1 || true
+            for u in https://gql.twitch.tv/gql https://usher.ttvnw.net/api/video/hls/2946312362.m3u8 https://www.googleapis.com https://oauth2.googleapis.com https://huggingface.co; do
+              curl -sS -o /dev/null -w "$u -> %{http_code} %{remote_ip}\n" --max-time 20 "$u" || echo "$u FAILED"
+            done
+            ffmpeg -version | head -1 || true
+            df -h / | tail -1
+            free -h | head -2
+          } 2>&1 | tee scouting/probe.txt
+      - name: Commit result
         run: |
-          cp /tmp/vod.html "$RUNNER_TEMP/vod.html" || true
-          gh release create "probe-${{ github.run_id }}" --title "Twitch probe ${{ github.run_id }}" --notes "Temporary connectivity probe" "$RUNNER_TEMP/vod.html" || true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f scouting/probe.txt
+          git commit -m 'Probe results from GitHub Actions' || true
+          git pull --rebase origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"
