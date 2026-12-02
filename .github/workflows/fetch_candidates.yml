@@ -22,6 +22,7 @@ jobs:
           - {name: final_d, start: 25770, end: 25860}
           - {name: tomas_a, start: 4680, end: 4770}
           - {name: tomas_b, start: 4760, end: 4850}
+          - {name: parche_a, start: 1660, end: 1750}
     steps:
       - uses: actions/checkout@v4
         with: {ref: '${{ github.ref_name }}'}
