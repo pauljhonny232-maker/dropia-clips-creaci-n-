@@ -41,7 +41,10 @@ jobs:
           chmod +x bin/TwitchDownloaderCLI
           bin/TwitchDownloaderCLI --version || true
       - name: Scout chat and clips
-        run: python3 scripts/scout_twitch.py "${{ inputs.vod }}" --login "${{ inputs.login }}" --top "${{ inputs.top }}" --separacion 45 --saltar 300
+        run: |
+          mkdir -p scouting/${{ inputs.vod }}
+          set -o pipefail
+          python3 scripts/scout_twitch.py "${{ inputs.vod }}" --login "${{ inputs.login }}" --top "${{ inputs.top }}" --separacion 45 --saltar 300 2>&1 | tee scouting/${{ inputs.vod }}/run.log
       - name: Save results
         if: always()
         run: |
@@ -49,7 +52,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           # El chat completo puede ser enorme: solo se versionan picos y metadatos.
           rm -f scouting/${{ inputs.vod }}/chat.json
-          git add -f scouting/${{ inputs.vod }}
+          git add -f scouting/${{ inputs.vod }} || true
           git commit -m "Scouting VOD ${{ inputs.vod }} (picos de chat y clips)" || true
           git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
           git push origin "HEAD:${{ github.ref_name }}"
