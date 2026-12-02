@@ -1,0 +1,377 @@
+[
+ {
+  "text": "es",
+  "start": 0.35,
+  "end": 0.65
+ },
+ {
+  "text": "que",
+  "start": 0.65,
+  "end": 0.81
+ },
+ {
+  "text": "tengo",
+  "start": 0.81,
+  "end": 1.37
+ },
+ {
+  "text": "uno",
+  "start": 1.37,
+  "end": 1.55
+ },
+ {
+  "text": "muy",
+  "start": 1.55,
+  "end": 1.81
+ },
+ {
+  "text": "similar",
+  "start": 1.81,
+  "end": 2.11
+ },
+ {
+  "text": "a",
+  "start": 2.11,
+  "end": 2.29
+ },
+ {
+  "text": "este",
+  "start": 2.29,
+  "end": 2.51
+ },
+ {
+  "text": "no",
+  "start": 2.51,
+  "end": 2.69
+ },
+ {
+  "text": "el",
+  "start": 2.69,
+  "end": 3.15
+ },
+ {
+  "text": "el",
+  "start": 3.15,
+  "end": 3.49
+ },
+ {
+  "text": "investidor",
+  "start": 3.49,
+  "end": 4.13
+ },
+ {
+  "text": "el",
+  "start": 4.13,
+  "end": 5.19
+ },
+ {
+  "text": "investidor",
+  "start": 6.63,
+  "end": 7.37
+ },
+ {
+  "text": "es",
+  "start": 7.37,
+  "end": 8.65
+ },
+ {
+  "text": "muy",
+  "start": 8.65,
+  "end": 8.97
+ },
+ {
+  "text": "similar",
+  "start": 8.97,
+  "end": 9.39
+ },
+ {
+  "text": "pero",
+  "start": 9.39,
+  "end": 10.45
+ },
+ {
+  "text": "el",
+  "start": 10.45,
+  "end": 10.61
+ },
+ {
+  "text": "ferrari",
+  "start": 10.61,
+  "end": 11.05
+ },
+ {
+  "text": "que",
+  "start": 11.05,
+  "end": 11.33
+ },
+ {
+  "text": "ferrari",
+  "start": 11.33,
+  "end": 12.97
+ },
+ {
+  "text": "no",
+  "start": 12.97,
+  "end": 13.13
+ },
+ {
+  "text": "es",
+  "start": 13.13,
+  "end": 13.99
+ },
+ {
+  "text": "que",
+  "start": 13.99,
+  "end": 14.87
+ },
+ {
+  "text": "yo",
+  "start": 14.87,
+  "end": 14.99
+ },
+ {
+  "text": "tengo",
+  "start": 14.99,
+  "end": 15.17
+ },
+ {
+  "text": "ya",
+  "start": 15.17,
+  "end": 15.39
+ },
+ {
+  "text": "un",
+  "start": 15.39,
+  "end": 15.73
+ },
+ {
+  "text": "investidor",
+  "start": 15.73,
+  "end": 16.21
+ },
+ {
+  "text": "de",
+  "start": 16.21,
+  "end": 16.35
+ },
+ {
+  "text": "eso",
+  "start": 16.35,
+  "end": 16.47
+ },
+ {
+  "text": "ya",
+  "start": 16.47,
+  "end": 16.59
+ },
+ {
+  "text": "los",
+  "start": 16.59,
+  "end": 16.71
+ },
+ {
+  "text": "tengo",
+  "start": 16.71,
+  "end": 16.99
+ },
+ {
+  "text": "sabes",
+  "start": 16.99,
+  "end": 17.45
+ },
+ {
+  "text": "ya",
+  "start": 17.45,
+  "end": 17.75
+ },
+ {
+  "text": "lo",
+  "start": 17.75,
+  "end": 17.87
+ },
+ {
+  "text": "tengo",
+  "start": 17.87,
+  "end": 18.13
+ },
+ {
+  "text": "ferrari",
+  "start": 19.93,
+  "end": 20.53
+ },
+ {
+  "text": "lo",
+  "start": 20.53,
+  "end": 20.69
+ },
+ {
+  "text": "guapo",
+  "start": 20.69,
+  "end": 21.01
+ },
+ {
+  "text": "ferrari",
+  "start": 21.86,
+  "end": 22.46
+ },
+ {
+  "text": "lo",
+  "start": 22.46,
+  "end": 22.64
+ },
+ {
+  "text": "guapo",
+  "start": 22.64,
+  "end": 23.0
+ },
+ {
+  "text": "yo",
+  "start": 23.0,
+  "end": 24.12
+ },
+ {
+  "text": "creo",
+  "start": 24.97,
+  "end": 25.21
+ },
+ {
+  "text": "que",
+  "start": 25.21,
+  "end": 25.35
+ },
+ {
+  "text": "si",
+  "start": 25.35,
+  "end": 25.59
+ },
+ {
+  "text": "estamos",
+  "start": 26.44,
+  "end": 27.84
+ },
+ {
+  "text": "todos",
+  "start": 27.84,
+  "end": 29.06
+ },
+ {
+  "text": "bastante",
+  "start": 29.91,
+  "end": 31.31
+ },
+ {
+  "text": "bien",
+  "start": 31.31,
+  "end": 32.71
+ },
+ {
+  "text": "vaya",
+  "start": 32.71,
+  "end": 34.47
+ },
+ {
+  "text": "la",
+  "start": 34.47,
+  "end": 36.59
+ },
+ {
+  "text": "parejita",
+  "start": 36.59,
+  "end": 37.15
+ },
+ {
+  "text": "wow",
+  "start": 37.15,
+  "end": 37.47
+ },
+ {
+  "text": "911",
+  "start": 37.47,
+  "end": 37.97
+ },
+ {
+  "text": "me",
+  "start": 37.97,
+  "end": 38.33
+ },
+ {
+  "text": "encanta",
+  "start": 38.33,
+  "end": 38.53
+ },
+ {
+  "text": "well",
+  "start": 39.71,
+  "end": 40.03
+ },
+ {
+  "text": "look",
+  "start": 40.03,
+  "end": 40.35
+ },
+ {
+  "text": "oh",
+  "start": 40.35,
+  "end": 41.05
+ },
+ {
+  "text": "you",
+  "start": 41.05,
+  "end": 41.17
+ },
+ {
+  "text": "think",
+  "start": 41.17,
+  "end": 41.33
+ },
+ {
+  "text": "you",
+  "start": 41.33,
+  "end": 41.43
+ },
+ {
+  "text": "can",
+  "start": 41.43,
+  "end": 41.57
+ },
+ {
+  "text": "keep",
+  "start": 41.57,
+  "end": 41.73
+ },
+ {
+  "text": "up",
+  "start": 41.73,
+  "end": 42.51
+ },
+ {
+  "text": "hit",
+  "start": 42.51,
+  "end": 42.85
+ },
+ {
+  "text": "me",
+  "start": 42.85,
+  "end": 42.95
+ },
+ {
+  "text": "on",
+  "start": 42.95,
+  "end": 43.11
+ },
+ {
+  "text": "the",
+  "start": 43.11,
+  "end": 43.21
+ },
+ {
+  "text": "speakerphone",
+  "start": 43.21,
+  "end": 43.75
+ },
+ {
+  "text": "saca",
+  "start": 44.41,
+  "end": 44.73
+ }
+]

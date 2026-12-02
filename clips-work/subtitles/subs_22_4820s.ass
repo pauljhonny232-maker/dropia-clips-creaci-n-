@@ -1,0 +1,153 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.00,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Se{\r} calma a los niños.
+Dialogue: 0,0:00:00.00,0:00:00.26,Sub,,0,0,0,{\pos(720,1144)}Se {\c&H00FC84C0&\fscx108\fscy108}calma{\r} a los niños.
+Dialogue: 0,0:00:00.26,0:00:00.36,Sub,,0,0,0,{\pos(720,1144)}Se calma {\c&H00FC84C0&\fscx108\fscy108}a{\r} los niños.
+Dialogue: 0,0:00:00.36,0:00:01.20,Sub,,0,0,0,{\pos(720,1144)}Se calma a {\c&H00FC84C0&\fscx108\fscy108}los{\r} niños.
+Dialogue: 0,0:00:01.20,0:00:02.19,Sub,,0,0,0,{\pos(720,1144)}Se calma a los {\c&H00FC84C0&\fscx108\fscy108}niños.{\r}
+Dialogue: 0,0:00:02.19,0:00:02.61,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Perfecto.{\r} Mira, zona.
+Dialogue: 0,0:00:02.61,0:00:03.23,Sub,,0,0,0,{\pos(720,1144)}Perfecto. {\c&H00FC84C0&\fscx108\fscy108}Mira,{\r} zona.
+Dialogue: 0,0:00:03.23,0:00:04.69,Sub,,0,0,0,{\pos(720,1144)}Perfecto. Mira, {\c&H00FC84C0&\fscx108\fscy108}zona.{\r}
+Dialogue: 0,0:00:04.69,0:00:05.41,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Mira,{\r} mira, mira. Mi\Nmadre.
+Dialogue: 0,0:00:05.41,0:00:05.79,Sub,,0,0,0,{\pos(720,1144)}Mira, {\c&H00FC84C0&\fscx108\fscy108}mira,{\r} mira. Mi\Nmadre.
+Dialogue: 0,0:00:05.79,0:00:05.97,Sub,,0,0,0,{\pos(720,1144)}Mira, mira, {\c&H00FC84C0&\fscx108\fscy108}mira.{\r} Mi\Nmadre.
+Dialogue: 0,0:00:05.97,0:00:06.09,Sub,,0,0,0,{\pos(720,1144)}Mira, mira, mira. {\c&H00FC84C0&\fscx108\fscy108}Mi{\r}\Nmadre.
+Dialogue: 0,0:00:06.09,0:00:06.95,Sub,,0,0,0,{\pos(720,1144)}Mira, mira, mira. Mi\N{\c&H00FC84C0&\fscx108\fscy108}madre.{\r}
+Dialogue: 0,0:00:06.95,0:00:07.13,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Oh,{\r} qué obvio de vida!
+Dialogue: 0,0:00:07.13,0:00:07.19,Sub,,0,0,0,{\pos(720,1144)}¡Oh, {\c&H00FC84C0&\fscx108\fscy108}qué{\r} obvio de vida!
+Dialogue: 0,0:00:07.19,0:00:07.49,Sub,,0,0,0,{\pos(720,1144)}¡Oh, qué {\c&H00FC84C0&\fscx108\fscy108}obvio{\r} de vida!
+Dialogue: 0,0:00:07.49,0:00:07.63,Sub,,0,0,0,{\pos(720,1144)}¡Oh, qué obvio {\c&H00FC84C0&\fscx108\fscy108}de{\r} vida!
+Dialogue: 0,0:00:07.63,0:00:08.53,Sub,,0,0,0,{\pos(720,1144)}¡Oh, qué obvio de {\c&H00FC84C0&\fscx108\fscy108}vida!{\r}
+Dialogue: 0,0:00:08.53,0:00:09.63,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Ok,{\r} ok, ok.
+Dialogue: 0,0:00:09.63,0:00:09.73,Sub,,0,0,0,{\pos(720,1144)}Ok, {\c&H00FC84C0&\fscx108\fscy108}ok,{\r} ok.
+Dialogue: 0,0:00:09.73,0:00:10.37,Sub,,0,0,0,{\pos(720,1144)}Ok, ok, {\c&H00FC84C0&\fscx108\fscy108}ok.{\r}
+Dialogue: 0,0:00:10.37,0:00:10.69,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¿Shots{\r} now?
+Dialogue: 0,0:00:10.69,0:00:11.27,Sub,,0,0,0,{\pos(720,1144)}¿Shots {\c&H00FC84C0&\fscx108\fscy108}now?{\r}
+Dialogue: 0,0:00:11.27,0:00:11.27,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}No,{\r} I can't. It's too early.
+Dialogue: 0,0:00:11.27,0:00:11.39,Sub,,0,0,0,{\pos(720,1144)}No, {\c&H00FC84C0&\fscx108\fscy108}I{\r} can't. It's too early.
+Dialogue: 0,0:00:11.39,0:00:11.91,Sub,,0,0,0,{\pos(720,1144)}No, I {\c&H00FC84C0&\fscx108\fscy108}can't.{\r} It's too early.
+Dialogue: 0,0:00:11.91,0:00:12.01,Sub,,0,0,0,{\pos(720,1144)}No, I can't. {\c&H00FC84C0&\fscx108\fscy108}It's{\r} too early.
+Dialogue: 0,0:00:12.01,0:00:12.21,Sub,,0,0,0,{\pos(720,1144)}No, I can't. It's {\c&H00FC84C0&\fscx108\fscy108}too{\r} early.
+Dialogue: 0,0:00:12.21,0:00:14.61,Sub,,0,0,0,{\pos(720,1144)}No, I can't. It's too {\c&H00FC84C0&\fscx108\fscy108}early.{\r}
+Dialogue: 0,0:00:14.61,0:00:14.93,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Hi,{\r} baby.
+Dialogue: 0,0:00:14.93,0:00:15.63,Sub,,0,0,0,{\pos(720,1144)}Hi, {\c&H00FC84C0&\fscx108\fscy108}baby.{\r}
+Dialogue: 0,0:00:15.63,0:00:15.67,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Sh,{\r} sh, sh, sh.
+Dialogue: 0,0:00:15.67,0:00:16.17,Sub,,0,0,0,{\pos(720,1144)}Sh, {\c&H00FC84C0&\fscx108\fscy108}sh,{\r} sh, sh.
+Dialogue: 0,0:00:16.17,0:00:16.69,Sub,,0,0,0,{\pos(720,1144)}Sh, sh, {\c&H00FC84C0&\fscx108\fscy108}sh,{\r} sh.
+Dialogue: 0,0:00:16.69,0:00:16.81,Sub,,0,0,0,{\pos(720,1144)}Sh, sh, sh, {\c&H00FC84C0&\fscx108\fscy108}sh.{\r}
+Dialogue: 0,0:00:16.81,0:00:17.13,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}I'm{\r} a little busy now.
+Dialogue: 0,0:00:17.13,0:00:17.21,Sub,,0,0,0,{\pos(720,1144)}I'm {\c&H00FC84C0&\fscx108\fscy108}a{\r} little busy now.
+Dialogue: 0,0:00:17.21,0:00:17.31,Sub,,0,0,0,{\pos(720,1144)}I'm a {\c&H00FC84C0&\fscx108\fscy108}little{\r} busy now.
+Dialogue: 0,0:00:17.31,0:00:17.57,Sub,,0,0,0,{\pos(720,1144)}I'm a little {\c&H00FC84C0&\fscx108\fscy108}busy{\r} now.
+Dialogue: 0,0:00:17.57,0:00:18.01,Sub,,0,0,0,{\pos(720,1144)}I'm a little busy {\c&H00FC84C0&\fscx108\fscy108}now.{\r}
+Dialogue: 0,0:00:18.01,0:00:18.19,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Well,{\r} it sounds like\Nyou're in
+Dialogue: 0,0:00:18.19,0:00:18.25,Sub,,0,0,0,{\pos(720,1144)}Well, {\c&H00FC84C0&\fscx108\fscy108}it{\r} sounds like\Nyou're in
+Dialogue: 0,0:00:18.25,0:00:18.45,Sub,,0,0,0,{\pos(720,1144)}Well, it {\c&H00FC84C0&\fscx108\fscy108}sounds{\r} like\Nyou're in
+Dialogue: 0,0:00:18.45,0:00:18.71,Sub,,0,0,0,{\pos(720,1144)}Well, it sounds {\c&H00FC84C0&\fscx108\fscy108}like{\r}\Nyou're in
+Dialogue: 0,0:00:18.71,0:00:18.83,Sub,,0,0,0,{\pos(720,1144)}Well, it sounds like\N{\c&H00FC84C0&\fscx108\fscy108}you're{\r} in
+Dialogue: 0,0:00:18.83,0:00:18.91,Sub,,0,0,0,{\pos(720,1144)}Well, it sounds like\Nyou're {\c&H00FC84C0&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:18.91,0:00:19.01,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}a{\r} bar. You're so fucking\Nbad.
+Dialogue: 0,0:00:19.01,0:00:19.31,Sub,,0,0,0,{\pos(720,1144)}a {\c&H00FC84C0&\fscx108\fscy108}bar.{\r} You're so fucking\Nbad.
+Dialogue: 0,0:00:19.31,0:00:19.59,Sub,,0,0,0,{\pos(720,1144)}a bar. {\c&H00FC84C0&\fscx108\fscy108}You're{\r} so fucking\Nbad.
+Dialogue: 0,0:00:19.59,0:00:19.81,Sub,,0,0,0,{\pos(720,1144)}a bar. You're {\c&H00FC84C0&\fscx108\fscy108}so{\r} fucking\Nbad.
+Dialogue: 0,0:00:19.81,0:00:20.35,Sub,,0,0,0,{\pos(720,1144)}a bar. You're so {\c&H00FC84C0&\fscx108\fscy108}fucking{\r}\Nbad.
+Dialogue: 0,0:00:20.35,0:00:22.29,Sub,,0,0,0,{\pos(720,1144)}a bar. You're so fucking\N{\c&H00FC84C0&\fscx108\fscy108}bad.{\r}
+Dialogue: 0,0:00:22.29,0:00:22.61,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}I{\r} just got off the phone
+Dialogue: 0,0:00:22.61,0:00:22.93,Sub,,0,0,0,{\pos(720,1144)}I {\c&H00FC84C0&\fscx108\fscy108}just{\r} got off the phone
+Dialogue: 0,0:00:22.93,0:00:23.07,Sub,,0,0,0,{\pos(720,1144)}I just {\c&H00FC84C0&\fscx108\fscy108}got{\r} off the phone
+Dialogue: 0,0:00:23.07,0:00:23.17,Sub,,0,0,0,{\pos(720,1144)}I just got {\c&H00FC84C0&\fscx108\fscy108}off{\r} the phone
+Dialogue: 0,0:00:23.17,0:00:23.29,Sub,,0,0,0,{\pos(720,1144)}I just got off {\c&H00FC84C0&\fscx108\fscy108}the{\r} phone
+Dialogue: 0,0:00:23.29,0:00:23.41,Sub,,0,0,0,{\pos(720,1144)}I just got off the {\c&H00FC84C0&\fscx108\fscy108}phone{\r}
+Dialogue: 0,0:00:23.41,0:00:23.53,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}with{\r} the power\Ncompany, and they're
+Dialogue: 0,0:00:23.53,0:00:23.63,Sub,,0,0,0,{\pos(720,1144)}with {\c&H00FC84C0&\fscx108\fscy108}the{\r} power\Ncompany, and they're
+Dialogue: 0,0:00:23.63,0:00:23.83,Sub,,0,0,0,{\pos(720,1144)}with the {\c&H00FC84C0&\fscx108\fscy108}power{\r}\Ncompany, and they're
+Dialogue: 0,0:00:23.83,0:00:24.57,Sub,,0,0,0,{\pos(720,1144)}with the power\N{\c&H00FC84C0&\fscx108\fscy108}company,{\r} and they're
+Dialogue: 0,0:00:24.57,0:00:24.59,Sub,,0,0,0,{\pos(720,1144)}with the power\Ncompany, {\c&H00FC84C0&\fscx108\fscy108}and{\r} they're
+Dialogue: 0,0:00:24.59,0:00:24.73,Sub,,0,0,0,{\pos(720,1144)}with the power\Ncompany, and {\c&H00FC84C0&\fscx108\fscy108}they're{\r}
+Dialogue: 0,0:00:24.73,0:00:24.83,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}gonna{\r} call me.
+Dialogue: 0,0:00:24.83,0:00:24.95,Sub,,0,0,0,{\pos(720,1144)}gonna {\c&H00FC84C0&\fscx108\fscy108}call{\r} me.
+Dialogue: 0,0:00:24.95,0:00:26.35,Sub,,0,0,0,{\pos(720,1144)}gonna call {\c&H00FC84C0&\fscx108\fscy108}me.{\r}
+Dialogue: 0,0:00:26.35,0:00:26.67,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Malfregadero,{\r} como no\Nse calle.
+Dialogue: 0,0:00:26.67,0:00:26.99,Sub,,0,0,0,{\pos(720,1144)}Malfregadero, {\c&H00FC84C0&\fscx108\fscy108}como{\r} no\Nse calle.
+Dialogue: 0,0:00:26.99,0:00:27.35,Sub,,0,0,0,{\pos(720,1144)}Malfregadero, como {\c&H00FC84C0&\fscx108\fscy108}no{\r}\Nse calle.
+Dialogue: 0,0:00:27.35,0:00:27.59,Sub,,0,0,0,{\pos(720,1144)}Malfregadero, como no\N{\c&H00FC84C0&\fscx108\fscy108}se{\r} calle.
+Dialogue: 0,0:00:27.59,0:00:28.53,Sub,,0,0,0,{\pos(720,1144)}Malfregadero, como no\Nse {\c&H00FC84C0&\fscx108\fscy108}calle.{\r}
+Dialogue: 0,0:00:28.53,0:00:28.61,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}I{\r} know,
+Dialogue: 0,0:00:28.61,0:00:29.85,Sub,,0,0,0,{\pos(720,1144)}I {\c&H00FC84C0&\fscx108\fscy108}know,{\r}
+Dialogue: 0,0:00:29.85,0:00:29.91,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}I{\r} know.
+Dialogue: 0,0:00:29.91,0:00:30.31,Sub,,0,0,0,{\pos(720,1144)}I {\c&H00FC84C0&\fscx108\fscy108}know.{\r}
+Dialogue: 0,0:00:30.31,0:00:30.49,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}I{\r} gotta go, baby.
+Dialogue: 0,0:00:30.49,0:00:30.71,Sub,,0,0,0,{\pos(720,1144)}I {\c&H00FC84C0&\fscx108\fscy108}gotta{\r} go, baby.
+Dialogue: 0,0:00:30.71,0:00:31.27,Sub,,0,0,0,{\pos(720,1144)}I gotta {\c&H00FC84C0&\fscx108\fscy108}go,{\r} baby.
+Dialogue: 0,0:00:31.27,0:00:31.41,Sub,,0,0,0,{\pos(720,1144)}I gotta go, {\c&H00FC84C0&\fscx108\fscy108}baby.{\r}
+Dialogue: 0,0:00:31.41,0:00:31.45,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}I{\r} gotta go. Ok, I'll be
+Dialogue: 0,0:00:31.45,0:00:31.57,Sub,,0,0,0,{\pos(720,1144)}I {\c&H00FC84C0&\fscx108\fscy108}gotta{\r} go. Ok, I'll be
+Dialogue: 0,0:00:31.57,0:00:31.97,Sub,,0,0,0,{\pos(720,1144)}I gotta {\c&H00FC84C0&\fscx108\fscy108}go.{\r} Ok, I'll be
+Dialogue: 0,0:00:31.97,0:00:32.15,Sub,,0,0,0,{\pos(720,1144)}I gotta go. {\c&H00FC84C0&\fscx108\fscy108}Ok,{\r} I'll be
+Dialogue: 0,0:00:32.15,0:00:32.19,Sub,,0,0,0,{\pos(720,1144)}I gotta go. Ok, {\c&H00FC84C0&\fscx108\fscy108}I'll{\r} be
+Dialogue: 0,0:00:32.19,0:00:32.29,Sub,,0,0,0,{\pos(720,1144)}I gotta go. Ok, I'll {\c&H00FC84C0&\fscx108\fscy108}be{\r}
+Dialogue: 0,0:00:32.29,0:00:32.41,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}home{\r} as soon as I can.
+Dialogue: 0,0:00:32.41,0:00:32.57,Sub,,0,0,0,{\pos(720,1144)}home {\c&H00FC84C0&\fscx108\fscy108}as{\r} soon as I can.
+Dialogue: 0,0:00:32.57,0:00:32.65,Sub,,0,0,0,{\pos(720,1144)}home as {\c&H00FC84C0&\fscx108\fscy108}soon{\r} as I can.
+Dialogue: 0,0:00:32.65,0:00:32.77,Sub,,0,0,0,{\pos(720,1144)}home as soon {\c&H00FC84C0&\fscx108\fscy108}as{\r} I can.
+Dialogue: 0,0:00:32.77,0:00:32.89,Sub,,0,0,0,{\pos(720,1144)}home as soon as {\c&H00FC84C0&\fscx108\fscy108}I{\r} can.
+Dialogue: 0,0:00:32.89,0:00:33.19,Sub,,0,0,0,{\pos(720,1144)}home as soon as I {\c&H00FC84C0&\fscx108\fscy108}can.{\r}
+Dialogue: 0,0:00:33.19,0:00:33.45,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Ok,{\r} yes. As soon as you
+Dialogue: 0,0:00:33.45,0:00:33.69,Sub,,0,0,0,{\pos(720,1144)}Ok, {\c&H00FC84C0&\fscx108\fscy108}yes.{\r} As soon as you
+Dialogue: 0,0:00:33.69,0:00:33.75,Sub,,0,0,0,{\pos(720,1144)}Ok, yes. {\c&H00FC84C0&\fscx108\fscy108}As{\r} soon as you
+Dialogue: 0,0:00:33.75,0:00:33.91,Sub,,0,0,0,{\pos(720,1144)}Ok, yes. As {\c&H00FC84C0&\fscx108\fscy108}soon{\r} as you
+Dialogue: 0,0:00:33.91,0:00:34.07,Sub,,0,0,0,{\pos(720,1144)}Ok, yes. As soon {\c&H00FC84C0&\fscx108\fscy108}as{\r} you
+Dialogue: 0,0:00:34.07,0:00:34.11,Sub,,0,0,0,{\pos(720,1144)}Ok, yes. As soon as {\c&H00FC84C0&\fscx108\fscy108}you{\r}
+Dialogue: 0,0:00:34.11,0:00:34.39,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}can,{\r} please.
+Dialogue: 0,0:00:34.39,0:00:35.48,Sub,,0,0,0,{\pos(720,1144)}can, {\c&H00FC84C0&\fscx108\fscy108}please.{\r}
+Dialogue: 0,0:00:35.48,0:00:35.98,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}No,{\r} no, no, no.
+Dialogue: 0,0:00:35.98,0:00:36.48,Sub,,0,0,0,{\pos(720,1144)}No, {\c&H00FC84C0&\fscx108\fscy108}no,{\r} no, no.
+Dialogue: 0,0:00:36.48,0:00:36.86,Sub,,0,0,0,{\pos(720,1144)}No, no, {\c&H00FC84C0&\fscx108\fscy108}no,{\r} no.
+Dialogue: 0,0:00:36.86,0:00:37.44,Sub,,0,0,0,{\pos(720,1144)}No, no, no, {\c&H00FC84C0&\fscx108\fscy108}no.{\r}
+Dialogue: 0,0:00:37.44,0:00:37.44,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}No{\r} crying.
+Dialogue: 0,0:00:37.44,0:00:38.48,Sub,,0,0,0,{\pos(720,1144)}No {\c&H00FC84C0&\fscx108\fscy108}crying.{\r}
+Dialogue: 0,0:00:38.48,0:00:38.68,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}What{\r} do you need, huh?
+Dialogue: 0,0:00:38.68,0:00:38.78,Sub,,0,0,0,{\pos(720,1144)}What {\c&H00FC84C0&\fscx108\fscy108}do{\r} you need, huh?
+Dialogue: 0,0:00:38.78,0:00:38.84,Sub,,0,0,0,{\pos(720,1144)}What do {\c&H00FC84C0&\fscx108\fscy108}you{\r} need, huh?
+Dialogue: 0,0:00:38.84,0:00:39.26,Sub,,0,0,0,{\pos(720,1144)}What do you {\c&H00FC84C0&\fscx108\fscy108}need,{\r} huh?
+Dialogue: 0,0:00:39.26,0:00:39.84,Sub,,0,0,0,{\pos(720,1144)}What do you need, {\c&H00FC84C0&\fscx108\fscy108}huh?{\r}
+Dialogue: 0,0:00:39.84,0:00:39.94,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Da{\r} mami.
+Dialogue: 0,0:00:39.94,0:00:42.82,Sub,,0,0,0,{\pos(720,1144)}Da {\c&H00FC84C0&\fscx108\fscy108}mami.{\r}
+Dialogue: 0,0:00:42.82,0:00:43.32,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Ok,{\r} ok.
+Dialogue: 0,0:00:43.32,0:00:46.46,Sub,,0,0,0,{\pos(720,1144)}Ok, {\c&H00FC84C0&\fscx108\fscy108}ok.{\r}
+Dialogue: 0,0:00:46.46,0:00:47.84,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Hmm.{\r} Well, it's not that.
+Dialogue: 0,0:00:47.84,0:00:48.16,Sub,,0,0,0,{\pos(720,1144)}Hmm. {\c&H00FC84C0&\fscx108\fscy108}Well,{\r} it's not that.
+Dialogue: 0,0:00:48.16,0:00:48.20,Sub,,0,0,0,{\pos(720,1144)}Hmm. Well, {\c&H00FC84C0&\fscx108\fscy108}it's{\r} not that.
+Dialogue: 0,0:00:48.20,0:00:48.40,Sub,,0,0,0,{\pos(720,1144)}Hmm. Well, it's {\c&H00FC84C0&\fscx108\fscy108}not{\r} that.
+Dialogue: 0,0:00:48.40,0:00:49.59,Sub,,0,0,0,{\pos(720,1144)}Hmm. Well, it's not {\c&H00FC84C0&\fscx108\fscy108}that.{\r}
+Dialogue: 0,0:00:49.59,0:00:50.01,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Oh,{\r} you like the music?
+Dialogue: 0,0:00:50.01,0:00:50.23,Sub,,0,0,0,{\pos(720,1144)}Oh, {\c&H00FC84C0&\fscx108\fscy108}you{\r} like the music?
+Dialogue: 0,0:00:50.23,0:00:50.47,Sub,,0,0,0,{\pos(720,1144)}Oh, you {\c&H00FC84C0&\fscx108\fscy108}like{\r} the music?
+Dialogue: 0,0:00:50.47,0:00:50.67,Sub,,0,0,0,{\pos(720,1144)}Oh, you like {\c&H00FC84C0&\fscx108\fscy108}the{\r} music?
+Dialogue: 0,0:00:50.67,0:00:51.87,Sub,,0,0,0,{\pos(720,1144)}Oh, you like the {\c&H00FC84C0&\fscx108\fscy108}music?{\r}
+Dialogue: 0,0:00:51.87,0:00:52.27,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}You{\r} want mami to turn\Nit
+Dialogue: 0,0:00:52.27,0:00:52.39,Sub,,0,0,0,{\pos(720,1144)}You {\c&H00FC84C0&\fscx108\fscy108}want{\r} mami to turn\Nit
+Dialogue: 0,0:00:52.39,0:00:52.65,Sub,,0,0,0,{\pos(720,1144)}You want {\c&H00FC84C0&\fscx108\fscy108}mami{\r} to turn\Nit
+Dialogue: 0,0:00:52.65,0:00:52.83,Sub,,0,0,0,{\pos(720,1144)}You want mami {\c&H00FC84C0&\fscx108\fscy108}to{\r} turn\Nit
+Dialogue: 0,0:00:52.83,0:00:53.01,Sub,,0,0,0,{\pos(720,1144)}You want mami to {\c&H00FC84C0&\fscx108\fscy108}turn{\r}\Nit
+Dialogue: 0,0:00:53.01,0:00:53.15,Sub,,0,0,0,{\pos(720,1144)}You want mami to turn\N{\c&H00FC84C0&\fscx108\fscy108}it{\r}
+Dialogue: 0,0:00:53.15,0:00:54.19,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}up?{\r} No, no, no. Mami,\Npues ponemos
+Dialogue: 0,0:00:54.19,0:00:54.29,Sub,,0,0,0,{\pos(720,1144)}up? {\c&H00FC84C0&\fscx108\fscy108}No,{\r} no, no. Mami,\Npues ponemos
+Dialogue: 0,0:00:54.29,0:00:54.29,Sub,,0,0,0,{\pos(720,1144)}up? No, {\c&H00FC84C0&\fscx108\fscy108}no,{\r} no. Mami,\Npues ponemos
+Dialogue: 0,0:00:54.29,0:00:54.29,Sub,,0,0,0,{\pos(720,1144)}up? No, no, {\c&H00FC84C0&\fscx108\fscy108}no.{\r} Mami,\Npues ponemos
+Dialogue: 0,0:00:54.29,0:00:54.65,Sub,,0,0,0,{\pos(720,1144)}up? No, no, no. {\c&H00FC84C0&\fscx108\fscy108}Mami,{\r}\Npues ponemos
+Dialogue: 0,0:00:54.65,0:00:54.71,Sub,,0,0,0,{\pos(720,1144)}up? No, no, no. Mami,\N{\c&H00FC84C0&\fscx108\fscy108}pues{\r} ponemos
+Dialogue: 0,0:00:54.71,0:00:54.99,Sub,,0,0,0,{\pos(720,1144)}up? No, no, no. Mami,\Npues {\c&H00FC84C0&\fscx108\fscy108}ponemos{\r}
+Dialogue: 0,0:00:54.99,0:00:55.95,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}música.{\r}
