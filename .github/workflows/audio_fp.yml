@@ -1,0 +1,45 @@
+name: VOD audio fingerprint
+on:
+  push:
+    paths: ['.github/workflows/audio_fp.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.ref_name }}'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libchromaprint-tools
+          pip install -q yt-dlp imageio-ffmpeg
+      - name: Download full audio
+        run: |
+          mkdir -p scouting/2946312362
+          yt-dlp --no-warnings -f Audio_Only -o 'scouting/2946312362/vod_audio.%(ext)s' 'https://www.twitch.tv/videos/2946312362'
+          ls -lh scouting/2946312362/vod_audio.*
+      - name: Chromaprint fingerprint
+        run: |
+          fpcalc -raw -length 0 scouting/2946312362/vod_audio.mp4 > scouting/2946312362/vod_audio.fp.txt
+          wc -c scouting/2946312362/vod_audio.fp.txt
+      - name: Upload audio artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vod-audio-2946312362
+          path: scouting/2946312362/vod_audio.mp4
+          retention-days: 1
+          compression-level: 0
+      - name: Commit fingerprint
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f scouting/2946312362/vod_audio.fp.txt
+          git commit -m 'Fingerprint VOD audio' || true
+          git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"
