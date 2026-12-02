@@ -1,0 +1,5 @@
+usage: scout_twitch.py [-h] [--login LOGIN] [--top TOP]
+                       [--separacion SEPARACION] [--saltar SALTAR]
+                       [--salida SALIDA]
+                       vod
+scout_twitch.py: error: argument --top: invalid int value: ''
