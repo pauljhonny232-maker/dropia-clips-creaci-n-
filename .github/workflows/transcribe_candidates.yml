@@ -1,0 +1,67 @@
+name: Transcribe candidate ranges
+on:
+  push:
+    paths:
+      - '.github/workflows/transcribe_candidates.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install faster-whisper and ffmpeg
+        run: pip install -q faster-whisper imageio-ffmpeg
+      - name: Transcribe ranges
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from faster_whisper import WhisperModel
+          from pathlib import Path
+          import subprocess, json, imageio_ffmpeg
+          ff = imageio_ffmpeg.get_ffmpeg_exe()
+          model = WhisperModel('small', device='cpu', compute_type='int8', download_root='/tmp/fw')
+          names = ['parche_a','tomas_a','tomas_b','final_a','final_b','final_c','final_d','banco_a','banco_b','banco_c']
+          for name in names:
+              src = Path('ranges') / f'{name}.mp4'
+              if not src.exists():
+                  continue
+              out = Path('work') / name
+              out.mkdir(parents=True, exist_ok=True)
+              wav = out / 'audio16k.wav'
+              subprocess.run([ff,'-hide_banner','-loglevel','error','-y','-i',str(src),'-vn','-ac','1','-ar','16000',str(wav)], check=True)
+              segments, info = model.transcribe(str(wav), language='es', word_timestamps=True, vad_filter=True, condition_on_previous_text=False, beam_size=5)
+              words, segs = [], []
+              for seg in segments:
+                  segs.append({'start':seg.start,'end':seg.end,'text':seg.text.strip(),'avg_logprob':seg.avg_logprob,'no_speech_prob':seg.no_speech_prob})
+                  if seg.words:
+                      for w in seg.words:
+                          words.append({'start':w.start,'end':w.end,'word':w.word,'probability':w.probability})
+              (out/'transcript_small.json').write_text(json.dumps({'segments':segs,'words':words}, ensure_ascii=False, indent=2))
+              with (out/'transcript_small.txt').open('w') as f:
+                  for seg in segs:
+                      f.write(f"{seg['start']:.2f}-{seg['end']:.2f} {seg['text']}\n")
+              print('###', name, flush=True)
+              for seg in segs:
+                  print(f"{seg['start']:.2f}-{seg['end']:.2f} {seg['text']}", flush=True)
+          PY
+      - name: Commit transcripts
+        if: always()
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f work/*/transcript_small.json work/*/transcript_small.txt
+          git commit -m 'Add small-model candidate transcripts' || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+            git push origin "HEAD:${{ github.ref_name }}" && break
+            sleep 5
+          done
