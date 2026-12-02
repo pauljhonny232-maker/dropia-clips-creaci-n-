@@ -16,20 +16,20 @@ jobs:
         with: {python-version: '3.11'}
       - name: Install tools
         run: pip install -q yt-dlp imageio-ffmpeg numpy scipy
-      - name: Download and correlate in one step
+      - name: Download, compress and correlate
         run: |
           mkdir -p debug
           {
             set -x
             yt-dlp --newline -f 'Audio_Only/bestaudio/best' -o '/tmp/vod_audio.%(ext)s' 'https://www.twitch.tv/videos/2946312362'
-            ls -lh /tmp/vod_audio.*
             FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
             VOD=$(ls /tmp/vod_audio.* | head -1)
-            python3 scripts/match_existing.py "$VOD" 'scouting/2946312362/existing_audio/*.mp3' scouting/2946312362/existing_clip_offsets.json --ffmpeg "$FF"
+            "$FF" -hide_banner -loglevel warning -y -i "$VOD" -vn -ac 1 -ar 16000 -b:a 24k /tmp/vod_audio_small.mp3
+            ls -lh /tmp/vod_audio_small.mp3
+            python3 scripts/match_existing.py /tmp/vod_audio_small.mp3 'scouting/2946312362/existing_audio/*.mp3' scouting/2946312362/existing_clip_offsets.json --ffmpeg "$FF"
           } > debug/match_debug.log 2>&1
           RC=$?
-          echo rc=$RC
-          tail -40 debug/match_debug.log
+          tail -60 debug/match_debug.log
           exit $RC
       - name: Commit matches and log
         if: always()
