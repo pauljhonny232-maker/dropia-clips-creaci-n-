@@ -1,14 +1,14 @@
-16.62-17.14 vamos
-17.88-19.62 joder, ya podrían pisarlo un poco mas
+16.56-17.04 vamos
+17.92-19.62 joder, ya podrían pisarlo un poco mas
 19.62-20.52 que decir
-23.50-24.78 ¿podrán poner despacio que?
-26.14-28.88 ah ah ah ah ah ah ah ah ah ah ah ah
-28.88-32.36 vale ahora ahora ahora si ahora si esperamos a que baje
-35.68-39.30 esta bug definitivamente se ha bajado y se ha subido instantáneamente
-42.96-46.96 esta bug esta bug esta bug esto no pasaba antes esto no pasaba antes
-46.96-53.60 esta bug chicos confirmado confirmado confirmado confirmado esta bug esta bug
-53.60-57.54 voy a guardar una nueva por si acaso no va a ser que se bugue ya para siempre pero creo
-57.54-68.95 que guardando y si esta es el de las 007 cargar partida cargando debería
-68.95-74.19 solucionarse esperemos porque si no pero si o sea esto ya confirma que es bug y
-74.19-77.41 confirma que podríamos haber hecho el helicóptero y que estaba bug ya ha sido mala
-77.41-77.67 suerte
+23.52-24.78 ¿podrán poner despacio o que?
+26.14-28.98 ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah
+28.98-32.36 Vale ahora, ahora si, ahora si, esperamos que baje
+35.74-39.40 Esta bug definitivamente, se ha bajado y se ha subido instantáneamente
+43.02-45.34 Esta bug, esta bug, esta bug, esto no pasaba antes
+45.80-49.98 Esto no pasaba antes, esta bug chicos, confirmado, confirmado
+51.40-54.00 Confirmado, confirmado, esta bug, esta bug
+54.00-56.76 Voy a guardar una nueva por si acaso no va a ser que se bugue ya para siempre
+56.76-68.95 pero creo que guardando y si esta es el 0-0-17 cargar partida cargando debería
+68.95-74.19 solucionarse esperemos porque si no, pero si, o sea esto ya confirma que es bug y
+74.19-77.67 confirma que podríamos haber hecho el helicóptero y que estaba bug y ha sido mala suerte

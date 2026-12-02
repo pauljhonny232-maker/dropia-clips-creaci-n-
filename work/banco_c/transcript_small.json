@@ -2,87 +2,164 @@
   "segments": [
     {
       "start": 11.12,
-      "end": 14.22,
-      "text": "La cosa es si cargo partida a mi helicóptero siga estando o",
-      "avg_logprob": -0.5252383300598632,
-      "no_speech_prob": 0.3051123321056366
+      "end": 16.62,
+      "text": "La cosa es si cargo partida a mi helicóptero siga estando o me voy a la mierda por siempre",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
     },
     {
-      "start": 14.82,
-      "end": 24.84,
-      "text": "Me voy a la mierda por siempre. Vale estoy aquí bien. Uy, culi san por dios",
-      "avg_logprob": -0.5252383300598632,
-      "no_speech_prob": 0.3051123321056366
+      "start": 22.26,
+      "end": 23.32,
+      "text": "Vale estoy aquí bien",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
     },
     {
-      "start": 24.84,
+      "start": 24.08,
+      "end": 24.76,
+      "text": "¡Culizan por Dios!",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
+    },
+    {
+      "start": 27.11,
+      "end": 27.95,
+      "text": "A ver...",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
+    },
+    {
+      "start": 29.46,
+      "end": 32.8,
+      "text": "Vale helicóptero no está confirmado por mí y por los míos",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
+    },
+    {
+      "start": 33.3,
       "end": 34.04,
-      "text": "Vale helicóptero no está confirmado por mí y por los míos así que",
-      "avg_logprob": -0.5252383300598632,
-      "no_speech_prob": 0.3051123321056366
+      "text": "Así que",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
     },
     {
-      "start": 35.16,
-      "end": 36.56,
+      "start": 35.22,
+      "end": 36.6,
       "text": "Vamos en coche ya está",
-      "avg_logprob": -0.5252383300598632,
-      "no_speech_prob": 0.3051123321056366
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
     },
     {
-      "start": 37.46,
-      "end": 39.02,
-      "text": "Está al lado ya malu",
-      "avg_logprob": -0.5252383300598632,
-      "no_speech_prob": 0.3051123321056366
+      "start": 37.52,
+      "end": 38.96,
+      "text": "Está al lado, llama a Lú",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
     },
     {
-      "start": 44.04,
-      "end": 44.56,
+      "start": 44.14,
+      "end": 44.58,
       "text": "Reunirse",
-      "avg_logprob": -0.5252383300598632,
-      "no_speech_prob": 0.3051123321056366
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
     },
     {
-      "start": 49.75,
-      "end": 53.25,
+      "start": 45.6,
+      "end": 46.04,
+      "text": "Vamos",
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
+    },
+    {
+      "start": 50.03,
+      "end": 53.75,
       "text": "You got it",
-      "avg_logprob": -0.5252383300598632,
-      "no_speech_prob": 0.3051123321056366
+      "avg_logprob": -0.5686395207666001,
+      "no_speech_prob": 0.30890733003616333
     },
     {
-      "start": 55.83,
-      "end": 71.61,
-      "text": "vamos vamos tenemos chicos lo tenemos ropa de campo que hago por ahí por cargar",
-      "avg_logprob": -0.6041747038481665,
-      "no_speech_prob": 0.032651253044605255
+      "start": 53.75,
+      "end": 54.25,
+      "text": "vamos",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
     },
     {
-      "start": 71.61,
-      "end": 76.07,
-      "text": "partida ahora me ha bajado toda la vida y todo eso y tengo que comer otra vez",
-      "avg_logprob": -0.6041747038481665,
-      "no_speech_prob": 0.032651253044605255
+      "start": 55.35,
+      "end": 55.81,
+      "text": "vamos",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
     },
     {
-      "start": 76.07,
-      "end": 79.76,
-      "text": "no es igual no nos hace falta",
-      "avg_logprob": -0.6041747038481665,
-      "no_speech_prob": 0.032651253044605255
+      "start": 57.11,
+      "end": 58.03,
+      "text": "lo tenemos chicos",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
     },
     {
-      "start": 80.5,
+      "start": 59.41,
+      "end": 60.33,
+      "text": "lo tenemos",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
+    },
+    {
+      "start": 63.44,
+      "end": 64.3,
+      "text": "ropa de campo",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
+    },
+    {
+      "start": 66.52,
+      "end": 66.98,
+      "text": "ahi",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
+    },
+    {
+      "start": 70.31,
+      "end": 73.35,
+      "text": "ah por cargar partida ahora me ha bajado toda la vida",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
+    },
+    {
+      "start": 73.35,
+      "end": 75.51,
+      "text": "y todo eso y tengo que comer otra vez",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
+    },
+    {
+      "start": 76.27,
+      "end": 76.81,
+      "text": "a ver",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
+    },
+    {
+      "start": 78.85,
+      "end": 79.74,
+      "text": "no nos hace falta",
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
+    },
+    {
+      "start": 80.48,
       "end": 81.48,
       "text": "vamos clean chicos",
-      "avg_logprob": -0.6041747038481665,
-      "no_speech_prob": 0.032651253044605255
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
     },
     {
-      "start": 82.4,
-      "end": 83.24,
+      "start": 82.38,
+      "end": 83.26,
       "text": "we do it clean",
-      "avg_logprob": -0.6041747038481665,
-      "no_speech_prob": 0.032651253044605255
+      "avg_logprob": -0.3324956728799923,
+      "no_speech_prob": 0.027453020215034485
     }
   ],
   "words": [
@@ -90,607 +167,607 @@
       "start": 11.12,
       "end": 11.6,
       "word": " La",
-      "probability": 0.2857935428619385
+      "probability": 0.31962621212005615
     },
     {
       "start": 11.6,
-      "end": 11.78,
+      "end": 11.76,
       "word": " cosa",
-      "probability": 0.9733405709266663
+      "probability": 0.9699885845184326
     },
     {
-      "start": 11.78,
+      "start": 11.76,
       "end": 12.06,
       "word": " es",
-      "probability": 0.9910256266593933
+      "probability": 0.9897397756576538
     },
     {
       "start": 12.06,
       "end": 12.2,
       "word": " si",
-      "probability": 0.7203413248062134
+      "probability": 0.6837275624275208
     },
     {
       "start": 12.2,
       "end": 12.34,
       "word": " cargo",
-      "probability": 0.9290217161178589
+      "probability": 0.9141550064086914
     },
     {
       "start": 12.34,
       "end": 12.72,
       "word": " partida",
-      "probability": 0.8554796874523163
+      "probability": 0.8393442928791046
     },
     {
       "start": 12.72,
-      "end": 12.86,
+      "end": 12.84,
       "word": " a",
-      "probability": 0.4093499779701233
+      "probability": 0.42284905910491943
     },
     {
-      "start": 12.86,
+      "start": 12.84,
       "end": 12.86,
       "word": " mi",
-      "probability": 0.4949261248111725
+      "probability": 0.393949031829834
     },
     {
       "start": 12.86,
       "end": 13.2,
       "word": " helicóptero",
-      "probability": 0.8429393947124482
+      "probability": 0.8445071578025818
     },
     {
       "start": 13.2,
       "end": 13.42,
       "word": " siga",
-      "probability": 0.6073424071073532
+      "probability": 0.5888103544712067
     },
     {
       "start": 13.42,
       "end": 13.84,
       "word": " estando",
-      "probability": 0.9710599482059479
+      "probability": 0.9718866646289825
     },
     {
       "start": 13.84,
       "end": 14.22,
       "word": " o",
-      "probability": 0.6329897046089172
+      "probability": 0.6303110122680664
     },
     {
-      "start": 14.82,
+      "start": 14.22,
       "end": 15.34,
-      "word": " Me",
-      "probability": 0.01489936001598835
+      "word": " me",
+      "probability": 0.18714766204357147
     },
     {
       "start": 15.34,
       "end": 15.42,
       "word": " voy",
-      "probability": 0.9470430612564087
+      "probability": 0.9562397003173828
     },
     {
       "start": 15.42,
       "end": 15.46,
       "word": " a",
-      "probability": 0.9794618487358093
+      "probability": 0.9791221022605896
     },
     {
       "start": 15.46,
       "end": 15.56,
       "word": " la",
-      "probability": 0.928273618221283
+      "probability": 0.9423812627792358
     },
     {
       "start": 15.56,
-      "end": 15.86,
+      "end": 15.88,
       "word": " mierda",
-      "probability": 0.9342834949493408
+      "probability": 0.9276391565799713
     },
     {
-      "start": 15.86,
+      "start": 15.88,
       "end": 16.42,
       "word": " por",
-      "probability": 0.3156149089336395
+      "probability": 0.3136410415172577
     },
     {
       "start": 16.42,
-      "end": 16.64,
-      "word": " siempre.",
-      "probability": 0.9351410269737244
+      "end": 16.62,
+      "word": " siempre",
+      "probability": 0.9200724959373474
     },
     {
-      "start": 22.18,
+      "start": 22.26,
       "end": 22.7,
       "word": " Vale",
-      "probability": 0.9796679615974426
+      "probability": 0.6263257265090942
     },
     {
       "start": 22.7,
       "end": 22.86,
       "word": " estoy",
-      "probability": 0.7003973126411438
+      "probability": 0.7169020771980286
     },
     {
       "start": 22.86,
-      "end": 23.02,
+      "end": 23.04,
       "word": " aquí",
-      "probability": 0.9469571709632874
+      "probability": 0.9054225087165833
     },
     {
-      "start": 23.02,
-      "end": 23.3,
-      "word": " bien.",
-      "probability": 0.9573960900306702
+      "start": 23.04,
+      "end": 23.32,
+      "word": " bien",
+      "probability": 0.976911723613739
     },
     {
-      "start": 23.44,
-      "end": 23.68,
-      "word": " Uy,",
-      "probability": 0.27996447682380676
+      "start": 24.08,
+      "end": 24.52,
+      "word": " ¡Culizan",
+      "probability": 0.3057547141332179
     },
     {
-      "start": 23.98,
-      "end": 24.4,
-      "word": " culi",
-      "probability": 0.21063290536403656
-    },
-    {
-      "start": 24.4,
-      "end": 24.5,
-      "word": " san",
-      "probability": 0.061590418219566345
-    },
-    {
-      "start": 24.5,
+      "start": 24.52,
       "end": 24.62,
       "word": " por",
-      "probability": 0.8863269686698914
+      "probability": 0.9819612503051758
     },
     {
       "start": 24.62,
-      "end": 24.84,
-      "word": " dios",
-      "probability": 0.8308120369911194
+      "end": 24.76,
+      "word": " Dios!",
+      "probability": 0.7104092836380005
     },
     {
-      "start": 24.84,
-      "end": 25.86,
+      "start": 27.11,
+      "end": 27.25,
+      "word": " A",
+      "probability": 0.22990387678146362
+    },
+    {
+      "start": 27.25,
+      "end": 27.95,
+      "word": " ver...",
+      "probability": 0.7260850667953491
+    },
+    {
+      "start": 29.46,
+      "end": 29.9,
       "word": " Vale",
-      "probability": 0.32295697927474976
+      "probability": 0.894912600517273
     },
     {
-      "start": 28.84,
+      "start": 29.9,
       "end": 30.26,
       "word": " helicóptero",
-      "probability": 0.924972677230835
+      "probability": 0.8753505706787109
     },
     {
       "start": 30.26,
       "end": 30.4,
       "word": " no",
-      "probability": 0.9548916816711426
+      "probability": 0.9815683960914612
     },
     {
       "start": 30.4,
       "end": 30.58,
       "word": " está",
-      "probability": 0.9053967595100403
+      "probability": 0.927106499671936
     },
     {
       "start": 30.58,
       "end": 31.56,
       "word": " confirmado",
-      "probability": 0.8548237085342407
+      "probability": 0.7316878288984299
     },
     {
       "start": 31.56,
       "end": 31.76,
       "word": " por",
-      "probability": 0.9990137815475464
+      "probability": 0.9986656904220581
     },
     {
       "start": 31.76,
       "end": 31.94,
       "word": " mí",
-      "probability": 0.7299078702926636
+      "probability": 0.7877533435821533
     },
     {
       "start": 31.94,
       "end": 32.12,
       "word": " y",
-      "probability": 0.9928529858589172
+      "probability": 0.9861006140708923
     },
     {
       "start": 32.12,
       "end": 32.22,
       "word": " por",
-      "probability": 0.9889196753501892
+      "probability": 0.989503026008606
     },
     {
       "start": 32.22,
-      "end": 32.34,
+      "end": 32.36,
       "word": " los",
-      "probability": 0.9924673438072205
+      "probability": 0.9917192459106445
     },
     {
-      "start": 32.34,
-      "end": 32.72,
+      "start": 32.36,
+      "end": 32.8,
       "word": " míos",
-      "probability": 0.9532338976860046
+      "probability": 0.9536660313606262
     },
     {
-      "start": 32.72,
+      "start": 33.3,
       "end": 33.74,
-      "word": " así",
-      "probability": 0.5644340515136719
+      "word": " Así",
+      "probability": 0.5191277861595154
     },
     {
       "start": 33.74,
       "end": 34.04,
       "word": " que",
-      "probability": 0.991754412651062
+      "probability": 0.9960108995437622
     },
     {
-      "start": 35.16,
-      "end": 35.68,
+      "start": 35.22,
+      "end": 35.66,
       "word": " Vamos",
-      "probability": 0.6552375555038452
+      "probability": 0.11447262018918991
     },
     {
-      "start": 35.68,
+      "start": 35.66,
       "end": 35.84,
       "word": " en",
-      "probability": 0.9423019886016846
+      "probability": 0.8945428729057312
     },
     {
       "start": 35.84,
       "end": 36.02,
       "word": " coche",
-      "probability": 0.9319705069065094
+      "probability": 0.9255171120166779
     },
     {
       "start": 36.02,
       "end": 36.16,
       "word": " ya",
-      "probability": 0.5837659239768982
+      "probability": 0.41733625531196594
     },
     {
       "start": 36.16,
-      "end": 36.56,
+      "end": 36.6,
       "word": " está",
-      "probability": 0.96322101354599
+      "probability": 0.9689360857009888
     },
     {
-      "start": 37.46,
-      "end": 37.98,
+      "start": 37.52,
+      "end": 37.96,
       "word": " Está",
-      "probability": 0.4155881106853485
+      "probability": 0.648408830165863
     },
     {
-      "start": 37.98,
-      "end": 38.12,
+      "start": 37.96,
+      "end": 38.14,
       "word": " al",
-      "probability": 0.7482414841651917
+      "probability": 0.7792139053344727
     },
     {
-      "start": 38.12,
+      "start": 38.14,
       "end": 38.36,
-      "word": " lado",
-      "probability": 0.9980440139770508
+      "word": " lado,",
+      "probability": 0.9977098703384399
     },
     {
-      "start": 38.36,
-      "end": 38.62,
-      "word": " ya",
-      "probability": 0.1284506916999817
+      "start": 38.52,
+      "end": 38.66,
+      "word": " llama",
+      "probability": 0.835343062877655
     },
     {
-      "start": 38.62,
-      "end": 39.02,
-      "word": " malu",
-      "probability": 0.7024397552013397
+      "start": 38.66,
+      "end": 38.82,
+      "word": " a",
+      "probability": 0.36424535512924194
     },
     {
-      "start": 44.04,
-      "end": 44.56,
+      "start": 38.82,
+      "end": 38.96,
+      "word": " Lú",
+      "probability": 0.33966171741485596
+    },
+    {
+      "start": 44.14,
+      "end": 44.58,
       "word": " Reunirse",
-      "probability": 0.4731482019027074
+      "probability": 0.44996211429437
     },
     {
-      "start": 49.75,
-      "end": 50.27,
+      "start": 45.6,
+      "end": 46.04,
+      "word": " Vamos",
+      "probability": 0.41730910539627075
+    },
+    {
+      "start": 50.03,
+      "end": 50.47,
       "word": " You",
-      "probability": 0.030536623671650887
+      "probability": 0.10309594869613647
     },
     {
-      "start": 50.27,
+      "start": 50.47,
       "end": 50.79,
       "word": " got",
-      "probability": 0.9543761014938354
+      "probability": 0.9536302089691162
     },
     {
       "start": 50.79,
-      "end": 53.25,
+      "end": 53.75,
       "word": " it",
-      "probability": 0.9890047907829285
+      "probability": 0.9862441420555115
     },
     {
-      "start": 55.83,
-      "end": 56.27,
+      "start": 53.75,
+      "end": 54.25,
       "word": " vamos",
-      "probability": 0.3889770805835724
+      "probability": 0.2390052229166031
     },
     {
-      "start": 56.27,
-      "end": 56.71,
+      "start": 55.35,
+      "end": 55.81,
       "word": " vamos",
-      "probability": 0.2664790153503418
+      "probability": 0.23357142508029938
     },
     {
-      "start": 56.71,
-      "end": 57.75,
-      "word": " tenemos",
-      "probability": 0.19821369647979736
-    },
-    {
-      "start": 57.75,
-      "end": 58.05,
-      "word": " chicos",
-      "probability": 0.9841357469558716
-    },
-    {
-      "start": 58.05,
-      "end": 59.69,
+      "start": 57.11,
+      "end": 57.57,
       "word": " lo",
-      "probability": 0.7141655683517456
+      "probability": 0.011428306810557842
     },
     {
-      "start": 59.69,
+      "start": 57.57,
+      "end": 57.79,
+      "word": " tenemos",
+      "probability": 0.9611120223999023
+    },
+    {
+      "start": 57.79,
+      "end": 58.03,
+      "word": " chicos",
+      "probability": 0.8924651145935059
+    },
+    {
+      "start": 59.41,
+      "end": 59.87,
+      "word": " lo",
+      "probability": 0.8152197003364563
+    },
+    {
+      "start": 59.87,
       "end": 60.33,
       "word": " tenemos",
-      "probability": 0.9881672263145447
+      "probability": 0.9822124242782593
     },
     {
-      "start": 60.33,
-      "end": 61.47,
+      "start": 63.44,
+      "end": 63.9,
       "word": " ropa",
-      "probability": 0.9266423583030701
+      "probability": 0.9209936857223511
     },
     {
       "start": 63.9,
       "end": 64.02,
       "word": " de",
-      "probability": 0.9860614538192749
+      "probability": 0.9769524335861206
     },
     {
       "start": 64.02,
       "end": 64.3,
       "word": " campo",
-      "probability": 0.9930098056793213
+      "probability": 0.9924151301383972
     },
     {
-      "start": 64.3,
-      "end": 65.92,
-      "word": " que",
-      "probability": 0.5442022085189819
+      "start": 66.52,
+      "end": 66.98,
+      "word": " ahi",
+      "probability": 0.28960731253027916
     },
     {
-      "start": 65.92,
-      "end": 66.16,
-      "word": " hago",
-      "probability": 0.2921423017978668
+      "start": 70.31,
+      "end": 71.13,
+      "word": " ah",
+      "probability": 0.3052275478839874
     },
     {
-      "start": 66.16,
-      "end": 66.32,
+      "start": 71.13,
+      "end": 71.29,
       "word": " por",
-      "probability": 0.17704814672470093
+      "probability": 0.816293478012085
     },
     {
-      "start": 66.32,
-      "end": 66.88,
-      "word": " ahí",
-      "probability": 0.42701926827430725
-    },
-    {
-      "start": 70.21,
-      "end": 71.27,
-      "word": " por",
-      "probability": 0.3343510925769806
-    },
-    {
-      "start": 71.27,
+      "start": 71.29,
       "end": 71.61,
       "word": " cargar",
-      "probability": 0.8949465453624725
+      "probability": 0.8988043367862701
     },
     {
       "start": 71.61,
       "end": 72.03,
       "word": " partida",
-      "probability": 0.775236040353775
+      "probability": 0.7148871123790741
     },
     {
       "start": 72.03,
       "end": 72.23,
       "word": " ahora",
-      "probability": 0.8802471160888672
+      "probability": 0.6732522249221802
     },
     {
       "start": 72.23,
       "end": 72.37,
       "word": " me",
-      "probability": 0.9829564094543457
+      "probability": 0.983138918876648
     },
     {
       "start": 72.37,
       "end": 72.41,
       "word": " ha",
-      "probability": 0.9592728614807129
+      "probability": 0.9299302697181702
     },
     {
       "start": 72.41,
       "end": 72.81,
       "word": " bajado",
-      "probability": 0.9980316460132599
+      "probability": 0.9936683475971222
     },
     {
       "start": 72.81,
       "end": 72.99,
       "word": " toda",
-      "probability": 0.9805530905723572
+      "probability": 0.9583137631416321
     },
     {
       "start": 72.99,
       "end": 73.15,
       "word": " la",
-      "probability": 0.9941310286521912
+      "probability": 0.9913874268531799
     },
     {
       "start": 73.15,
-      "end": 73.33,
+      "end": 73.35,
       "word": " vida",
-      "probability": 0.9982481002807617
+      "probability": 0.9975159168243408
     },
     {
-      "start": 73.33,
-      "end": 73.45,
+      "start": 73.35,
+      "end": 73.47,
       "word": " y",
-      "probability": 0.9926155805587769
+      "probability": 0.9644424915313721
     },
     {
-      "start": 73.45,
+      "start": 73.47,
       "end": 73.57,
       "word": " todo",
-      "probability": 0.9728672504425049
+      "probability": 0.9430168271064758
     },
     {
       "start": 73.57,
       "end": 73.77,
       "word": " eso",
-      "probability": 0.5525224208831787
+      "probability": 0.451276570558548
     },
     {
       "start": 73.77,
       "end": 73.87,
       "word": " y",
-      "probability": 0.6767765879631042
+      "probability": 0.6083595156669617
     },
     {
       "start": 73.87,
       "end": 73.99,
       "word": " tengo",
-      "probability": 0.8147929310798645
+      "probability": 0.8472979664802551
     },
     {
       "start": 73.99,
-      "end": 74.09,
+      "end": 74.07,
       "word": " que",
-      "probability": 0.8476879596710205
+      "probability": 0.9126642346382141
     },
     {
-      "start": 74.09,
+      "start": 74.07,
       "end": 74.23,
       "word": " comer",
-      "probability": 0.18693473935127258
+      "probability": 0.3489532470703125
     },
     {
       "start": 74.23,
       "end": 74.37,
       "word": " otra",
-      "probability": 0.9507686495780945
+      "probability": 0.9503000378608704
     },
     {
       "start": 74.37,
-      "end": 76.07,
+      "end": 75.51,
       "word": " vez",
-      "probability": 0.9974147081375122
+      "probability": 0.9990456700325012
     },
     {
-      "start": 76.07,
-      "end": 76.59,
+      "start": 76.27,
+      "end": 76.55,
+      "word": " a",
+      "probability": 0.07695458084344864
+    },
+    {
+      "start": 76.55,
+      "end": 76.81,
+      "word": " ver",
+      "probability": 0.9743777513504028
+    },
+    {
+      "start": 78.85,
+      "end": 79.08,
       "word": " no",
-      "probability": 0.36634647846221924
+      "probability": 0.4185766279697418
     },
     {
-      "start": 76.59,
-      "end": 77.71,
-      "word": " es",
-      "probability": 0.19799894094467163
-    },
-    {
-      "start": 79.18,
-      "end": 79.22,
-      "word": " igual",
-      "probability": 0.35078850388526917
-    },
-    {
-      "start": 79.22,
-      "end": 79.36,
-      "word": " no",
-      "probability": 0.6519401669502258
-    },
-    {
-      "start": 79.36,
-      "end": 79.48,
+      "start": 79.08,
+      "end": 79.42,
       "word": " nos",
-      "probability": 0.651470959186554
+      "probability": 0.18952102959156036
     },
     {
-      "start": 79.48,
-      "end": 79.52,
+      "start": 79.42,
+      "end": 79.54,
       "word": " hace",
-      "probability": 0.7426790595054626
+      "probability": 0.8180733323097229
     },
     {
-      "start": 79.52,
-      "end": 79.76,
+      "start": 79.54,
+      "end": 79.74,
       "word": " falta",
-      "probability": 0.9941370487213135
+      "probability": 0.9920239448547363
     },
     {
-      "start": 80.5,
+      "start": 80.48,
       "end": 80.94,
       "word": " vamos",
-      "probability": 0.12622138857841492
+      "probability": 0.19877323508262634
     },
     {
       "start": 80.94,
-      "end": 81.2,
+      "end": 81.18,
       "word": " clean",
-      "probability": 0.32320764660835266
+      "probability": 0.5598324537277222
     },
     {
-      "start": 81.2,
+      "start": 81.18,
       "end": 81.48,
       "word": " chicos",
-      "probability": 0.9217612147331238
+      "probability": 0.9425300359725952
     },
     {
-      "start": 82.4,
+      "start": 82.38,
       "end": 82.84,
       "word": " we",
-      "probability": 0.045608192682266235
+      "probability": 0.04203631728887558
     },
     {
       "start": 82.84,
       "end": 82.92,
       "word": " do",
-      "probability": 0.9051599502563477
+      "probability": 0.9068209528923035
     },
     {
       "start": 82.92,
       "end": 83.04,
       "word": " it",
-      "probability": 0.9837883710861206
+      "probability": 0.9876387119293213
     },
     {
       "start": 83.04,
-      "end": 83.24,
+      "end": 83.26,
       "word": " clean",
-      "probability": 0.9940131306648254
+      "probability": 0.9930223822593689
     }
   ]
 }

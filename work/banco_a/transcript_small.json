@@ -4,185 +4,185 @@
       "start": 59.95,
       "end": 67.97,
       "text": "Vale, pero antes íbamos el helicóptero, por eso se rayó. Ahora, este es el bueno en teoría, este es el bueno, donde va a parar ahora.",
-      "avg_logprob": -0.4206999325752258,
-      "no_speech_prob": 0.1145249679684639
+      "avg_logprob": -0.3959545255811126,
+      "no_speech_prob": 0.13788965344429016
     },
     {
-      "start": 82.83,
-      "end": 83.71,
-      "text": "Vamos, vamos.",
-      "avg_logprob": -0.4206999325752258,
-      "no_speech_prob": 0.1145249679684639
+      "start": 82.95,
+      "end": 83.75,
+      "text": "¡Vamos! ¡Vamos!",
+      "avg_logprob": -0.3959545255811126,
+      "no_speech_prob": 0.13788965344429016
     }
   ],
   "words": [
     {
       "start": 59.95,
-      "end": 60.53,
+      "end": 60.55,
       "word": " Vale,",
-      "probability": 0.46262413263320923
+      "probability": 0.5184080600738525
     },
     {
-      "start": 60.63,
+      "start": 60.61,
       "end": 60.75,
       "word": " pero",
-      "probability": 0.9773986339569092
+      "probability": 0.973802924156189
     },
     {
       "start": 60.75,
       "end": 61.01,
       "word": " antes",
-      "probability": 0.9906022548675537
+      "probability": 0.9879684448242188
     },
     {
       "start": 61.01,
-      "end": 61.23,
+      "end": 61.25,
       "word": " íbamos",
-      "probability": 0.7212590177853903
+      "probability": 0.7420656482378641
     },
     {
-      "start": 61.23,
-      "end": 61.35,
+      "start": 61.25,
+      "end": 61.37,
       "word": " el",
-      "probability": 0.2511337101459503
+      "probability": 0.20302686095237732
     },
     {
-      "start": 61.35,
+      "start": 61.37,
       "end": 61.83,
       "word": " helicóptero,",
-      "probability": 0.912442684173584
+      "probability": 0.8911316812038421
     },
     {
       "start": 61.83,
       "end": 62.01,
       "word": " por",
-      "probability": 0.9777440428733826
+      "probability": 0.9760711193084717
     },
     {
       "start": 62.01,
       "end": 62.19,
       "word": " eso",
-      "probability": 0.9942622184753418
+      "probability": 0.994141161441803
     },
     {
       "start": 62.19,
       "end": 62.37,
       "word": " se",
-      "probability": 0.9876424074172974
+      "probability": 0.9872501492500305
     },
     {
       "start": 62.37,
       "end": 62.69,
       "word": " rayó.",
-      "probability": 0.9609619975090027
+      "probability": 0.9517539739608765
     },
     {
-      "start": 63.09,
+      "start": 63.13,
       "end": 63.53,
       "word": " Ahora,",
-      "probability": 0.8011584281921387
+      "probability": 0.7767401337623596
     },
     {
-      "start": 64.13,
+      "start": 64.15,
       "end": 65.57,
       "word": " este",
-      "probability": 0.8607824444770813
+      "probability": 0.8568482995033264
     },
     {
       "start": 65.57,
       "end": 65.69,
       "word": " es",
-      "probability": 0.985643744468689
+      "probability": 0.9852485060691833
     },
     {
       "start": 65.69,
       "end": 65.79,
       "word": " el",
-      "probability": 0.9904794096946716
+      "probability": 0.991223931312561
     },
     {
       "start": 65.79,
       "end": 65.99,
       "word": " bueno",
-      "probability": 0.9302352070808411
+      "probability": 0.9195671677589417
     },
     {
       "start": 65.99,
       "end": 66.13,
       "word": " en",
-      "probability": 0.5892528891563416
+      "probability": 0.5422859191894531
     },
     {
       "start": 66.13,
       "end": 66.37,
       "word": " teoría,",
-      "probability": 0.9893931448459625
+      "probability": 0.9877974390983582
     },
     {
-      "start": 66.61,
+      "start": 66.59,
       "end": 66.77,
       "word": " este",
-      "probability": 0.9021509289741516
+      "probability": 0.9082282781600952
     },
     {
       "start": 66.77,
       "end": 66.83,
       "word": " es",
-      "probability": 0.9773957133293152
+      "probability": 0.9808370471000671
     },
     {
       "start": 66.83,
       "end": 66.89,
       "word": " el",
-      "probability": 0.9793534874916077
+      "probability": 0.9690642952919006
     },
     {
       "start": 66.89,
-      "end": 67.11,
+      "end": 67.09,
       "word": " bueno,",
-      "probability": 0.9972297549247742
+      "probability": 0.9970314502716064
     },
     {
-      "start": 67.31,
+      "start": 67.29,
       "end": 67.43,
       "word": " donde",
-      "probability": 0.3744412660598755
+      "probability": 0.43677935004234314
     },
     {
       "start": 67.43,
-      "end": 67.53,
+      "end": 67.55,
       "word": " va",
-      "probability": 0.9888927340507507
+      "probability": 0.9925514459609985
     },
     {
-      "start": 67.53,
-      "end": 67.67,
+      "start": 67.55,
+      "end": 67.69,
       "word": " a",
-      "probability": 0.8241801857948303
+      "probability": 0.8314741253852844
     },
     {
-      "start": 67.67,
-      "end": 67.67,
+      "start": 67.69,
+      "end": 67.69,
       "word": " parar",
-      "probability": 0.9827739000320435
+      "probability": 0.9829075932502747
     },
     {
-      "start": 67.67,
+      "start": 67.69,
       "end": 67.97,
       "word": " ahora.",
-      "probability": 0.9679219722747803
+      "probability": 0.9641106128692627
     },
     {
-      "start": 82.83,
-      "end": 83.27,
-      "word": " Vamos,",
-      "probability": 0.8120290040969849
+      "start": 82.95,
+      "end": 83.35,
+      "word": " ¡Vamos!",
+      "probability": 0.6867183124025663
     },
     {
-      "start": 83.27,
-      "end": 83.71,
-      "word": " vamos.",
-      "probability": 0.8561869263648987
+      "start": 83.35,
+      "end": 83.75,
+      "word": " ¡Vamos!",
+      "probability": 0.919701337814331
     }
   ]
 }
