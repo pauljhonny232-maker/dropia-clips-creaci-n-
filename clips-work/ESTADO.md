@@ -63,3 +63,17 @@ python + faster-whisper; HF bloqueado; modelo CT2 vía npm `@tabatajahoda/clapia
 - `google_drive/` y `clips-work/{sources,renders,frames}/` están git-ignorados → las fuentes se re-descargan de Drive (Picos).
 - Verificación MD5 obligatoria tras cada subida: re-descargar del Drive final y comparar; las versiones malas se mandan a la papelera (nunca borrar definitivo).
 - `fetch_page` SÍ lee la ficha pública de Twitch (metadata), pero no el vídeo.
+
+## Sesión 2026-12-02 (tarde) — Clips 05–10 MONTADOS y SUBIDOS ✅
+- Whisper completado (18 picos). 6 clips elegidos por impacto y recortados los muertos (silencio >3 s cortado, 0,35 s antes / 0,5 s después); sin reeditar nada ya publicado.
+- Nuevo renderer en dos pasadas (`trim_render.py prepare|render`): corta con `-ss/-t` → concat demuxer → pipeline final (mismo formato 2K60, marca #A855F7, subtítulos morados Barlow, `@vegetta777`). El SIGKILL por memoria quedó resuelto.
+- Resultado (todos decode-verificados, 1440x2560 @ ~60 fps, H.264 High, AAC 48 kHz):
+  - 05 Hi_Baby (22_4820s) 55,9 s → `Vegetta_Final_05_Hi_Baby_GTA6_1440x2560_60fps.mp4` (Drive `1jvJw3DBjI8cPf8PaznUyJm8Pkyzlwl0L`)
+  - 06 Atropellito_Travieso (17_1543s) 54,4 s → `1L1BxQlV8D0NJf_b7XorFl0k-lil_gXwO`
+  - 07 El_Osito (15_4750s) 50,2 s → `1n1Re9VZ4t6pP7lMLY2cKsPiU50M48rkc`
+  - 08 Capitulo_4 (09_5095s) 69,9 s → `1MyI74otqEwJPJMwQ2-BCFpDA_-ryxAsn`
+  - 09 Mata_al_Guardia (14_2470s) 62,7 s → `1ED_Kyju7Dx39QdDAtEWab0UCT23mozPW`
+  - 10 Ferrari_911 (12_10860s) 45,2 s → `10nMJAcoogw_5BHfjfm4pIEh7R68gdr20`
+- MD5 locales == md5Checksum que devuelve Drive para los 6 (verificado). Carpeta destino: `Clips_Vegetta_GTA6_Final_1080x1920` (`1IeSr-37y7hQHL7duIfJDQwztoCaQb7_0`), junto a Clip01 y Finales 02–04.
+- Commits: `504a0ff` (pipeline trim + páginas 18 picos) y `a6d07d9` (render dos pasadas). PR #1 actualizado.
+- Los `pages_*.json` de los 6 llevan correcciones de texto a mano (no re-generar con `trim_render.py pages` sin reaplicarlas).
