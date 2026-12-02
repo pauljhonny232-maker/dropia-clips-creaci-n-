@@ -19,7 +19,8 @@ jobs:
           pip install -q yt-dlp imageio-ffmpeg numpy scipy
       - name: Download VOD audio
         run: |
-          yt-dlp --verbose -f Audio_Only -o /tmp/vod_audio.%(ext)s 'https://www.twitch.tv/videos/2946312362' 2>&1 | tee /tmp/vod_download.log
+          set -x
+          yt-dlp --verbose -f 'Audio_Only/bestaudio/best' -o /tmp/vod_audio.%(ext)s 'https://www.twitch.tv/videos/2946312362' 2>&1 | tee /tmp/vod_download.log
           ls -lh /tmp/vod_audio.*
       - name: Correlate existing clips
         run: |
@@ -32,7 +33,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           cp /tmp/vod_download.log scouting/2946312362/match_existing_download.log 2>/dev/null || true
-          git add -f scouting/2946312362/existing_clip_offsets.json scouting/2946312362/match_existing_download.log
+          git add -f scouting/2946312362/match_existing_download.log 2>/dev/null || true
+          git add -f scouting/2946312362/existing_clip_offsets.json 2>/dev/null || true
           git commit -m 'Match existing clips to VOD audio' || true
           git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
           git push origin "HEAD:${{ github.ref_name }}"
