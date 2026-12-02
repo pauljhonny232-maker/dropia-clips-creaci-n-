@@ -16,22 +16,23 @@ jobs:
         with: {python-version: '3.11'}
       - name: Install
         run: pip install -q yt-dlp imageio-ffmpeg
-      - name: Fetch bounded 1080p60 range
+      - name: Fetch chunks below GitHub file limit
         run: |
           mkdir -p ranges
           FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
-          {
+          for SPEC in 3180_3270 3265_3355 3350_3435; do
+            START=${SPEC%_*}; END=${SPEC#*_}
             yt-dlp --ffmpeg-location "$FF" --newline -f 1080p60 \
-              --download-sections '*3180-3435' --force-keyframes-at-cuts \
-              -o 'ranges/raul_3180_3435.%(ext)s' 'https://www.twitch.tv/videos/2946312362'
-            ls -lh ranges/raul_3180_3435.*
-          } 2>&1 | tee ranges/raul_3180_3435.log
+              --download-sections "*${START}-${END}" --force-keyframes-at-cuts \
+              -o "ranges/raul_${SPEC}.%(ext)s" 'https://www.twitch.tv/videos/2946312362'
+            ls -lh "ranges/raul_${SPEC}.mp4"
+          done 2>&1 | tee ranges/raul_chunks.log
       - name: Commit immediately
         if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f ranges/raul_3180_3435.*
-          git commit -m 'Add Raul range' || true
+          git add -f ranges/raul_*
+          git commit -m 'Add Raul range chunks' || true
           git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
-          git push origin "HEAD:${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"
