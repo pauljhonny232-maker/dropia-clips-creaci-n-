@@ -17,6 +17,7 @@ jobs:
       max-parallel: 1
       matrix:
         include:
+          - {name: parche_a, start: 1660, end: 1750}
     steps:
       - uses: actions/checkout@v4
         with: {ref: '${{ github.ref_name }}'}
