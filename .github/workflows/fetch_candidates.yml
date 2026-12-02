@@ -14,13 +14,9 @@ jobs:
     timeout-minutes: 25
     strategy:
       fail-fast: false
-      max-parallel: 1
+      max-parallel: 4
       matrix:
         include:
-          - {name: banco_a, start: 20820, end: 20910}
-          - {name: banco_b, start: 20900, end: 20990}
-          - {name: banco_c, start: 20980, end: 21070}
-          - {name: final_a, start: 25530, end: 25620}
           - {name: final_b, start: 25610, end: 25700}
           - {name: final_c, start: 25690, end: 25780}
           - {name: final_d, start: 25770, end: 25860}
