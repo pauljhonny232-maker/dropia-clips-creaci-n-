@@ -1,0 +1,38 @@
+name: Twitch connectivity probe
+
+on:
+  push:
+    paths:
+      - '.github/workflows/twitch_probe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe Twitch public endpoints
+        run: |
+          set -x
+          curl -sS -o /tmp/vod.html -w 'vod_http=%{http_code} bytes=%{size_download}\n' https://www.twitch.tv/videos/2946312362
+          wc -c /tmp/vod.html
+          python3 - <<'PY'
+          import json, urllib.request
+          body=[{"operationName":"VideoCommentsByOffsetOrCursor","variables":{"videoID":"2946312362","contentOffsetSeconds":0},"extensions":{"persistedQuery":{"version":1,"sha256Hash":"b70a3591ff0f4e0313d126c6a1502d79a1c02baebb288227c582044aa76adf6a"}}}]
+          req=urllib.request.Request('https://gql.twitch.tv/gql',data=json.dumps(body).encode(),headers={'Client-Id':'kimne78kx3ncx6brgo4mv6wki5h1ko','Content-Type':'application/json'})
+          try:
+              data=urllib.request.urlopen(req,timeout=30).read()
+              print('gql bytes',len(data),data[:1000])
+          except Exception as e:
+              print('gql error',repr(e))
+          PY
+      - name: Publish probe result
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp /tmp/vod.html "$RUNNER_TEMP/vod.html" || true
+          gh release create "probe-${{ github.run_id }}" --title "Twitch probe ${{ github.run_id }}" --notes "Temporary connectivity probe" "$RUNNER_TEMP/vod.html" || true

@@ -2,6 +2,7 @@
 # trabajo/, canales.json, copias _antes) queda fuera porque nada lo deja pasar.
 /*
 !.gitignore
+!.github/
 !app.py
 !chat_clips.py
 !montar.py
