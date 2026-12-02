@@ -1,0 +1,444 @@
+{
+  "segments": [
+    {
+      "start": 2.69,
+      "end": 5.09,
+      "text": "Pero baja el brazo, creo que había un puente ahora para entrar.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 5.47,
+      "end": 8.65,
+      "text": "Es aquí, es aquí, es aquí, es aquí.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 18.22,
+      "end": 22.2,
+      "text": "Va a esperar a que alguien aterrize o despegue, ¿vale?",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 37.79,
+      "end": 38.93,
+      "text": "No hay ninguno despegando, ¿no?",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 40.09,
+      "end": 40.81,
+      "text": "Y aterrizando.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 41.73,
+      "end": 42.09,
+      "text": "Creo que no.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 43.63,
+      "end": 44.29,
+      "text": "Creo que no.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 47.02,
+      "end": 47.72,
+      "text": "Ah, fuck.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 48.84,
+      "end": 50.48,
+      "text": "Tengo adrenalina con policía.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 57.84,
+      "end": 59.3,
+      "text": "Oh, usted está. Ah, fuck.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 59.86,
+      "end": 60.28,
+      "text": "Aquí se avise.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    },
+    {
+      "start": 60.86,
+      "end": 61.36,
+      "text": "Está ardiendo.",
+      "avg_logprob": -0.3092845531646162,
+      "no_speech_prob": 0.7022919058799744
+    }
+  ],
+  "words": [
+    {
+      "start": 2.69,
+      "end": 3.13,
+      "word": " Pero",
+      "probability": 0.037645403295755386
+    },
+    {
+      "start": 3.13,
+      "end": 3.25,
+      "word": " baja",
+      "probability": 0.5642681121826172
+    },
+    {
+      "start": 3.25,
+      "end": 3.35,
+      "word": " el",
+      "probability": 0.8579467535018921
+    },
+    {
+      "start": 3.35,
+      "end": 3.61,
+      "word": " brazo,",
+      "probability": 0.9940540492534637
+    },
+    {
+      "start": 3.69,
+      "end": 3.81,
+      "word": " creo",
+      "probability": 0.9841718077659607
+    },
+    {
+      "start": 3.81,
+      "end": 3.97,
+      "word": " que",
+      "probability": 0.9943885207176208
+    },
+    {
+      "start": 3.97,
+      "end": 4.09,
+      "word": " había",
+      "probability": 0.9068343639373779
+    },
+    {
+      "start": 4.09,
+      "end": 4.25,
+      "word": " un",
+      "probability": 0.9831869602203369
+    },
+    {
+      "start": 4.25,
+      "end": 4.55,
+      "word": " puente",
+      "probability": 0.8944283425807953
+    },
+    {
+      "start": 4.55,
+      "end": 4.71,
+      "word": " ahora",
+      "probability": 0.7624313235282898
+    },
+    {
+      "start": 4.71,
+      "end": 4.83,
+      "word": " para",
+      "probability": 0.8735904097557068
+    },
+    {
+      "start": 4.83,
+      "end": 5.09,
+      "word": " entrar.",
+      "probability": 0.9958284497261047
+    },
+    {
+      "start": 5.47,
+      "end": 5.91,
+      "word": " Es",
+      "probability": 0.35273638367652893
+    },
+    {
+      "start": 5.91,
+      "end": 6.71,
+      "word": " aquí,",
+      "probability": 0.9488729238510132
+    },
+    {
+      "start": 6.77,
+      "end": 6.81,
+      "word": " es",
+      "probability": 0.9716612100601196
+    },
+    {
+      "start": 6.81,
+      "end": 6.89,
+      "word": " aquí,",
+      "probability": 0.9952846169471741
+    },
+    {
+      "start": 6.91,
+      "end": 7.61,
+      "word": " es",
+      "probability": 0.9679315686225891
+    },
+    {
+      "start": 7.61,
+      "end": 7.79,
+      "word": " aquí,",
+      "probability": 0.9970062375068665
+    },
+    {
+      "start": 8.11,
+      "end": 8.45,
+      "word": " es",
+      "probability": 0.8858674168586731
+    },
+    {
+      "start": 8.45,
+      "end": 8.65,
+      "word": " aquí.",
+      "probability": 0.9964340925216675
+    },
+    {
+      "start": 18.22,
+      "end": 18.62,
+      "word": " Va",
+      "probability": 0.4630188047885895
+    },
+    {
+      "start": 18.62,
+      "end": 18.72,
+      "word": " a",
+      "probability": 0.9419158101081848
+    },
+    {
+      "start": 18.72,
+      "end": 18.92,
+      "word": " esperar",
+      "probability": 0.9398647546768188
+    },
+    {
+      "start": 18.92,
+      "end": 19.18,
+      "word": " a",
+      "probability": 0.9452160596847534
+    },
+    {
+      "start": 19.18,
+      "end": 19.26,
+      "word": " que",
+      "probability": 0.995590090751648
+    },
+    {
+      "start": 19.26,
+      "end": 19.5,
+      "word": " alguien",
+      "probability": 0.9890437126159668
+    },
+    {
+      "start": 19.5,
+      "end": 19.98,
+      "word": " aterrize",
+      "probability": 0.7430792897939682
+    },
+    {
+      "start": 19.98,
+      "end": 21.42,
+      "word": " o",
+      "probability": 0.5069848299026489
+    },
+    {
+      "start": 21.42,
+      "end": 22.0,
+      "word": " despegue,",
+      "probability": 0.8297431270281473
+    },
+    {
+      "start": 22.06,
+      "end": 22.2,
+      "word": " ¿vale?",
+      "probability": 0.724984422326088
+    },
+    {
+      "start": 37.79,
+      "end": 37.99,
+      "word": " No",
+      "probability": 0.4347057342529297
+    },
+    {
+      "start": 37.99,
+      "end": 38.07,
+      "word": " hay",
+      "probability": 0.7336252927780151
+    },
+    {
+      "start": 38.07,
+      "end": 38.33,
+      "word": " ninguno",
+      "probability": 0.94111368060112
+    },
+    {
+      "start": 38.33,
+      "end": 38.77,
+      "word": " despegando,",
+      "probability": 0.9898734390735626
+    },
+    {
+      "start": 38.85,
+      "end": 38.93,
+      "word": " ¿no?",
+      "probability": 0.9496102333068848
+    },
+    {
+      "start": 40.09,
+      "end": 40.29,
+      "word": " Y",
+      "probability": 0.26108431816101074
+    },
+    {
+      "start": 40.29,
+      "end": 40.81,
+      "word": " aterrizando.",
+      "probability": 0.9055185317993164
+    },
+    {
+      "start": 41.73,
+      "end": 41.89,
+      "word": " Creo",
+      "probability": 0.9628334045410156
+    },
+    {
+      "start": 41.89,
+      "end": 41.99,
+      "word": " que",
+      "probability": 0.9989249110221863
+    },
+    {
+      "start": 41.99,
+      "end": 42.09,
+      "word": " no.",
+      "probability": 0.9933961033821106
+    },
+    {
+      "start": 43.63,
+      "end": 44.05,
+      "word": " Creo",
+      "probability": 0.893517792224884
+    },
+    {
+      "start": 44.05,
+      "end": 44.17,
+      "word": " que",
+      "probability": 0.9966272115707397
+    },
+    {
+      "start": 44.17,
+      "end": 44.29,
+      "word": " no.",
+      "probability": 0.9968174695968628
+    },
+    {
+      "start": 47.02,
+      "end": 47.46,
+      "word": " Ah,",
+      "probability": 0.5302091836929321
+    },
+    {
+      "start": 47.72,
+      "end": 47.72,
+      "word": " fuck.",
+      "probability": 0.6922036409378052
+    },
+    {
+      "start": 48.84,
+      "end": 49.22,
+      "word": " Tengo",
+      "probability": 0.9727648496627808
+    },
+    {
+      "start": 49.22,
+      "end": 49.66,
+      "word": " adrenalina",
+      "probability": 0.8999177515506744
+    },
+    {
+      "start": 49.66,
+      "end": 49.96,
+      "word": " con",
+      "probability": 0.7194977402687073
+    },
+    {
+      "start": 49.96,
+      "end": 50.48,
+      "word": " policía.",
+      "probability": 0.5215241461992264
+    },
+    {
+      "start": 57.84,
+      "end": 58.04,
+      "word": " Oh,",
+      "probability": 0.4098237156867981
+    },
+    {
+      "start": 58.12,
+      "end": 58.18,
+      "word": " usted",
+      "probability": 0.3960610032081604
+    },
+    {
+      "start": 58.18,
+      "end": 58.36,
+      "word": " está.",
+      "probability": 0.9371739029884338
+    },
+    {
+      "start": 58.82,
+      "end": 58.98,
+      "word": " Ah,",
+      "probability": 0.8087535500526428
+    },
+    {
+      "start": 59.1,
+      "end": 59.3,
+      "word": " fuck.",
+      "probability": 0.9942277669906616
+    },
+    {
+      "start": 59.86,
+      "end": 60.04,
+      "word": " Aquí",
+      "probability": 0.18779918551445007
+    },
+    {
+      "start": 60.04,
+      "end": 60.12,
+      "word": " se",
+      "probability": 0.9074031114578247
+    },
+    {
+      "start": 60.12,
+      "end": 60.28,
+      "word": " avise.",
+      "probability": 0.7504408359527588
+    },
+    {
+      "start": 60.86,
+      "end": 61.12,
+      "word": " Está",
+      "probability": 0.5957387685775757
+    },
+    {
+      "start": 61.12,
+      "end": 61.36,
+      "word": " ardiendo.",
+      "probability": 0.8871135413646698
+    }
+  ]
+}
