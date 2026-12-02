@@ -56,3 +56,5 @@ jobs:
             git push origin "HEAD:${{ github.ref_name }}" && break
             sleep 5
           done
+
+# trigger refresh
