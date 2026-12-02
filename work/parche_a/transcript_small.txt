@@ -1,18 +1,17 @@
-0.34-9.24 No a esto esto es mentira no error errores a vale vale vale vale vale vale dice que son fake news chicos
-9.24-11.66 decía yo decía yo
-11.66-14.52 Se corregieron varios errores que impedían que más
-16.48-18.80 estar que digo que hago
-20.42-21.00 Sigo
-21.00-27.62 Se mejoró el funcionamiento de la misión catering truque a éste le hicimos no el cambio de catering
-28.42-30.86 reiniciar el juego ahora solucionó un error error
-30.86-35.90 que podía hacer que la misión apareciera dos veces e impidiera completarla. No, no, no.
-36.66-40.34 Esto no me pasó a mí, eh. Esto no me pasó a mí. Yo tengo una versión especial del juego,
-40.46-48.44 chicos. Andada por Rockstar, sí. Se corrigió un error del capítulo 3 que impidía cambiar
-48.44-52.84 el personaje después de completar la misión Missing Tourist. Se corrigió un error que
-52.84-58.46 provocaba que el marcador de la misión, It's a Date, desaparecía del mapa. Se corrigieron
-58.46-64.79 errores varios. Se corrigieron varios errores relacionados con el clima que
-64.79-67.35 provocaba en que su progresión quedara atascada o cambiara demasiado rápido.
-68.41-72.55 Esto sí que me ha pasado. De todas las cosas que he leído aquí, esto es lo único que me ha pasado.
-72.95-79.31 No me ha llovido casi nunca y siempre que me llueve se me moja el coche un poco y no se ve lluvia,
-79.35-86.17 sabes, cayendo. Así que hemos visto tormentas empezando en el cielo, cosas como
-86.17-89.75 eso nubes negras con rayos y tal
+0.34-3.28 No a esto esto es mentira no error errores
+5.98-10.90 Vale vale vale vale vale dice que son fake news chicos decía yo ya decía yo
+11.62-14.50 Se corregieron varios errores que impedían que más
+16.80-18.96 Que digo que hago
+20.34-20.98 Sigo
+20.98-27.62 Se mejoró el funcionamiento de la misión catering truque a éste le hicimos no el camión de catering
+28.36-30.86 Reiniciar el juego ahora solucionó un error error
+30.86-35.88 que podía hacer que la misión apareciera dos veces e impidiera completarla no no no
+36.52-40.34 esto no pasó a mí esto me pasó a mí yo tengo una versión especial del juego
+40.34-47.08 chicos nada por rockstar se corrigió un error del capítulo 3 que
+47.72-52.04 impedía cambiar el personaje después de completar la misión missing tourist se
+52.04-55.54 corrigió un error que provocaba que el marcador de la misión y chate desaparecía
+55.54-64.79 el mapa. Se corrigieron errores varios. Se corrigieron varios errores relacionados con el clima que
+64.79-69.39 provocaban que su progresión quedara atascada o cambiara demasiado rápido. Esto sí que me ha pasado,
+69.73-73.63 de todas las cosas que he leído aquí, esto es lo único que me ha pasado. No me ha llovido casi
+73.63-81.65 nunca y siempre que me llueve se me moja el coche un poco y no se ve lluvia, ¿sabes? fallando. Así
+81.65-89.79 que hemos visto tormentas empezando en el cielo cosas como esos nubes negras con rayos y tal

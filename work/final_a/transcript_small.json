@@ -4,8 +4,8 @@
       "start": 75.73,
       "end": 76.77,
       "text": "o hacer lo siguiente chicos",
-      "avg_logprob": -0.5368130728602409,
-      "no_speech_prob": 0.05635581910610199
+      "avg_logprob": -0.5150219053030014,
+      "no_speech_prob": 0.044752344489097595
     }
   ],
   "words": [
@@ -13,31 +13,31 @@
       "start": 75.73,
       "end": 76.03,
       "word": " o",
-      "probability": 0.3773873746395111
+      "probability": 0.40433329343795776
     },
     {
       "start": 76.03,
       "end": 76.17,
       "word": " hacer",
-      "probability": 0.2731591761112213
+      "probability": 0.2857707142829895
     },
     {
       "start": 76.17,
       "end": 76.29,
       "word": " lo",
-      "probability": 0.8521812558174133
+      "probability": 0.8469958305358887
     },
     {
       "start": 76.29,
       "end": 76.55,
       "word": " siguiente",
-      "probability": 0.9805335998535156
+      "probability": 0.9797719120979309
     },
     {
       "start": 76.55,
       "end": 76.77,
       "word": " chicos",
-      "probability": 0.9618200659751892
+      "probability": 0.964140772819519
     }
   ]
 }
