@@ -1,0 +1,61 @@
+name: Scout Twitch fast
+
+on:
+  push:
+    paths:
+      - '.github/workflows/scout_fast.yml'
+      - 'scripts/scout_twitch.py'
+  workflow_dispatch:
+    inputs:
+      vod:
+        description: 'ID del VOD'
+        default: '2946312362'
+      login:
+        description: 'Canal'
+        default: 'rubius'
+      top:
+        description: 'Número de picos'
+        default: '60'
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download portable tools
+        run: |
+          mkdir -p bin
+          python3 - <<'PY'
+          import urllib.request, zipfile, io, os
+          url='https://github.com/lay295/TwitchDownloader/releases/download/1.56.6/TwitchDownloaderCLI-1.56.6-Linux-x64.zip'
+          data=urllib.request.urlopen(url, timeout=180).read()
+          print('TwitchDownloader zip',len(data))
+          zipfile.ZipFile(io.BytesIO(data)).extractall('bin')
+          os.chmod('bin/TwitchDownloaderCLI',0o755)
+          PY
+          ls -lh bin/TwitchDownloaderCLI
+          ./bin/TwitchDownloaderCLI --version || true
+      - name: Scout chat and clips
+        run: |
+          mkdir -p scouting/2946312362
+          set -o pipefail
+          timeout 20m python3 scripts/scout_twitch.py 2946312362 --login rubius --top 60 --separacion 45 --saltar 300 2>&1 | tee scouting/2946312362/run.log
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          rm -f scouting/2946312362/chat.json
+          git add -f scouting/2946312362 || true
+          git commit -m 'Scouting rápido VOD 2946312362' || true
+          git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"
