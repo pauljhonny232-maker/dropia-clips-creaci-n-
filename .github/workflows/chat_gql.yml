@@ -1,0 +1,56 @@
+name: Twitch chat peaks (GraphQL)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/chat_gql.yml'
+      - 'scripts/chat_gql.py'
+      - 'scripts/analizar_picos.py'
+  workflow_dispatch:
+    inputs:
+      vod:
+        description: 'ID del VOD'
+        default: '2946312362'
+      paso:
+        description: 'Segundos entre consultas'
+        default: '60'
+
+permissions:
+  contents: write
+
+jobs:
+  chat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download chat in small GraphQL blocks
+        run: |
+          mkdir -p scouting/2946312362
+          timeout 25m python3 scripts/chat_gql.py 2946312362 scouting/2946312362/chat.jsonl --desde 0 --hasta 26000 --paso 60 --pausa 0.10 2>&1 | tee scouting/2946312362/chat_gql.log
+      - name: Score peaks
+        if: always()
+        run: |
+          if [ -s scouting/2946312362/chat.jsonl ]; then
+            python3 scripts/analizar_picos.py scouting/2946312362/chat.jsonl scouting/2946312362/picos_gql.json --top 60 --separacion 45 --saltar 300 | tee scouting/2946312362/picos_gql.log
+          fi
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # El JSONL completo es grande; se conservan picos y una muestra del chat.
+          if [ -f scouting/2946312362/chat.jsonl ]; then
+            wc -l scouting/2946312362/chat.jsonl > scouting/2946312362/chat_wc.txt
+            gzip -9 -c scouting/2946312362/chat.jsonl > scouting/2946312362/chat.jsonl.gz
+            rm scouting/2946312362/chat.jsonl
+          fi
+          git add -f scouting/2946312362
+          git commit -m 'Picos de chat GraphQL del VOD 2946312362' || true
+          git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"
