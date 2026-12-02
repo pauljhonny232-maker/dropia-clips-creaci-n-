@@ -4,9 +4,10 @@ on:
     paths: ['.github/workflows/fetch_assets.yml']
   workflow_dispatch:
     inputs:
-      ranges: {description: 'name=start-end lines', required: false, default: 'raul_a=3180-3270
-raul_b=3265-3355
-raul_c=3350-3435'}
+      ranges:
+        description: 'Comma separated name=start-end (example: raul_a=3180-3270,raul_b=3265-3355)'
+        required: false
+        default: 'raul_a=3180-3270,raul_b=3265-3355,raul_c=3350-3435'
 permissions:
   contents: write
 jobs:
@@ -22,13 +23,11 @@ jobs:
         run: pip install -q yt-dlp imageio-ffmpeg
       - name: Fetch ranges
         env:
-          RANGES: ${{ github.event.inputs.ranges || 'raul_a=3180-3270
-raul_b=3265-3355
-raul_c=3350-3435' }}
+          RANGES: ${{ github.event.inputs.ranges || 'raul_a=3180-3270,raul_b=3265-3355,raul_c=3350-3435' }}
         run: |
           mkdir -p /tmp/assets
           FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
-          printf '%s\n' "$RANGES" > /tmp/ranges.txt
+          printf '%s\n' "$RANGES" | tr ',' '\n' > /tmp/ranges.txt
           while IFS='=' read -r NAME SPAN; do
             [ -z "$NAME" ] && continue
             START=${SPAN%-*}; END=${SPAN#*-}
