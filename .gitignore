@@ -18,5 +18,7 @@
 !bin/
 !guia/
 !web/
+# Pipeline de clips verticales por encargo (scripts y registro; nada de vídeo).
+!split_clips/
 *.pdb
 __pycache__/
