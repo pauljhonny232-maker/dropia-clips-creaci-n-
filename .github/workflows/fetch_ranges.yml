@@ -1,0 +1,55 @@
+name: Fetch selected VOD ranges
+on:
+  push:
+    paths: ['.github/workflows/fetch_ranges.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fetch-ranges-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.ref_name }}'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Install tools
+        run: pip install -q yt-dlp imageio-ffmpeg
+      - name: Download wide editorial ranges sequentially
+        run: |
+          mkdir -p ranges
+          FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
+          fetch() {
+            NAME=$1; START=$2; END=$3
+            if [ -f "ranges/${NAME}.mp4" ]; then echo "exists $NAME"; return 0; fi
+            yt-dlp --ffmpeg-location "$FF" --no-warnings -f 1080p60 \
+              --download-sections "*${START}-${END}" --force-keyframes-at-cuts \
+              -o "ranges/${NAME}.mp4" 'https://www.twitch.tv/videos/2946312362' \
+              > "ranges/${NAME}.log" 2>&1
+            ls -lh "ranges/${NAME}.mp4" | tee -a "ranges/${NAME}.log"
+          }
+          fetch raul_3180_3420 3180 3420
+          fetch banco_20820_21080 20820 21080
+          fetch final_25560_25830 25560 25830
+          fetch carreras_24240_24500 24240 24500
+          fetch platino_13860_14100 13860 14100
+      - name: Commit each file with retry
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for f in ranges/*; do
+            [ -f "$f" ] || continue
+            for try in 1 2 3 4 5; do
+              git add -f "$f"
+              git commit -m "Add $(basename "$f")" || true
+              git fetch origin "${{ github.ref_name }}"
+              git rebase --autostash -X theirs "origin/${{ github.ref_name }}" || git rebase --abort || true
+              if git push origin "HEAD:${{ github.ref_name }}"; then break; fi
+              sleep 5
+            done
+          done
