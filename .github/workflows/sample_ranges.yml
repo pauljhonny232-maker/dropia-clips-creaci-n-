@@ -1,0 +1,37 @@
+name: Sample candidate VOD ranges
+on:
+  push:
+    paths: ['.github/workflows/sample_ranges.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        center: [1140,1680,3300,4740,7260,9450,20940,24360,25680]
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.ref_name }}'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Install yt-dlp
+        run: pip install -q yt-dlp
+      - name: Download 70-second sample
+        run: |
+          mkdir -p samples
+          START=$(python3 -c "print(max(0,${{ matrix.center }}-35))")
+          END=$(python3 -c "print(${{ matrix.center }}+35)")
+          yt-dlp --no-warnings -f 1080p60 --download-sections "*${START}-${END}" --force-keyframes-at-cuts \
+            -o "samples/sample_${{ matrix.center }}.%(ext)s" 'https://www.twitch.tv/videos/2946312362'
+          ls -lh samples/
+      - name: Upload sample artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sample-${{ matrix.center }}
+          path: samples/sample_${{ matrix.center }}.mp4
+          retention-days: 1
+          compression-level: 0
