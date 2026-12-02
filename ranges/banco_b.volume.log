@@ -1,0 +1,39 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'ranges/banco_b.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:01:30.00, start: 0.033333, bitrate: 4366 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4224 kb/s, 60 fps, 60 tbr, 15360 tbn, start 0.033333 (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 130 kb/s, start 0.117333 (default)
+    Metadata:
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0x5bec4c56d200] n_samples: 0
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0x7da290001a40] n_samples: 8630272
+[Parsed_volumedetect_0 @ 0x7da290001a40] mean_volume: -20.9 dB
+[Parsed_volumedetect_0 @ 0x7da290001a40] max_volume: -0.5 dB
+[Parsed_volumedetect_0 @ 0x7da290001a40] histogram_0db: 53
+[Parsed_volumedetect_0 @ 0x7da290001a40] histogram_1db: 165
+[Parsed_volumedetect_0 @ 0x7da290001a40] histogram_2db: 389
+[Parsed_volumedetect_0 @ 0x7da290001a40] histogram_3db: 1048
+[Parsed_volumedetect_0 @ 0x7da290001a40] histogram_4db: 2350
+[Parsed_volumedetect_0 @ 0x7da290001a40] histogram_5db: 5188
+[out#0/null @ 0x5bec4c3b0740] video:0KiB audio:16856KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:01:29.98 bitrate=N/A speed=1.48e+03x elapsed=0:00:00.06    
