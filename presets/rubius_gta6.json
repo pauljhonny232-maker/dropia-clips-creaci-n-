@@ -1,0 +1,25 @@
+{
+  "streamer": "rubius",
+  "source": "1920x1080",
+  "cam": {"crop": "354:264:18:332", "descripcion": "Webcam real izquierda media"},
+  "just_chatting": {"crop": "608:1080:676:0", "descripcion": "Cámara completa para Regla 2"},
+  "solo_habla_con_juego": {"crop": "150:264:120:332", "descripcion": "Solo habla con juego de fondo"},
+  "avatar_wilson": {"crop": "440:330:0:655", "descripcion": "Gato Wilson 3D esquina inferior izquierda"},
+  "gameplay": {"crop": "1008:1038:456:21", "descripcion": "Gameplay centrado, gp_x ajustable"},
+  "detector_camara_real": {
+    "crop": "140:90:255:335",
+    "fps": 5,
+    "criterio": "R>105, R-G>50, B>55",
+    "proporcion_minima": 0.18,
+    "suavizado_segundos": 0.4
+  },
+  "subtitulos": {
+    "split_y": 1076,
+    "full_y": 1880,
+    "font": "Barlow Black",
+    "size": 114,
+    "color_rgb": "#8050F0",
+    "outline": 16,
+    "shadow": 6
+  }
+}
