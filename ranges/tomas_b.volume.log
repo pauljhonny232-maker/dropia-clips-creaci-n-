@@ -12,7 +12,7 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'ranges/tomas_b.mp4':
   Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 131 kb/s, start 0.128000 (default)
     Metadata:
       handler_name    : SoundHandler
-[Parsed_volumedetect_0 @ 0x58e3c6d0d9c0] n_samples: 0
+[Parsed_volumedetect_0 @ 0x55838625b9c0] n_samples: 0
 Stream mapping:
   Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
 Press [q] to stop, [?] for help
@@ -26,15 +26,15 @@ Output #0, null, to 'pipe:':
     Metadata:
       encoder         : Lavc63.1.102 pcm_s16le
       handler_name    : SoundHandler
-[Parsed_volumedetect_0 @ 0x767c34001a40] n_samples: 8628224
-[Parsed_volumedetect_0 @ 0x767c34001a40] mean_volume: -26.4 dB
-[Parsed_volumedetect_0 @ 0x767c34001a40] max_volume: -4.0 dB
-[Parsed_volumedetect_0 @ 0x767c34001a40] histogram_3db: 1
-[Parsed_volumedetect_0 @ 0x767c34001a40] histogram_4db: 25
-[Parsed_volumedetect_0 @ 0x767c34001a40] histogram_5db: 185
-[Parsed_volumedetect_0 @ 0x767c34001a40] histogram_6db: 446
-[Parsed_volumedetect_0 @ 0x767c34001a40] histogram_7db: 1377
-[Parsed_volumedetect_0 @ 0x767c34001a40] histogram_8db: 3150
-[Parsed_volumedetect_0 @ 0x767c34001a40] histogram_9db: 6136
-[out#0/null @ 0x58e3c6af7b00] video:0KiB audio:16852KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:01:29.97 bitrate=N/A speed=1.62e+03x elapsed=0:00:00.05    
+[Parsed_volumedetect_0 @ 0x741dc4001a40] n_samples: 8628224
+[Parsed_volumedetect_0 @ 0x741dc4001a40] mean_volume: -26.4 dB
+[Parsed_volumedetect_0 @ 0x741dc4001a40] max_volume: -4.0 dB
+[Parsed_volumedetect_0 @ 0x741dc4001a40] histogram_3db: 1
+[Parsed_volumedetect_0 @ 0x741dc4001a40] histogram_4db: 25
+[Parsed_volumedetect_0 @ 0x741dc4001a40] histogram_5db: 185
+[Parsed_volumedetect_0 @ 0x741dc4001a40] histogram_6db: 446
+[Parsed_volumedetect_0 @ 0x741dc4001a40] histogram_7db: 1377
+[Parsed_volumedetect_0 @ 0x741dc4001a40] histogram_8db: 3150
+[Parsed_volumedetect_0 @ 0x741dc4001a40] histogram_9db: 6136
+[out#0/null @ 0x558386045b00] video:0KiB audio:16852KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:01:29.97 bitrate=N/A speed=1.47e+03x elapsed=0:00:00.06    
