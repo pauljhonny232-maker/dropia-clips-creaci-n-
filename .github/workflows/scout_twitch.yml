@@ -1,6 +1,10 @@
 name: Scout Twitch VOD
 
 on:
+  push:
+    paths:
+      - '.github/workflows/scout_twitch.yml'
+      - 'scripts/scout_twitch.py'
   workflow_dispatch:
     inputs:
       vod:

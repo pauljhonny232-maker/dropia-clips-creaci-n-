@@ -5,6 +5,16 @@ on:
     paths:
       - '.github/workflows/twitch_probe.yml'
   workflow_dispatch:
+    inputs:
+      vod:
+        description: 'ID del VOD'
+        default: '2946312362'
+      login:
+        description: 'Canal'
+        default: 'rubius'
+      top:
+        description: 'Picos'
+        default: '50'
 
 permissions:
   contents: write
