@@ -15,26 +15,29 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - name: Install tools
+        run: pip install -q yt-dlp imageio-ffmpeg numpy scipy
+      - name: Download and correlate in one step
         run: |
-          pip install -q yt-dlp imageio-ffmpeg numpy scipy
-      - name: Download VOD audio
-        run: |
-          set -x
-          yt-dlp --verbose -f 'Audio_Only/bestaudio/best' -o /tmp/vod_audio.%(ext)s 'https://www.twitch.tv/videos/2946312362' 2>&1 | tee /tmp/vod_download.log
-          ls -lh /tmp/vod_audio.*
-      - name: Correlate existing clips
-        run: |
-          FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
-          VOD=$(ls /tmp/vod_audio.* | head -1)
-          python3 scripts/match_existing.py "$VOD" 'scouting/2946312362/existing_audio/*.mp3' scouting/2946312362/existing_clip_offsets.json --ffmpeg "$FF"
-      - name: Commit matches
+          mkdir -p debug
+          {
+            set -x
+            yt-dlp --newline -f 'Audio_Only/bestaudio/best' -o '/tmp/vod_audio.%(ext)s' 'https://www.twitch.tv/videos/2946312362'
+            ls -lh /tmp/vod_audio.*
+            FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
+            VOD=$(ls /tmp/vod_audio.* | head -1)
+            python3 scripts/match_existing.py "$VOD" 'scouting/2946312362/existing_audio/*.mp3' scouting/2946312362/existing_clip_offsets.json --ffmpeg "$FF"
+          } > debug/match_debug.log 2>&1
+          RC=$?
+          echo rc=$RC
+          tail -40 debug/match_debug.log
+          exit $RC
+      - name: Commit matches and log
         if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          cp /tmp/vod_download.log scouting/2946312362/match_existing_download.log 2>/dev/null || true
-          git add -f scouting/2946312362/match_existing_download.log 2>/dev/null || true
-          git add -f scouting/2946312362/existing_clip_offsets.json 2>/dev/null || true
+          git add -f debug/match_debug.log || true
+          git add -f scouting/2946312362/existing_clip_offsets.json || true
           git commit -m 'Match existing clips to VOD audio' || true
           git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
-          git push origin "HEAD:${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}" || true
