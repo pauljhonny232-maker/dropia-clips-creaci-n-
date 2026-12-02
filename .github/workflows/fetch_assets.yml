@@ -4,7 +4,9 @@ on:
     paths: ['.github/workflows/fetch_assets.yml']
   workflow_dispatch:
     inputs:
-      ranges: {description: 'name=start-end lines', required: false, default: 'raul=3180-3435'}
+      ranges: {description: 'name=start-end lines', required: false, default: 'raul_a=3180-3270
+raul_b=3265-3355
+raul_c=3350-3435'}
 permissions:
   contents: write
 jobs:
@@ -20,7 +22,9 @@ jobs:
         run: pip install -q yt-dlp imageio-ffmpeg
       - name: Fetch ranges
         env:
-          RANGES: ${{ github.event.inputs.ranges || 'raul=3180-3435' }}
+          RANGES: ${{ github.event.inputs.ranges || 'raul_a=3180-3270
+raul_b=3265-3355
+raul_c=3350-3435' }}
         run: |
           mkdir -p /tmp/assets
           FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
@@ -44,6 +48,24 @@ jobs:
             gh release upload "$TAG" "$f" --clobber
           done
           gh release view "$TAG" --json assets --jq '.assets[]|{id,name,size}' | tee /tmp/assets/index.json
+      - name: Commit clips under GitHub size limit
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mkdir -p ranges
+          for f in /tmp/assets/*.mp4; do
+            [ -f "$f" ] || continue
+            SIZE=$(stat -c%s "$f")
+            if [ "$SIZE" -lt 95000000 ]; then
+              cp "$f" ranges/
+              git add -f "$f" 2>/dev/null || true
+              git add -f "ranges/$(basename "$f")"
+              git commit -m "Add source range $(basename "$f")" || true
+              git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+              git push origin "HEAD:${{ github.ref_name }}" || true
+            fi
+          done
       - name: Commit index
         if: always()
         run: |
