@@ -1,7 +1,7 @@
 name: Transcribe candidate ranges with faster-whisper
 on:
   push:
-    paths: ['.github/workflows/transcribe_candidates.yml']
+    paths: ['.github/workflows/transcribe_candidates.yml', 'ranges/**']
   workflow_dispatch:
 permissions:
   contents: write
