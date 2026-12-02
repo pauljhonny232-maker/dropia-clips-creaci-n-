@@ -12,7 +12,7 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'ranges/parche_a.mp4':
   Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 127 kb/s, start 0.117333 (default)
     Metadata:
       handler_name    : SoundHandler
-[Parsed_volumedetect_0 @ 0x5df532af5a40] n_samples: 0
+[Parsed_volumedetect_0 @ 0x64a347652a40] n_samples: 0
 Stream mapping:
   Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
 Press [q] to stop, [?] for help
@@ -26,15 +26,15 @@ Output #0, null, to 'pipe:':
     Metadata:
       encoder         : Lavc63.1.102 pcm_s16le
       handler_name    : SoundHandler
-[Parsed_volumedetect_0 @ 0x76e22c001a40] n_samples: 8630272
-[Parsed_volumedetect_0 @ 0x76e22c001a40] mean_volume: -20.6 dB
-[Parsed_volumedetect_0 @ 0x76e22c001a40] max_volume: -1.0 dB
-[Parsed_volumedetect_0 @ 0x76e22c001a40] histogram_0db: 1
-[Parsed_volumedetect_0 @ 0x76e22c001a40] histogram_1db: 31
-[Parsed_volumedetect_0 @ 0x76e22c001a40] histogram_2db: 110
-[Parsed_volumedetect_0 @ 0x76e22c001a40] histogram_3db: 220
-[Parsed_volumedetect_0 @ 0x76e22c001a40] histogram_4db: 695
-[Parsed_volumedetect_0 @ 0x76e22c001a40] histogram_5db: 2197
-[Parsed_volumedetect_0 @ 0x76e22c001a40] histogram_6db: 5549
-[out#0/null @ 0x5df5328cfac0] video:0KiB audio:16856KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:01:29.98 bitrate=N/A speed=1.05e+03x elapsed=0:00:00.08    
+[Parsed_volumedetect_0 @ 0x76dc40001a40] n_samples: 8630272
+[Parsed_volumedetect_0 @ 0x76dc40001a40] mean_volume: -20.6 dB
+[Parsed_volumedetect_0 @ 0x76dc40001a40] max_volume: -1.0 dB
+[Parsed_volumedetect_0 @ 0x76dc40001a40] histogram_0db: 1
+[Parsed_volumedetect_0 @ 0x76dc40001a40] histogram_1db: 31
+[Parsed_volumedetect_0 @ 0x76dc40001a40] histogram_2db: 110
+[Parsed_volumedetect_0 @ 0x76dc40001a40] histogram_3db: 220
+[Parsed_volumedetect_0 @ 0x76dc40001a40] histogram_4db: 695
+[Parsed_volumedetect_0 @ 0x76dc40001a40] histogram_5db: 2197
+[Parsed_volumedetect_0 @ 0x76dc40001a40] histogram_6db: 5549
+[out#0/null @ 0x64a34742cac0] video:0KiB audio:16856KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:01:29.98 bitrate=N/A speed= 870x elapsed=0:00:00.10    
