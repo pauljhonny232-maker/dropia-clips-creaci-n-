@@ -19,19 +19,29 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - name: Install yt-dlp
-        run: pip install -q yt-dlp
+        run: pip install -q yt-dlp imageio-ffmpeg
       - name: Download 70-second sample
         run: |
           mkdir -p samples
           START=$(python3 -c "print(max(0,${{ matrix.center }}-35))")
           END=$(python3 -c "print(${{ matrix.center }}+35)")
-          yt-dlp --no-warnings -f 1080p60 --download-sections "*${START}-${END}" --force-keyframes-at-cuts \
+          FF=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
+          yt-dlp --ffmpeg-location "$FF" --verbose --no-warnings -f 1080p60 --download-sections "*${START}-${END}" --force-keyframes-at-cuts \
             -o "samples/sample_${{ matrix.center }}.%(ext)s" 'https://www.twitch.tv/videos/2946312362'
-          ls -lh samples/
+          ls -lh samples/ 2>&1 | tee samples/sample_${{ matrix.center }}.log
       - name: Upload sample artifact
         uses: actions/upload-artifact@v4
         with:
           name: sample-${{ matrix.center }}
-          path: samples/sample_${{ matrix.center }}.mp4
+          path: samples/sample_${{ matrix.center }}.*
           retention-days: 1
           compression-level: 0
+      - name: Commit logs
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f samples/
+          git commit -m 'Sample ${{ matrix.center }} logs' || true
+          git pull --rebase -X theirs origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}" || true
