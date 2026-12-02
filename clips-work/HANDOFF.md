@@ -62,6 +62,13 @@ y se recortan los tramos muertos. No reeditar lo ya publicado. Prioridad: **Vege
 - Los 6 finales: MD5 local == md5 server (verificado). Renders locales en `clips-work/renders/` (gitignored).
 - Repo: rama `arena/b86b7a6c-dropia-clips-creaci-n` · PR #1 → https://github.com/pauljhonny232-maker/dropia-clips-creaci-n-/pull/1 · HEAD `bc0e8c2` (pusheado). Regla: **push tras cada commit**.
 
+## LO QUE FALTA (bloqueantes y decisiones) — actualizado 2026-12-02 (noche)
+1. **TheGrefg — falta el metraje** (único bloqueo real). VOD: https://www.twitch.tv/videos/2946594694 («LLEGÓ EL DÍA 🤑 EL GRAN ATRACO 🤑 EL MEJOR JUGADOR DE GTA 6 🤑», 8:49:15, ~249 k vistas, Just Chatting → Grand Theft Auto VI, TheGrefg 12,3 M followers). NO descargable desde el sandbox (Twitch/YouTube/CDN bloqueados; verificado varias veces). La ficha pública sí se lee con fetch_page (solo metadatos). **Pedido al usuario, cualquiera vale:** (a) subir VOD o picos a Drive y decir la carpeta; (b) adjuntar el archivo al chat; (c) URL del archivo en un host permitido (github.com / codeload.github.com / api.github.com / pypi.org / files.pythonhosted.org / registry.npmjs.org). Al recibirlo: crear carpeta destino `Clips_TheGrefg_GTA6_QHD_60fps` (aún NO existe) y aplicar el MISMO flujo con **subtítulos/marca ROJOS** y marca `@thegrefg`.
+2. **Títulos/hashtags** para publicar 02–10 (no dados aún).
+3. **¿Rehacer clip 01** al formato nuevo (2K60, marca morada, sin blur/título)? Pendiente de decisión.
+4. **Papelera de Drive** (carpeta `Clips_Vegetta_GTA6_Final_1080x1920`): 9 archivos en papelera (6 borradores de Clip01 + v1 antiguas de 02/03/04). Preguntar al usuario si vaciarla. Carpeta activa: 10 archivos únicos, sin repetidos. El nombre de la carpeta dice `1080x1920` pero todo su contenido es 1440×2560 — ofrecido renombrarla (pendiente de confirmación).
+5. Colores para futuros streamers (Vegetta #A855F7 morado · TheGrefg rojo).
+
 ## Pendientes
 1. **TheGrefg**: falta el metraje (VOD https://www.twitch.tv/videos/2946594694 «LLEGÓ EL DÍA 🤑 EL GRAN ATRACO 🤑…», 8:49:15, ~249 k vistas, Just Chatting → GTA VI, TheGrefg 12,3 M followers). Bloqueado por red (Twitch/YouTube/CDN no alcanzan) y por ausencia en Drive. Pedir al usuario: subir VOD/picos a Drive o adjuntar archivo o URL en host permitido (github.com / codeload.github.com / pypi.org / registry.npmjs.org). Al recibirlos: crear carpeta destino `Clips_TheGrefg_GTA6_QHD_60fps` y aplicar el MISMO flujo con **subtítulos/marca ROJOS** (handle `@thegrefg`).
 2. Títulos/hashtags para publicar 02–10 (el usuario no los ha pedido/dado aún).
