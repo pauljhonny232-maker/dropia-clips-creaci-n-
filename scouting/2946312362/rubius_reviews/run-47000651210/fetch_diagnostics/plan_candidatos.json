@@ -1,0 +1,609 @@
+{
+  "vod_id": "2946312362",
+  "vod_url": "https://www.twitch.tv/videos/2946312362",
+  "fuente_picos": "/home/runner/work/dropia-clips-creaci-n-/dropia-clips-creaci-n-/scouting/2946312362/picos_gql.json",
+  "criterio": "top 30 picos de chat, separación mínima 120s",
+  "duracion_segmento_s": 75,
+  "clips": [
+    {
+      "n": 1,
+      "pico": 25680,
+      "pico_hms": "07:08:00",
+      "inicio": 25635,
+      "fin": 25710,
+      "inicio_hms": "07:07:15",
+      "fin_hms": "07:08:30",
+      "duracion": 75,
+      "puntos_chat": 66.5,
+      "mensajes_ejemplo": [
+        "Clip forzado",
+        "JAJAJAJAJAJAAJJA",
+        "JAJAJAJAJAJAJAAJ",
+        "JU",
+        "JU"
+      ],
+      "archivo": "fuente_01.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 2,
+      "pico": 7260,
+      "pico_hms": "02:01:00",
+      "inicio": 7215,
+      "fin": 7290,
+      "inicio_hms": "02:00:15",
+      "fin_hms": "02:01:30",
+      "duracion": 75,
+      "puntos_chat": 59.25,
+      "mensajes_ejemplo": [
+        "@marcecristobal no son balas letales",
+        "La munición es no letal pendejo nunca prestas atención",
+        "aim",
+        "aim",
+        "aim :O"
+      ],
+      "archivo": "fuente_02.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 3,
+      "pico": 4740,
+      "pico_hms": "01:19:00",
+      "inicio": 4695,
+      "fin": 4770,
+      "inicio_hms": "01:18:15",
+      "fin_hms": "01:19:30",
+      "duracion": 75,
+      "puntos_chat": 58.25,
+      "mensajes_ejemplo": [
+        "Ajjajajajjajajjajja",
+        "JU",
+        "MIJO",
+        "OMEGALUL  JDKASHDKSAD",
+        "SUS"
+      ],
+      "archivo": "fuente_03.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 4,
+      "pico": 1680,
+      "pico_hms": "00:28:00",
+      "inicio": 1635,
+      "fin": 1710,
+      "inicio_hms": "00:27:15",
+      "fin_hms": "00:28:30",
+      "duracion": 75,
+      "puntos_chat": 57.0,
+      "mensajes_ejemplo": [
+        "...",
+        "Internenlo ya esta delirando",
+        "JAJAJAJAJAJ",
+        "JAJAJAJAJAJA",
+        "JU"
+      ],
+      "archivo": "fuente_04.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 5,
+      "pico": 1140,
+      "pico_hms": "00:19:00",
+      "inicio": 1095,
+      "fin": 1170,
+      "inicio_hms": "00:18:15",
+      "fin_hms": "00:19:30",
+      "duracion": 75,
+      "puntos_chat": 56.5,
+      "mensajes_ejemplo": [
+        "24 hs en la punta del obelisco",
+        "Hola rubius",
+        "VENTE A PERU REY",
+        "War",
+        "War"
+      ],
+      "archivo": "fuente_05.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 6,
+      "pico": 9420,
+      "pico_hms": "02:37:00",
+      "inicio": 9375,
+      "fin": 9450,
+      "inicio_hms": "02:36:15",
+      "fin_hms": "02:37:30",
+      "duracion": 75,
+      "puntos_chat": 56.0,
+      "mensajes_ejemplo": [
+        "Lol",
+        "se asoma el rabos",
+        "@andrea_tomatito rubbH",
+        "@Rubius ERES LA LEYENDA DEL GAMING (para nada comprado este comentario)",
+        "te caen 22222222222222222"
+      ],
+      "archivo": "fuente_06.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 7,
+      "pico": 25500,
+      "pico_hms": "07:05:00",
+      "inicio": 25455,
+      "fin": 25530,
+      "inicio_hms": "07:04:15",
+      "fin_hms": "07:05:30",
+      "duracion": 75,
+      "puntos_chat": 56.0,
+      "mensajes_ejemplo": [
+        "VE A MANDY",
+        "una granadilla aguantara? bart",
+        "A ese coche también se le encogen las bolas con el frio ¿?",
+        "JU lo de la puerta es el verdadero Classic",
+        "catDriving catDriving catDriving catDriving"
+      ],
+      "archivo": "fuente_07.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 8,
+      "pico": 24360,
+      "pico_hms": "06:46:00",
+      "inicio": 24315,
+      "fin": 24390,
+      "inicio_hms": "06:45:15",
+      "fin_hms": "06:46:30",
+      "duracion": 75,
+      "puntos_chat": 55.5,
+      "mensajes_ejemplo": [
+        "AAAA",
+        "holi",
+        "lo que dije, es el flatout2, referencia",
+        "67 67",
+        "bart DrumTime"
+      ],
+      "archivo": "fuente_08.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 9,
+      "pico": 20940,
+      "pico_hms": "05:49:00",
+      "inicio": 20895,
+      "fin": 20970,
+      "inicio_hms": "05:48:15",
+      "fin_hms": "05:49:30",
+      "duracion": 75,
+      "puntos_chat": 55.25,
+      "mensajes_ejemplo": [
+        "Dale",
+        "Rubén si está bug lleva mucho tiempo dando vueltas",
+        "cuanto le falta?",
+        "será q mañana ya se termina ?",
+        "BUG?"
+      ],
+      "archivo": "fuente_09.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 10,
+      "pico": 1320,
+      "pico_hms": "00:22:00",
+      "inicio": 1275,
+      "fin": 1350,
+      "inicio_hms": "00:21:15",
+      "fin_hms": "00:22:30",
+      "duracion": 75,
+      "puntos_chat": 55.0,
+      "mensajes_ejemplo": [
+        "Argentina no rubiu",
+        "Clueless",
+        "TE VAMOS A COJER CHE",
+        "🇵🇾🇵🇾🇵🇾🇵🇾🇵🇾🇵🇾🇵🇾",
+        "Clueless"
+      ],
+      "archivo": "fuente_10.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 11,
+      "pico": 7860,
+      "pico_hms": "02:11:00",
+      "inicio": 7815,
+      "fin": 7890,
+      "inicio_hms": "02:10:15",
+      "fin_hms": "02:11:30",
+      "duracion": 75,
+      "puntos_chat": 55.0,
+      "mensajes_ejemplo": [
+        "Clueless",
+        "Fanservice Jerry",
+        "Jerry",
+        "Jerry",
+        "Jerry  ese we"
+      ],
+      "archivo": "fuente_11.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 12,
+      "pico": 23760,
+      "pico_hms": "06:36:00",
+      "inicio": 23715,
+      "fin": 23790,
+      "inicio_hms": "06:35:15",
+      "fin_hms": "06:36:30",
+      "duracion": 75,
+      "puntos_chat": 55.0,
+      "mensajes_ejemplo": [
+        "xdding",
+        "CatMunch",
+        "INJUGABLE XD ͏",
+        "JAJAJAJA",
+        "JAJAJAJAJAJA"
+      ],
+      "archivo": "fuente_12.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 13,
+      "pico": 10740,
+      "pico_hms": "02:59:00",
+      "inicio": 10695,
+      "fin": 10770,
+      "inicio_hms": "02:58:15",
+      "fin_hms": "02:59:30",
+      "duracion": 75,
+      "puntos_chat": 54.0,
+      "mensajes_ejemplo": [
+        "MAMES MIJO",
+        "ded",
+        "mames",
+        "EL GOAT MI IDOLO",
+        "J"
+      ],
+      "archivo": "fuente_13.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 14,
+      "pico": 7560,
+      "pico_hms": "02:06:00",
+      "inicio": 7515,
+      "fin": 7590,
+      "inicio_hms": "02:05:15",
+      "fin_hms": "02:06:30",
+      "duracion": 75,
+      "puntos_chat": 53.5,
+      "mensajes_ejemplo": [
+        "@AlwaysAlele KJDAKFJKASJKASF",
+        "JU",
+        "JU",
+        "LLEGA",
+        "Ru"
+      ],
+      "archivo": "fuente_14.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 15,
+      "pico": 8520,
+      "pico_hms": "02:22:00",
+      "inicio": 8475,
+      "fin": 8550,
+      "inicio_hms": "02:21:15",
+      "fin_hms": "02:22:30",
+      "duracion": 75,
+      "puntos_chat": 53.0,
+      "mensajes_ejemplo": [
+        "XD",
+        "vro",
+        "BIGA BIGA BIGA",
+        "jason ye",
+        "denis_castillo18 watched 95 consecutive streams and sparked a watch streak! Racha"
+      ],
+      "archivo": "fuente_15.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 16,
+      "pico": 9900,
+      "pico_hms": "02:45:00",
+      "inicio": 9855,
+      "fin": 9930,
+      "inicio_hms": "02:44:15",
+      "fin_hms": "02:45:30",
+      "duracion": 75,
+      "puntos_chat": 53.0,
+      "mensajes_ejemplo": [
+        "JU",
+        "comooooooooooo",
+        "eh",
+        "mmm",
+        "tu"
+      ],
+      "archivo": "fuente_16.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 17,
+      "pico": 19620,
+      "pico_hms": "05:27:00",
+      "inicio": 19575,
+      "fin": 19650,
+      "inicio_hms": "05:26:15",
+      "fin_hms": "05:27:30",
+      "duracion": 75,
+      "puntos_chat": 53.0,
+      "mensajes_ejemplo": [
+        "FeelsStrongMan viejo gagá",
+        "JAJAJAJA",
+        "JAJAJAJAJJAJAJAJAJAJAJJAJA",
+        "JU ͏",
+        "Jajaja 😂😂"
+      ],
+      "archivo": "fuente_17.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 18,
+      "pico": 24780,
+      "pico_hms": "06:53:00",
+      "inicio": 24735,
+      "fin": 24810,
+      "inicio_hms": "06:52:15",
+      "fin_hms": "06:53:30",
+      "duracion": 75,
+      "puntos_chat": 53.0,
+      "mensajes_ejemplo": [
+        "Apuesta",
+        "Clueless llegamos tranki",
+        "MONO",
+        "no le demora nada el coche",
+        "Funciona con la FE O"
+      ],
+      "archivo": "fuente_18.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 19,
+      "pico": 14640,
+      "pico_hms": "04:04:00",
+      "inicio": 14595,
+      "fin": 14670,
+      "inicio_hms": "04:03:15",
+      "fin_hms": "04:04:30",
+      "duracion": 75,
+      "puntos_chat": 52.75,
+      "mensajes_ejemplo": [
+        "GOTY",
+        "POPI",
+        "Ya pago el ahorro familiar ??",
+        "alien  OJOO",
+        "rubbTuerk rubbTuerk"
+      ],
+      "archivo": "fuente_19.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 20,
+      "pico": 19200,
+      "pico_hms": "05:20:00",
+      "inicio": 19155,
+      "fin": 19230,
+      "inicio_hms": "05:19:15",
+      "fin_hms": "05:20:30",
+      "duracion": 75,
+      "puntos_chat": 52.5,
+      "mensajes_ejemplo": [
+        "CatMunch TeaTime",
+        "JAJAJAJAJA",
+        "JU",
+        "YE",
+        "mhm"
+      ],
+      "archivo": "fuente_20.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 21,
+      "pico": 5760,
+      "pico_hms": "01:36:00",
+      "inicio": 5715,
+      "fin": 5790,
+      "inicio_hms": "01:35:15",
+      "fin_hms": "01:36:30",
+      "duracion": 75,
+      "puntos_chat": 52.0,
+      "mensajes_ejemplo": [
+        "JSJAKASJAJKASJASJKAS",
+        "JU",
+        "JU",
+        "JU ͏",
+        "Kreygasm"
+      ],
+      "archivo": "fuente_21.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 22,
+      "pico": 11040,
+      "pico_hms": "03:04:00",
+      "inicio": 10995,
+      "fin": 11070,
+      "inicio_hms": "03:03:15",
+      "fin_hms": "03:04:30",
+      "duracion": 75,
+      "puntos_chat": 52.0,
+      "mensajes_ejemplo": [
+        "Es la mision esa de gta 5 donde michael roba una arma quimica",
+        "Sneak",
+        "Visita cocoteo pon Mandy ok",
+        "eH",
+        "xdi"
+      ],
+      "archivo": "fuente_22.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 23,
+      "pico": 12180,
+      "pico_hms": "03:23:00",
+      "inicio": 12135,
+      "fin": 12210,
+      "inicio_hms": "03:22:15",
+      "fin_hms": "03:23:30",
+      "duracion": 75,
+      "puntos_chat": 52.0,
+      "mensajes_ejemplo": [
+        "Bedge",
+        "Muy buena musica",
+        "cj con mandy",
+        "dancer dancer",
+        "dancin"
+      ],
+      "archivo": "fuente_23.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 24,
+      "pico": 19740,
+      "pico_hms": "05:29:00",
+      "inicio": 19695,
+      "fin": 19770,
+      "inicio_hms": "05:28:15",
+      "fin_hms": "05:29:30",
+      "duracion": 75,
+      "puntos_chat": 52.0,
+      "mensajes_ejemplo": [
+        "@Rubius recién llego q pasoooooooooooo NotLikeThis",
+        "AlienPls",
+        "BUSCA LO DEL RELOJ",
+        "Busca en Youtube",
+        "NOSEQUE NONINO"
+      ],
+      "archivo": "fuente_24.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 25,
+      "pico": 11280,
+      "pico_hms": "03:08:00",
+      "inicio": 11235,
+      "fin": 11310,
+      "inicio_hms": "03:07:15",
+      "fin_hms": "03:08:30",
+      "duracion": 75,
+      "puntos_chat": 51.5,
+      "mensajes_ejemplo": [
+        "@xxcastr0xx Esta en el hotel okak",
+        "no disparaba nunca",
+        "en la polla le diste",
+        "ese no vuelve a caminar",
+        "que rico ese sniper termine"
+      ],
+      "archivo": "fuente_25.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 26,
+      "pico": 2040,
+      "pico_hms": "00:34:00",
+      "inicio": 1995,
+      "fin": 2070,
+      "inicio_hms": "00:33:15",
+      "fin_hms": "00:34:30",
+      "duracion": 75,
+      "puntos_chat": 50.75,
+      "mensajes_ejemplo": [
+        "Pondering",
+        "si es durisimo",
+        "0/3",
+        "No es necesario el profesional",
+        "@alwaysalele VARIEDED?."
+      ],
+      "archivo": "fuente_26.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 27,
+      "pico": 1560,
+      "pico_hms": "00:26:00",
+      "inicio": 1515,
+      "fin": 1590,
+      "inicio_hms": "00:25:15",
+      "fin_hms": "00:26:30",
+      "duracion": 75,
+      "puntos_chat": 50.5,
+      "mensajes_ejemplo": [
+        "As el truco de la bolsa",
+        "Que pesados con el cocoteo..",
+        "Y pondrás cocote ese día",
+        "freddy5garcia subscribed at Tier 1. They've subscribed for 21 months, currently on a 12 month streak! Visita cocoteo",
+        "o7"
+      ],
+      "archivo": "fuente_27.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 28,
+      "pico": 18720,
+      "pico_hms": "05:12:00",
+      "inicio": 18675,
+      "fin": 18750,
+      "inicio_hms": "05:11:15",
+      "fin_hms": "05:12:30",
+      "duracion": 75,
+      "puntos_chat": 50.5,
+      "mensajes_ejemplo": [
+        "POPI",
+        "POPI",
+        "POPI",
+        "POPI  ivaeda",
+        "U U POPI U U"
+      ],
+      "archivo": "fuente_28.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 29,
+      "pico": 23520,
+      "pico_hms": "06:32:00",
+      "inicio": 23475,
+      "fin": 23550,
+      "inicio_hms": "06:31:15",
+      "fin_hms": "06:32:30",
+      "duracion": 75,
+      "puntos_chat": 50.5,
+      "mensajes_ejemplo": [
+        "pog unvoxincxs de gta 7",
+        "rubbComo rubbComo",
+        "banger ͏",
+        "Pásatelo tarde porfa que mañana trabajo",
+        "se va a bajar los pantalones pog"
+      ],
+      "archivo": "fuente_29.mp4",
+      "estado": "pendiente"
+    },
+    {
+      "n": 30,
+      "pico": 24180,
+      "pico_hms": "06:43:00",
+      "inicio": 24135,
+      "fin": 24210,
+      "inicio_hms": "06:42:15",
+      "fin_hms": "06:43:30",
+      "duracion": 75,
+      "puntos_chat": 50.5,
+      "mensajes_ejemplo": [
+        "BegWan BegWan",
+        "GG",
+        "GG",
+        "GGWP",
+        "J"
+      ],
+      "archivo": "fuente_30.mp4",
+      "estado": "pendiente"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "outcome": "success",
+  "download_logs": [
+    "candidato_01.download.txt",
+    "candidato_02.download.txt",
+    "candidato_03.download.txt",
+    "candidato_04.download.txt",
+    "candidato_05.download.txt",
+    "candidato_06.download.txt",
+    "candidato_07.download.txt",
+    "candidato_08.download.txt",
+    "candidato_09.download.txt",
+    "candidato_10.download.txt",
+    "candidato_11.download.txt",
+    "candidato_12.download.txt",
+    "candidato_13.download.txt",
+    "candidato_14.download.txt",
+    "candidato_15.download.txt",
+    "candidato_16.download.txt",
+    "candidato_17.download.txt",
+    "candidato_18.download.txt",
+    "candidato_19.download.txt",
+    "candidato_20.download.txt",
+    "candidato_21.download.txt",
+    "candidato_22.download.txt"
+  ],
+  "volume_checks": [
+    {
+      "candidate": "candidato_01",
+      "mean_volume_db": "-19.5"
+    },
+    {
+      "candidate": "candidato_02",
+      "mean_volume_db": "-18.8"
+    },
+    {
+      "candidate": "candidato_03",
+      "mean_volume_db": "-26.2"
+    },
+    {
+      "candidate": "candidato_04",
+      "mean_volume_db": "-21.4"
+    },
+    {
+      "candidate": "candidato_05",
+      "mean_volume_db": "-20.3"
+    },
+    {
+      "candidate": "candidato_06",
+      "mean_volume_db": "-25.0"
+    },
+    {
+      "candidate": "candidato_07",
+      "mean_volume_db": "-91.0"
+    },
+    {
+      "candidate": "candidato_08",
+      "mean_volume_db": "-20.2"
+    },
+    {
+      "candidate": "candidato_09",
+      "mean_volume_db": "-20.6"
+    },
+    {
+      "candidate": "candidato_10",
+      "mean_volume_db": "-21.2"
+    },
+    {
+      "candidate": "candidato_11",
+      "mean_volume_db": "-22.6"
+    },
+    {
+      "candidate": "candidato_12",
+      "mean_volume_db": "-91.0"
+    },
+    {
+      "candidate": "candidato_13",
+      "mean_volume_db": "-23.6"
+    },
+    {
+      "candidate": "candidato_14",
+      "mean_volume_db": "-28.9"
+    },
+    {
+      "candidate": "candidato_15",
+      "mean_volume_db": "-20.5"
+    },
+    {
+      "candidate": "candidato_16",
+      "mean_volume_db": "-25.9"
+    },
+    {
+      "candidate": "candidato_17",
+      "mean_volume_db": "-23.1"
+    },
+    {
+      "candidate": "candidato_18",
+      "mean_volume_db": "-21.7"
+    },
+    {
+      "candidate": "candidato_19",
+      "mean_volume_db": "-91.0"
+    },
+    {
+      "candidate": "candidato_20",
+      "mean_volume_db": "-22.6"
+    },
+    {
+      "candidate": "candidato_21",
+      "mean_volume_db": "-22.8"
+    },
+    {
+      "candidate": "candidato_22",
+      "mean_volume_db": "-21.9"
+    }
+  ]
+}

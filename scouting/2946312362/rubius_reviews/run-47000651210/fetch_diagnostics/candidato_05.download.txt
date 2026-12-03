@@ -1,0 +1,162 @@
+
+===== intento 1 (exit 0) =====
+[twitch:vod] Extracting URL: [URL redactada]
+[twitch:vod] 2946312362: Downloading stream metadata GraphQL
+[twitch:vod] 2946312362: Downloading video access token GraphQL
+[twitch:vod] 2946312362: Downloading m3u8 information
+[twitch:vod] 2946312362: Downloading storyboard metadata JSON
+[info] v2946312362: Downloading 1 format(s): 1080p60
+[info] v2946312362: Downloading 1 time ranges: 1095.0-1170.0
+[download] Destination: work/rubius_batch/fuentes/candidato_05.mp4
+[download] Download completed
+[VideoRemuxer] Not remuxing media file "work/rubius_batch/fuentes/candidato_05.mp4"; already is in target format mp4
+[in#0 @ 0x5b2f26850d80] Opening '[URL redactada] for reading
+[in#0 @ 0x5b2f26850d80] Opening '[URL redactada] for reading
+[in#0 @ 0x5b2f26850d80] Opening '[URL redactada] for reading
+Input #0, hls, from '[URL redactada]
+  Duration: 07:23:50.00, start: 64.001000, bitrate: 0 kb/s
+  Program 0 
+    Metadata:
+      variant_bitrate : 0
+  Stream #0:0[0x0](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 2 kb/s, start 64.001000 (default)
+    Metadata:
+      variant_bitrate : 0
+      handler_name    : SoundHandler
+      major_brand     : mp42
+      minor_version   : 1
+      compatible_brands: isommp42dashavc1iso6hlsf
+  Stream #0:1[0x0](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p, 1920x1080, 8865 kb/s, 59.94 fps, 60 tbr, 1000k tbn, start 64.001000 (default)
+    Metadata:
+      variant_bitrate : 0
+      handler_name    : VideoHandler
+Stream mapping:
+  Stream #0:1 -> #0:0 (h264 (native) -> h264 (libx264))
+  Stream #0:0 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+[in#0/hls @ 0x5b2f26850d80] Opening '[URL redactada] for reading
+[in#0/hls @ 0x5b2f26850d80] Opening '[URL redactada] for reading
+[in#0/hls @ 0x5b2f26850d80] Opening '[URL redactada] for reading
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b2f269c54c0] Found duplicated MOOV Atom. Skipped it
+[libx264 @ 0x5b2f269e3900] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x5b2f269e3900] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 0x5b2f269e3900] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - [URL redactada] - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'file:work/rubius_batch/fuentes/candidato_05.mp4.part':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1920x1080, q=2-31, 60 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 libx264
+      variant_bitrate : 0
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 aac
+      variant_bitrate : 0
+      handler_name    : SoundHandler
+      major_brand     : mp42
+      minor_version   : 1
+      compatible_brands: isommp42dashavc1iso6hlsf
+frame=    2 fps=2.0 q=31.0 size=       0KiB time=00:00:01.08 bitrate=   0.4kbits/s speed=1.09x elapsed=0:00:01.00    
+frame=   65 fps= 43 q=31.0 size=       0KiB time=00:00:02.17 bitrate=   0.2kbits/s speed=1.45x elapsed=0:00:01.50    
+frame=  130 fps= 65 q=31.0 size=     256KiB time=00:00:03.15 bitrate= 664.3kbits/s speed=1.58x elapsed=0:00:02.00    
+frame=  194 fps= 78 q=31.0 size=     256KiB time=00:00:04.37 bitrate= 479.6kbits/s speed=1.75x elapsed=0:00:02.50    
+[https @ 0x71fe28001300] Opening '[URL redactada] for reading
+frame=  247 fps= 82 q=31.0 size=     256KiB time=00:00:04.97 bitrate= 422.0kbits/s speed=1.66x elapsed=0:00:03.00    
+frame=  296 fps= 84 q=31.0 size=     768KiB time=00:00:06.03 bitrate=1042.2kbits/s speed=1.72x elapsed=0:00:03.50    
+frame=  356 fps= 89 q=31.0 size=     768KiB time=00:00:07.08 bitrate= 888.3kbits/s speed=1.77x elapsed=0:00:04.00    
+frame=  418 fps= 93 q=31.0 size=     768KiB time=00:00:08.14 bitrate= 772.1kbits/s speed=1.81x elapsed=0:00:04.50    
+frame=  480 fps= 96 q=31.0 size=    1024KiB time=00:00:09.08 bitrate= 923.1kbits/s speed=1.82x elapsed=0:00:05.00    
+frame=  541 fps= 98 q=31.0 size=    1280KiB time=00:00:10.04 bitrate=1043.6kbits/s speed=1.82x elapsed=0:00:05.50    
+frame=  603 fps=100 q=31.0 size=    1280KiB time=00:00:11.09 bitrate= 945.3kbits/s speed=1.85x elapsed=0:00:06.01    
+frame=  665 fps=102 q=31.0 size=    1536KiB time=00:00:12.16 bitrate=1034.8kbits/s speed=1.87x elapsed=0:00:06.51    
+frame=  727 fps=104 q=31.0 size=    1536KiB time=00:00:13.05 bitrate= 963.8kbits/s speed=1.86x elapsed=0:00:07.01    
+frame=  787 fps=105 q=31.0 size=    1792KiB time=00:00:14.25 bitrate=1030.2kbits/s speed= 1.9x elapsed=0:00:07.51    
+[https @ 0x71fe2801b040] Opening '[URL redactada] for reading
+frame=  847 fps=106 q=31.0 size=    2048KiB time=00:00:14.97 bitrate=1120.3kbits/s speed=1.87x elapsed=0:00:08.01    
+frame=  894 fps=105 q=31.0 size=    2048KiB time=00:00:15.97 bitrate=1050.0kbits/s speed=1.88x elapsed=0:00:08.51    
+frame=  959 fps=106 q=31.0 size=    2048KiB time=00:00:16.98 bitrate= 988.0kbits/s speed=1.88x elapsed=0:00:09.01    
+frame= 1024 fps=108 q=31.0 size=    2304KiB time=00:00:18.15 bitrate=1039.7kbits/s speed=1.91x elapsed=0:00:09.51    
+frame= 1091 fps=109 q=31.0 size=    2560KiB time=00:00:19.24 bitrate=1089.9kbits/s speed=1.92x elapsed=0:00:10.01    
+frame= 1158 fps=110 q=31.0 size=    2560KiB time=00:00:20.37 bitrate=1029.4kbits/s speed=1.94x elapsed=0:00:10.51    
+frame= 1222 fps=111 q=31.0 size=    2560KiB time=00:00:21.37 bitrate= 981.1kbits/s speed=1.94x elapsed=0:00:11.01    
+frame= 1276 fps=111 q=31.0 size=    2816KiB time=00:00:22.35 bitrate=1031.8kbits/s speed=1.94x elapsed=0:00:11.51    
+frame= 1341 fps=112 q=31.0 size=    3072KiB time=00:00:23.31 bitrate=1079.3kbits/s speed=1.94x elapsed=0:00:12.01    
+frame= 1404 fps=112 q=31.0 size=    3072KiB time=00:00:24.46 bitrate=1028.5kbits/s speed=1.95x elapsed=0:00:12.51    
+[https @ 0x71fe28001300] Opening '[URL redactada] for reading
+frame= 1467 fps=113 q=31.0 size=    3328KiB time=00:00:25.62 bitrate=1064.1kbits/s speed=1.97x elapsed=0:00:13.01    
+frame= 1525 fps=113 q=31.0 size=    3584KiB time=00:00:26.47 bitrate=1109.0kbits/s speed=1.96x elapsed=0:00:13.51    
+frame= 1589 fps=113 q=31.0 size=    3584KiB time=00:00:27.52 bitrate=1066.9kbits/s speed=1.96x elapsed=0:00:14.02    
+frame= 1652 fps=114 q=31.0 size=    3584KiB time=00:00:28.56 bitrate=1027.8kbits/s speed=1.97x elapsed=0:00:14.52    
+frame= 1714 fps=114 q=31.0 size=    3840KiB time=00:00:29.71 bitrate=1058.6kbits/s speed=1.98x elapsed=0:00:15.02    
+frame= 1775 fps=114 q=31.0 size=    4096KiB time=00:00:30.65 bitrate=1094.6kbits/s speed=1.97x elapsed=0:00:15.52    
+frame= 1840 fps=115 q=31.0 size=    4096KiB time=00:00:31.50 bitrate=1064.9kbits/s speed=1.97x elapsed=0:00:16.02    
+frame= 1903 fps=115 q=31.0 size=    4352KiB time=00:00:32.89 bitrate=1083.8kbits/s speed=1.99x elapsed=0:00:16.52    
+frame= 1968 fps=116 q=31.0 size=    4352KiB time=00:00:33.83 bitrate=1053.7kbits/s speed=1.99x elapsed=0:00:17.02    
+frame= 2024 fps=115 q=31.0 size=    4608KiB time=00:00:34.90 bitrate=1081.6kbits/s speed=1.99x elapsed=0:00:17.52    
+[https @ 0x71fe2801b040] Opening '[URL redactada] for reading
+frame= 2089 fps=116 q=31.0 size=    4864KiB time=00:00:35.94 bitrate=1108.5kbits/s speed=1.99x elapsed=0:00:18.02    
+frame= 2150 fps=116 q=31.0 size=    4864KiB time=00:00:36.90 bitrate=1079.6kbits/s speed=1.99x elapsed=0:00:18.52    
+frame= 2216 fps=116 q=31.0 size=    4864KiB time=00:00:38.03 bitrate=1047.6kbits/s speed=   2x elapsed=0:00:19.02    
+frame= 2271 fps=116 q=31.0 size=    5120KiB time=00:00:38.89 bitrate=1078.5kbits/s speed=1.99x elapsed=0:00:19.53    
+frame= 2338 fps=117 q=31.0 size=    5376KiB time=00:00:39.93 bitrate=1102.8kbits/s speed=1.99x elapsed=0:00:20.03    
+frame= 2400 fps=117 q=31.0 size=    5376KiB time=00:00:41.08 bitrate=1071.9kbits/s speed=   2x elapsed=0:00:20.53    
+frame= 2465 fps=117 q=31.0 size=    5632KiB time=00:00:42.17 bitrate=1093.9kbits/s speed=2.01x elapsed=0:00:21.03    
+frame= 2521 fps=117 q=31.0 size=    5888KiB time=00:00:43.09 bitrate=1119.3kbits/s speed=   2x elapsed=0:00:21.53    
+frame= 2586 fps=117 q=31.0 size=    5888KiB time=00:00:44.26 bitrate=1089.6kbits/s speed=2.01x elapsed=0:00:22.03    
+[https @ 0x71fe28001300] Opening '[URL redactada] for reading
+frame= 2647 fps=117 q=31.0 size=    5888KiB time=00:00:44.97 bitrate=1072.6kbits/s speed=   2x elapsed=0:00:22.53    
+frame= 2712 fps=118 q=31.0 size=    6144KiB time=00:00:46.14 bitrate=1090.8kbits/s speed=   2x elapsed=0:00:23.03    
+frame= 2774 fps=118 q=31.0 size=    6400KiB time=00:00:47.18 bitrate=1111.0kbits/s speed=   2x elapsed=0:00:23.53    
+frame= 2842 fps=118 q=31.0 size=    6400KiB time=00:00:48.40 bitrate=1083.1kbits/s speed=2.01x elapsed=0:00:24.03    
+frame= 2905 fps=118 q=31.0 size=    6400KiB time=00:00:49.53 bitrate=1058.4kbits/s speed=2.02x elapsed=0:00:24.53    
+frame= 2972 fps=119 q=31.0 size=    6656KiB time=00:00:50.68 bitrate=1075.7kbits/s speed=2.02x elapsed=0:00:25.03    
+frame= 3032 fps=119 q=31.0 size=    6912KiB time=00:00:51.54 bitrate=1098.6kbits/s speed=2.02x elapsed=0:00:25.53    
+frame= 3094 fps=119 q=31.0 size=    6912KiB time=00:00:52.69 bitrate=1074.6kbits/s speed=2.02x elapsed=0:00:26.03    
+frame= 3160 fps=119 q=31.0 size=    7168KiB time=00:00:53.82 bitrate=1091.0kbits/s speed=2.03x elapsed=0:00:26.54    
+frame= 3221 fps=119 q=31.0 size=    7168KiB time=00:00:54.89 bitrate=1069.8kbits/s speed=2.03x elapsed=0:00:27.04    
+[https @ 0x71fe2801b040] Opening '[URL redactada] for reading
+frame= 3275 fps=119 q=31.0 size=    7424KiB time=00:00:55.72 bitrate=1091.4kbits/s speed=2.02x elapsed=0:00:27.54    
+frame= 3338 fps=119 q=31.0 size=    7680KiB time=00:00:56.78 bitrate=1107.9kbits/s speed=2.03x elapsed=0:00:28.04    
+frame= 3402 fps=119 q=31.0 size=    7680KiB time=00:00:57.81 bitrate=1088.2kbits/s speed=2.03x elapsed=0:00:28.54    
+frame= 3467 fps=119 q=31.0 size=    7680KiB time=00:00:58.90 bitrate=1068.1kbits/s speed=2.03x elapsed=0:00:29.04    
+frame= 3523 fps=119 q=31.0 size=    8192KiB time=00:00:59.84 bitrate=1121.5kbits/s speed=2.03x elapsed=0:00:29.54    
+frame= 3581 fps=119 q=31.0 size=    8192KiB time=00:01:00.80 bitrate=1103.8kbits/s speed=2.02x elapsed=0:00:30.04    
+frame= 3644 fps=119 q=31.0 size=    8192KiB time=00:01:01.71 bitrate=1087.4kbits/s speed=2.02x elapsed=0:00:30.54    
+frame= 3709 fps=119 q=31.0 size=    8448KiB time=00:01:02.89 bitrate=1100.4kbits/s speed=2.03x elapsed=0:00:31.04    
+frame= 3770 fps=120 q=31.0 size=    8704KiB time=00:01:03.93 bitrate=1115.2kbits/s speed=2.03x elapsed=0:00:31.54    
+frame= 3831 fps=120 q=31.0 size=    8704KiB time=00:01:04.89 bitrate=1098.7kbits/s speed=2.02x elapsed=0:00:32.04    
+[https @ 0x71fe28001300] Opening '[URL redactada] for reading
+frame= 3897 fps=120 q=31.0 size=    8704KiB time=00:01:05.94 bitrate=1081.3kbits/s speed=2.03x elapsed=0:00:32.55    
+frame= 3961 fps=120 q=31.0 size=    8960KiB time=00:01:07.20 bitrate=1092.3kbits/s speed=2.03x elapsed=0:00:33.05    
+frame= 4021 fps=120 q=31.0 size=    9216KiB time=00:01:08.16 bitrate=1107.7kbits/s speed=2.03x elapsed=0:00:33.55    
+frame= 4087 fps=120 q=31.0 size=    9216KiB time=00:01:09.07 bitrate=1092.9kbits/s speed=2.03x elapsed=0:00:34.05    
+frame= 4152 fps=120 q=31.0 size=    9216KiB time=00:01:10.22 bitrate=1075.0kbits/s speed=2.03x elapsed=0:00:34.55    
+frame= 4213 fps=120 q=31.0 size=    9472KiB time=00:01:11.21 bitrate=1089.7kbits/s speed=2.03x elapsed=0:00:35.05    
+frame= 4274 fps=120 q=31.0 size=    9728KiB time=00:01:12.25 bitrate=1102.9kbits/s speed=2.03x elapsed=0:00:35.55    
+frame= 4336 fps=120 q=31.0 size=    9728KiB time=00:01:13.40 bitrate=1085.6kbits/s speed=2.04x elapsed=0:00:36.05    
+frame= 4399 fps=120 q=31.0 size=    9984KiB time=00:01:14.47 bitrate=1098.2kbits/s speed=2.04x elapsed=0:00:36.55    
+[https @ 0x71fe2801b040] Opening '[URL redactada] for reading
+frame= 4447 fps=120 q=31.0 size=    9984KiB time=00:01:14.10 bitrate=1103.8kbits/s speed=   2x elapsed=0:00:37.05    
+[out#0/mp4 @ 0x5b2f269d6740] video:8994KiB audio:1198KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.161000%
+frame= 4500 fps=120 q=-1.0 Lsize=   10310KiB time=00:01:15.00 bitrate=1126.2kbits/s speed=2.01x elapsed=0:00:37.40    
+[libx264 @ 0x5b2f269e3900] frame I:18    Avg QP:18.03  size:225069
+[libx264 @ 0x5b2f269e3900] frame P:1138  Avg QP:20.38  size:  3466
+[libx264 @ 0x5b2f269e3900] frame B:3344  Avg QP:25.04  size:   363
+[libx264 @ 0x5b2f269e3900] consecutive B-frames:  0.7%  0.6%  0.4% 98.3%
+[libx264 @ 0x5b2f269e3900] mb I  I16..4: 17.2% 31.7% 51.1%
+[libx264 @ 0x5b2f269e3900] mb P  I16..4:  0.3%  0.3%  0.0%  P16..4:  9.8%  1.0%  0.9%  0.0%  0.0%    skip:87.6%
+[libx264 @ 0x5b2f269e3900] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8:  3.3%  0.0%  0.0%  direct: 0.0%  skip:96.6%  L0:30.8% L1:68.5% BI: 0.7%
+[libx264 @ 0x5b2f269e3900] 8x8 transform intra:37.6% inter:79.3%
+[libx264 @ 0x5b2f269e3900] coded y,uvDC,uvAC intra: 42.8% 61.4% 41.2% inter: 0.5% 1.8% 0.1%
+[libx264 @ 0x5b2f269e3900] i16 v,h,dc,p: 29% 36%  6% 29%
+[libx264 @ 0x5b2f269e3900] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 18% 40%  2%  3%  3%  4%  2%  3%
+[libx264 @ 0x5b2f269e3900] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 21% 11%  6%  7%  7%  6%  7%  5%
+[libx264 @ 0x5b2f269e3900] i8c dc,h,v,p: 47% 29% 19%  5%
+[libx264 @ 0x5b2f269e3900] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x5b2f269e3900] ref P L0: 77.0%  5.4% 11.1%  6.5%
+[libx264 @ 0x5b2f269e3900] ref B L0: 82.9% 15.5%  1.7%
+[libx264 @ 0x5b2f269e3900] ref B L1: 97.2%  2.8%
+[libx264 @ 0x5b2f269e3900] kb/s:982.31
+[aac @ 0x5b2f26bfd780] Qavg: 637.143
