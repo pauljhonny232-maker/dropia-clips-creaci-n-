@@ -20,3 +20,8 @@
 !web/
 *.pdb
 __pycache__/
+!clips-work/
+clips-work/sources/
+clips-work/renders/
+clips-work/frames/
+clips-work/tmp_model/

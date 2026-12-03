@@ -1,0 +1,123 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.21,0:00:00.79,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}nunca{\r} tropeyes a\Nvuestra novia porque
+Dialogue: 0,0:00:00.79,0:00:01.23,Sub,,0,0,0,{\pos(720,1144)}nunca {\c&H00FC84C0&\fscx108\fscy108}tropeyes{\r} a\Nvuestra novia porque
+Dialogue: 0,0:00:01.23,0:00:01.35,Sub,,0,0,0,{\pos(720,1144)}nunca tropeyes {\c&H00FC84C0&\fscx108\fscy108}a{\r}\Nvuestra novia porque
+Dialogue: 0,0:00:01.35,0:00:01.61,Sub,,0,0,0,{\pos(720,1144)}nunca tropeyes a\N{\c&H00FC84C0&\fscx108\fscy108}vuestra{\r} novia porque
+Dialogue: 0,0:00:01.61,0:00:01.89,Sub,,0,0,0,{\pos(720,1144)}nunca tropeyes a\Nvuestra {\c&H00FC84C0&\fscx108\fscy108}novia{\r} porque
+Dialogue: 0,0:00:01.89,0:00:02.17,Sub,,0,0,0,{\pos(720,1144)}nunca tropeyes a\Nvuestra novia {\c&H00FC84C0&\fscx108\fscy108}porque{\r}
+Dialogue: 0,0:00:02.17,0:00:02.29,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}se{\r} lo puede tomar a\Nmal,
+Dialogue: 0,0:00:02.29,0:00:02.37,Sub,,0,0,0,{\pos(720,1144)}se {\c&H00FC84C0&\fscx108\fscy108}lo{\r} puede tomar a\Nmal,
+Dialogue: 0,0:00:02.37,0:00:02.53,Sub,,0,0,0,{\pos(720,1144)}se lo {\c&H00FC84C0&\fscx108\fscy108}puede{\r} tomar a\Nmal,
+Dialogue: 0,0:00:02.53,0:00:02.69,Sub,,0,0,0,{\pos(720,1144)}se lo puede {\c&H00FC84C0&\fscx108\fscy108}tomar{\r} a\Nmal,
+Dialogue: 0,0:00:02.69,0:00:02.79,Sub,,0,0,0,{\pos(720,1144)}se lo puede tomar {\c&H00FC84C0&\fscx108\fscy108}a{\r}\Nmal,
+Dialogue: 0,0:00:02.79,0:00:03.07,Sub,,0,0,0,{\pos(720,1144)}se lo puede tomar a\N{\c&H00FC84C0&\fscx108\fscy108}mal,{\r}
+Dialogue: 0,0:00:03.07,0:00:03.55,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}es{\r} verdad que es un\Npoquito
+Dialogue: 0,0:00:03.55,0:00:03.81,Sub,,0,0,0,{\pos(720,1144)}es {\c&H00FC84C0&\fscx108\fscy108}verdad{\r} que es un\Npoquito
+Dialogue: 0,0:00:03.81,0:00:04.09,Sub,,0,0,0,{\pos(720,1144)}es verdad {\c&H00FC84C0&\fscx108\fscy108}que{\r} es un\Npoquito
+Dialogue: 0,0:00:04.09,0:00:04.19,Sub,,0,0,0,{\pos(720,1144)}es verdad que {\c&H00FC84C0&\fscx108\fscy108}es{\r} un\Npoquito
+Dialogue: 0,0:00:04.19,0:00:04.27,Sub,,0,0,0,{\pos(720,1144)}es verdad que es {\c&H00FC84C0&\fscx108\fscy108}un{\r}\Npoquito
+Dialogue: 0,0:00:04.27,0:00:04.45,Sub,,0,0,0,{\pos(720,1144)}es verdad que es un\N{\c&H00FC84C0&\fscx108\fscy108}poquito{\r}
+Dialogue: 0,0:00:04.45,0:00:05.31,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}tiquimiquís,{\r} un\Natropello,
+Dialogue: 0,0:00:05.31,0:00:06.71,Sub,,0,0,0,{\pos(720,1144)}tiquimiquís, {\c&H00FC84C0&\fscx108\fscy108}un{\r}\Natropello,
+Dialogue: 0,0:00:06.71,0:00:07.53,Sub,,0,0,0,{\pos(720,1144)}tiquimiquís, un\N{\c&H00FC84C0&\fscx108\fscy108}atropello,{\r}
+Dialogue: 0,0:00:07.53,0:00:08.53,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}ha{\r} bajado nuestra\Nrelación un poquito,
+Dialogue: 0,0:00:08.53,0:00:08.91,Sub,,0,0,0,{\pos(720,1144)}ha {\c&H00FC84C0&\fscx108\fscy108}bajado{\r} nuestra\Nrelación un poquito,
+Dialogue: 0,0:00:08.91,0:00:09.21,Sub,,0,0,0,{\pos(720,1144)}ha bajado {\c&H00FC84C0&\fscx108\fscy108}nuestra{\r}\Nrelación un poquito,
+Dialogue: 0,0:00:09.21,0:00:09.73,Sub,,0,0,0,{\pos(720,1144)}ha bajado nuestra\N{\c&H00FC84C0&\fscx108\fscy108}relación{\r} un poquito,
+Dialogue: 0,0:00:09.73,0:00:09.85,Sub,,0,0,0,{\pos(720,1144)}ha bajado nuestra\Nrelación {\c&H00FC84C0&\fscx108\fscy108}un{\r} poquito,
+Dialogue: 0,0:00:09.85,0:00:10.31,Sub,,0,0,0,{\pos(720,1144)}ha bajado nuestra\Nrelación un {\c&H00FC84C0&\fscx108\fscy108}poquito,{\r}
+Dialogue: 0,0:00:10.31,0:00:11.37,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}sí,{\r} sí,
+Dialogue: 0,0:00:11.37,0:00:13.07,Sub,,0,0,0,{\pos(720,1144)}sí, {\c&H00FC84C0&\fscx108\fscy108}sí,{\r}
+Dialogue: 0,0:00:13.07,0:00:14.09,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}sí{\r} pero por un atropello,\Nque
+Dialogue: 0,0:00:14.09,0:00:14.53,Sub,,0,0,0,{\pos(720,1144)}sí {\c&H00FC84C0&\fscx108\fscy108}pero{\r} por un atropello,\Nque
+Dialogue: 0,0:00:14.53,0:00:14.75,Sub,,0,0,0,{\pos(720,1144)}sí pero {\c&H00FC84C0&\fscx108\fscy108}por{\r} un atropello,\Nque
+Dialogue: 0,0:00:14.75,0:00:14.89,Sub,,0,0,0,{\pos(720,1144)}sí pero por {\c&H00FC84C0&\fscx108\fscy108}un{\r} atropello,\Nque
+Dialogue: 0,0:00:14.89,0:00:15.61,Sub,,0,0,0,{\pos(720,1144)}sí pero por un {\c&H00FC84C0&\fscx108\fscy108}atropello,{\r}\Nque
+Dialogue: 0,0:00:15.61,0:00:15.85,Sub,,0,0,0,{\pos(720,1144)}sí pero por un atropello,\N{\c&H00FC84C0&\fscx108\fscy108}que{\r}
+Dialogue: 0,0:00:15.85,0:00:15.97,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}hora{\r} de 55 y 54,
+Dialogue: 0,0:00:15.97,0:00:16.15,Sub,,0,0,0,{\pos(720,1144)}hora {\c&H00FC84C0&\fscx108\fscy108}de{\r} 55 y 54,
+Dialogue: 0,0:00:16.15,0:00:16.75,Sub,,0,0,0,{\pos(720,1144)}hora de {\c&H00FC84C0&\fscx108\fscy108}55{\r} y 54,
+Dialogue: 0,0:00:16.75,0:00:17.35,Sub,,0,0,0,{\pos(720,1144)}hora de 55 {\c&H00FC84C0&\fscx108\fscy108}y{\r} 54,
+Dialogue: 0,0:00:17.35,0:00:18.92,Sub,,0,0,0,{\pos(720,1144)}hora de 55 y {\c&H00FC84C0&\fscx108\fscy108}54,{\r}
+Dialogue: 0,0:00:18.92,0:00:19.58,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}voy{\r} a ver si con suerte
+Dialogue: 0,0:00:19.58,0:00:19.68,Sub,,0,0,0,{\pos(720,1144)}voy {\c&H00FC84C0&\fscx108\fscy108}a{\r} ver si con suerte
+Dialogue: 0,0:00:19.68,0:00:19.82,Sub,,0,0,0,{\pos(720,1144)}voy a {\c&H00FC84C0&\fscx108\fscy108}ver{\r} si con suerte
+Dialogue: 0,0:00:19.82,0:00:19.98,Sub,,0,0,0,{\pos(720,1144)}voy a ver {\c&H00FC84C0&\fscx108\fscy108}si{\r} con suerte
+Dialogue: 0,0:00:19.98,0:00:20.22,Sub,,0,0,0,{\pos(720,1144)}voy a ver si {\c&H00FC84C0&\fscx108\fscy108}con{\r} suerte
+Dialogue: 0,0:00:20.22,0:00:20.60,Sub,,0,0,0,{\pos(720,1144)}voy a ver si con {\c&H00FC84C0&\fscx108\fscy108}suerte{\r}
+Dialogue: 0,0:00:20.60,0:00:22.98,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}está,{\r} está un poco
+Dialogue: 0,0:00:22.98,0:00:23.34,Sub,,0,0,0,{\pos(720,1144)}está, {\c&H00FC84C0&\fscx108\fscy108}está{\r} un poco
+Dialogue: 0,0:00:23.34,0:00:23.52,Sub,,0,0,0,{\pos(720,1144)}está, está {\c&H00FC84C0&\fscx108\fscy108}un{\r} poco
+Dialogue: 0,0:00:23.52,0:00:23.64,Sub,,0,0,0,{\pos(720,1144)}está, está un {\c&H00FC84C0&\fscx108\fscy108}poco{\r}
+Dialogue: 0,0:00:23.64,0:00:24.18,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}sensible{\r} Lucía, tengo\Nque decir que
+Dialogue: 0,0:00:24.18,0:00:25.14,Sub,,0,0,0,{\pos(720,1144)}sensible {\c&H00FC84C0&\fscx108\fscy108}Lucía,{\r} tengo\Nque decir que
+Dialogue: 0,0:00:25.14,0:00:25.26,Sub,,0,0,0,{\pos(720,1144)}sensible Lucía, {\c&H00FC84C0&\fscx108\fscy108}tengo{\r}\Nque decir que
+Dialogue: 0,0:00:25.26,0:00:25.40,Sub,,0,0,0,{\pos(720,1144)}sensible Lucía, tengo\N{\c&H00FC84C0&\fscx108\fscy108}que{\r} decir que
+Dialogue: 0,0:00:25.40,0:00:25.56,Sub,,0,0,0,{\pos(720,1144)}sensible Lucía, tengo\Nque {\c&H00FC84C0&\fscx108\fscy108}decir{\r} que
+Dialogue: 0,0:00:25.56,0:00:25.72,Sub,,0,0,0,{\pos(720,1144)}sensible Lucía, tengo\Nque decir {\c&H00FC84C0&\fscx108\fscy108}que{\r}
+Dialogue: 0,0:00:25.72,0:00:26.02,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}hoy,{\r} hoy está un poco\Nmás
+Dialogue: 0,0:00:26.02,0:00:26.22,Sub,,0,0,0,{\pos(720,1144)}hoy, {\c&H00FC84C0&\fscx108\fscy108}hoy{\r} está un poco\Nmás
+Dialogue: 0,0:00:26.22,0:00:26.40,Sub,,0,0,0,{\pos(720,1144)}hoy, hoy {\c&H00FC84C0&\fscx108\fscy108}está{\r} un poco\Nmás
+Dialogue: 0,0:00:26.40,0:00:26.56,Sub,,0,0,0,{\pos(720,1144)}hoy, hoy está {\c&H00FC84C0&\fscx108\fscy108}un{\r} poco\Nmás
+Dialogue: 0,0:00:26.56,0:00:26.70,Sub,,0,0,0,{\pos(720,1144)}hoy, hoy está un {\c&H00FC84C0&\fscx108\fscy108}poco{\r}\Nmás
+Dialogue: 0,0:00:26.70,0:00:26.92,Sub,,0,0,0,{\pos(720,1144)}hoy, hoy está un poco\N{\c&H00FC84C0&\fscx108\fscy108}más{\r}
+Dialogue: 0,0:00:26.92,0:00:27.24,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}sensible{\r} de la habitual\Nporque de
+Dialogue: 0,0:00:27.24,0:00:27.38,Sub,,0,0,0,{\pos(720,1144)}sensible {\c&H00FC84C0&\fscx108\fscy108}de{\r} la habitual\Nporque de
+Dialogue: 0,0:00:27.38,0:00:27.72,Sub,,0,0,0,{\pos(720,1144)}sensible de {\c&H00FC84C0&\fscx108\fscy108}la{\r} habitual\Nporque de
+Dialogue: 0,0:00:27.72,0:00:27.72,Sub,,0,0,0,{\pos(720,1144)}sensible de la {\c&H00FC84C0&\fscx108\fscy108}habitual{\r}\Nporque de
+Dialogue: 0,0:00:27.72,0:00:28.54,Sub,,0,0,0,{\pos(720,1144)}sensible de la habitual\N{\c&H00FC84C0&\fscx108\fscy108}porque{\r} de
+Dialogue: 0,0:00:28.54,0:00:28.72,Sub,,0,0,0,{\pos(720,1144)}sensible de la habitual\Nporque {\c&H00FC84C0&\fscx108\fscy108}de{\r}
+Dialogue: 0,0:00:28.72,0:00:28.98,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}verdad{\r} que te cabres\Nporque tu
+Dialogue: 0,0:00:28.98,0:00:29.32,Sub,,0,0,0,{\pos(720,1144)}verdad {\c&H00FC84C0&\fscx108\fscy108}que{\r} te cabres\Nporque tu
+Dialogue: 0,0:00:29.32,0:00:29.46,Sub,,0,0,0,{\pos(720,1144)}verdad que {\c&H00FC84C0&\fscx108\fscy108}te{\r} cabres\Nporque tu
+Dialogue: 0,0:00:29.46,0:00:29.82,Sub,,0,0,0,{\pos(720,1144)}verdad que te {\c&H00FC84C0&\fscx108\fscy108}cabres{\r}\Nporque tu
+Dialogue: 0,0:00:29.82,0:00:30.20,Sub,,0,0,0,{\pos(720,1144)}verdad que te cabres\N{\c&H00FC84C0&\fscx108\fscy108}porque{\r} tu
+Dialogue: 0,0:00:30.20,0:00:30.42,Sub,,0,0,0,{\pos(720,1144)}verdad que te cabres\Nporque {\c&H00FC84C0&\fscx108\fscy108}tu{\r}
+Dialogue: 0,0:00:30.42,0:00:30.84,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}marido{\r} te atropelle con\Nel
+Dialogue: 0,0:00:30.84,0:00:31.26,Sub,,0,0,0,{\pos(720,1144)}marido {\c&H00FC84C0&\fscx108\fscy108}te{\r} atropelle con\Nel
+Dialogue: 0,0:00:31.26,0:00:31.90,Sub,,0,0,0,{\pos(720,1144)}marido te {\c&H00FC84C0&\fscx108\fscy108}atropelle{\r} con\Nel
+Dialogue: 0,0:00:31.90,0:00:32.82,Sub,,0,0,0,{\pos(720,1144)}marido te atropelle {\c&H00FC84C0&\fscx108\fscy108}con{\r}\Nel
+Dialogue: 0,0:00:32.82,0:00:33.60,Sub,,0,0,0,{\pos(720,1144)}marido te atropelle con\N{\c&H00FC84C0&\fscx108\fscy108}el{\r}
+Dialogue: 0,0:00:33.60,0:00:34.32,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}coche,{\r} oye de verdad,
+Dialogue: 0,0:00:34.32,0:00:35.60,Sub,,0,0,0,{\pos(720,1144)}coche, {\c&H00FC84C0&\fscx108\fscy108}oye{\r} de verdad,
+Dialogue: 0,0:00:35.60,0:00:35.74,Sub,,0,0,0,{\pos(720,1144)}coche, oye {\c&H00FC84C0&\fscx108\fscy108}de{\r} verdad,
+Dialogue: 0,0:00:35.74,0:00:36.60,Sub,,0,0,0,{\pos(720,1144)}coche, oye de {\c&H00FC84C0&\fscx108\fscy108}verdad,{\r}
+Dialogue: 0,0:00:36.60,0:00:37.20,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}oye{\r} hay, hay mínimos\Nen la
+Dialogue: 0,0:00:37.20,0:00:37.70,Sub,,0,0,0,{\pos(720,1144)}oye {\c&H00FC84C0&\fscx108\fscy108}hay,{\r} hay mínimos\Nen la
+Dialogue: 0,0:00:37.70,0:00:37.94,Sub,,0,0,0,{\pos(720,1144)}oye hay, {\c&H00FC84C0&\fscx108\fscy108}hay{\r} mínimos\Nen la
+Dialogue: 0,0:00:37.94,0:00:38.44,Sub,,0,0,0,{\pos(720,1144)}oye hay, hay {\c&H00FC84C0&\fscx108\fscy108}mínimos{\r}\Nen la
+Dialogue: 0,0:00:38.44,0:00:38.62,Sub,,0,0,0,{\pos(720,1144)}oye hay, hay mínimos\N{\c&H00FC84C0&\fscx108\fscy108}en{\r} la
+Dialogue: 0,0:00:38.62,0:00:38.70,Sub,,0,0,0,{\pos(720,1144)}oye hay, hay mínimos\Nen {\c&H00FC84C0&\fscx108\fscy108}la{\r}
+Dialogue: 0,0:00:38.70,0:00:39.74,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}relación,{\r} no, un\Natropellito,
+Dialogue: 0,0:00:39.74,0:00:41.12,Sub,,0,0,0,{\pos(720,1144)}relación, {\c&H00FC84C0&\fscx108\fscy108}no,{\r} un\Natropellito,
+Dialogue: 0,0:00:41.12,0:00:41.26,Sub,,0,0,0,{\pos(720,1144)}relación, no, {\c&H00FC84C0&\fscx108\fscy108}un{\r}\Natropellito,
+Dialogue: 0,0:00:41.26,0:00:42.50,Sub,,0,0,0,{\pos(720,1144)}relación, no, un\N{\c&H00FC84C0&\fscx108\fscy108}atropellito,{\r}
+Dialogue: 0,0:00:42.50,0:00:42.84,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}un{\r} atropellito travieso,
+Dialogue: 0,0:00:42.84,0:00:43.84,Sub,,0,0,0,{\pos(720,1144)}un {\c&H00FC84C0&\fscx108\fscy108}atropellito{\r} travieso,
+Dialogue: 0,0:00:43.84,0:00:44.78,Sub,,0,0,0,{\pos(720,1144)}un atropellito {\c&H00FC84C0&\fscx108\fscy108}travieso,{\r}
+Dialogue: 0,0:00:44.78,0:00:46.16,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}es{\r} verdad, chicas,
+Dialogue: 0,0:00:46.16,0:00:46.72,Sub,,0,0,0,{\pos(720,1144)}es {\c&H00FC84C0&\fscx108\fscy108}verdad,{\r} chicas,
+Dialogue: 0,0:00:46.72,0:00:48.40,Sub,,0,0,0,{\pos(720,1144)}es verdad, {\c&H00FC84C0&\fscx108\fscy108}chicas,{\r}
+Dialogue: 0,0:00:48.40,0:00:49.20,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}se{\r} muy tiquimiquís, a\Nquien no
+Dialogue: 0,0:00:49.20,0:00:49.38,Sub,,0,0,0,{\pos(720,1144)}se {\c&H00FC84C0&\fscx108\fscy108}muy{\r} tiquimiquís, a\Nquien no
+Dialogue: 0,0:00:49.38,0:00:50.40,Sub,,0,0,0,{\pos(720,1144)}se muy {\c&H00FC84C0&\fscx108\fscy108}tiquimiquís,{\r} a\Nquien no
+Dialogue: 0,0:00:50.40,0:00:51.24,Sub,,0,0,0,{\pos(720,1144)}se muy tiquimiquís, {\c&H00FC84C0&\fscx108\fscy108}a{\r}\Nquien no
+Dialogue: 0,0:00:51.24,0:00:51.36,Sub,,0,0,0,{\pos(720,1144)}se muy tiquimiquís, a\N{\c&H00FC84C0&\fscx108\fscy108}quien{\r} no
+Dialogue: 0,0:00:51.36,0:00:51.54,Sub,,0,0,0,{\pos(720,1144)}se muy tiquimiquís, a\Nquien {\c&H00FC84C0&\fscx108\fscy108}no{\r}
+Dialogue: 0,0:00:51.54,0:00:51.58,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}lo{\r} han atropellado, vale
+Dialogue: 0,0:00:51.58,0:00:51.66,Sub,,0,0,0,{\pos(720,1144)}lo {\c&H00FC84C0&\fscx108\fscy108}han{\r} atropellado, vale
+Dialogue: 0,0:00:51.66,0:00:52.50,Sub,,0,0,0,{\pos(720,1144)}lo han {\c&H00FC84C0&\fscx108\fscy108}atropellado,{\r} vale
+Dialogue: 0,0:00:52.50,0:00:54.52,Sub,,0,0,0,{\pos(720,1144)}lo han atropellado, {\c&H00FC84C0&\fscx108\fscy108}vale{\r}

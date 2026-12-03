@@ -1,0 +1,89 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:00.65,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}es{\r} que tengo uno muy\Nsimilar
+Dialogue: 0,0:00:00.65,0:00:00.81,Sub,,0,0,0,{\pos(720,1144)}es {\c&H00FC84C0&\fscx108\fscy108}que{\r} tengo uno muy\Nsimilar
+Dialogue: 0,0:00:00.81,0:00:01.37,Sub,,0,0,0,{\pos(720,1144)}es que {\c&H00FC84C0&\fscx108\fscy108}tengo{\r} uno muy\Nsimilar
+Dialogue: 0,0:00:01.37,0:00:01.55,Sub,,0,0,0,{\pos(720,1144)}es que tengo {\c&H00FC84C0&\fscx108\fscy108}uno{\r} muy\Nsimilar
+Dialogue: 0,0:00:01.55,0:00:01.81,Sub,,0,0,0,{\pos(720,1144)}es que tengo uno {\c&H00FC84C0&\fscx108\fscy108}muy{\r}\Nsimilar
+Dialogue: 0,0:00:01.81,0:00:02.11,Sub,,0,0,0,{\pos(720,1144)}es que tengo uno muy\N{\c&H00FC84C0&\fscx108\fscy108}similar{\r}
+Dialogue: 0,0:00:02.11,0:00:02.29,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}a{\r} este no el el\Ninvestidor
+Dialogue: 0,0:00:02.29,0:00:02.51,Sub,,0,0,0,{\pos(720,1144)}a {\c&H00FC84C0&\fscx108\fscy108}este{\r} no el el\Ninvestidor
+Dialogue: 0,0:00:02.51,0:00:02.69,Sub,,0,0,0,{\pos(720,1144)}a este {\c&H00FC84C0&\fscx108\fscy108}no{\r} el el\Ninvestidor
+Dialogue: 0,0:00:02.69,0:00:03.15,Sub,,0,0,0,{\pos(720,1144)}a este no {\c&H00FC84C0&\fscx108\fscy108}el{\r} el\Ninvestidor
+Dialogue: 0,0:00:03.15,0:00:03.49,Sub,,0,0,0,{\pos(720,1144)}a este no el {\c&H00FC84C0&\fscx108\fscy108}el{\r}\Ninvestidor
+Dialogue: 0,0:00:03.49,0:00:04.13,Sub,,0,0,0,{\pos(720,1144)}a este no el el\N{\c&H00FC84C0&\fscx108\fscy108}investidor{\r}
+Dialogue: 0,0:00:04.13,0:00:06.63,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}el{\r} investidor es muy\Nsimilar
+Dialogue: 0,0:00:06.63,0:00:07.37,Sub,,0,0,0,{\pos(720,1144)}el {\c&H00FC84C0&\fscx108\fscy108}investidor{\r} es muy\Nsimilar
+Dialogue: 0,0:00:07.37,0:00:08.65,Sub,,0,0,0,{\pos(720,1144)}el investidor {\c&H00FC84C0&\fscx108\fscy108}es{\r} muy\Nsimilar
+Dialogue: 0,0:00:08.65,0:00:08.97,Sub,,0,0,0,{\pos(720,1144)}el investidor es {\c&H00FC84C0&\fscx108\fscy108}muy{\r}\Nsimilar
+Dialogue: 0,0:00:08.97,0:00:09.39,Sub,,0,0,0,{\pos(720,1144)}el investidor es muy\N{\c&H00FC84C0&\fscx108\fscy108}similar{\r}
+Dialogue: 0,0:00:09.39,0:00:10.45,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}pero{\r} el ferrari que
+Dialogue: 0,0:00:10.45,0:00:10.61,Sub,,0,0,0,{\pos(720,1144)}pero {\c&H00FC84C0&\fscx108\fscy108}el{\r} ferrari que
+Dialogue: 0,0:00:10.61,0:00:11.05,Sub,,0,0,0,{\pos(720,1144)}pero el {\c&H00FC84C0&\fscx108\fscy108}ferrari{\r} que
+Dialogue: 0,0:00:11.05,0:00:11.33,Sub,,0,0,0,{\pos(720,1144)}pero el ferrari {\c&H00FC84C0&\fscx108\fscy108}que{\r}
+Dialogue: 0,0:00:11.33,0:00:12.97,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}ferrari{\r} no es
+Dialogue: 0,0:00:12.97,0:00:13.13,Sub,,0,0,0,{\pos(720,1144)}ferrari {\c&H00FC84C0&\fscx108\fscy108}no{\r} es
+Dialogue: 0,0:00:13.13,0:00:13.99,Sub,,0,0,0,{\pos(720,1144)}ferrari no {\c&H00FC84C0&\fscx108\fscy108}es{\r}
+Dialogue: 0,0:00:13.99,0:00:14.87,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}que{\r} yo tengo ya un\Ninvestidor
+Dialogue: 0,0:00:14.87,0:00:14.99,Sub,,0,0,0,{\pos(720,1144)}que {\c&H00FC84C0&\fscx108\fscy108}yo{\r} tengo ya un\Ninvestidor
+Dialogue: 0,0:00:14.99,0:00:15.17,Sub,,0,0,0,{\pos(720,1144)}que yo {\c&H00FC84C0&\fscx108\fscy108}tengo{\r} ya un\Ninvestidor
+Dialogue: 0,0:00:15.17,0:00:15.39,Sub,,0,0,0,{\pos(720,1144)}que yo tengo {\c&H00FC84C0&\fscx108\fscy108}ya{\r} un\Ninvestidor
+Dialogue: 0,0:00:15.39,0:00:15.73,Sub,,0,0,0,{\pos(720,1144)}que yo tengo ya {\c&H00FC84C0&\fscx108\fscy108}un{\r}\Ninvestidor
+Dialogue: 0,0:00:15.73,0:00:16.21,Sub,,0,0,0,{\pos(720,1144)}que yo tengo ya un\N{\c&H00FC84C0&\fscx108\fscy108}investidor{\r}
+Dialogue: 0,0:00:16.21,0:00:16.35,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}de{\r} eso ya los tengo\Nsabes
+Dialogue: 0,0:00:16.35,0:00:16.47,Sub,,0,0,0,{\pos(720,1144)}de {\c&H00FC84C0&\fscx108\fscy108}eso{\r} ya los tengo\Nsabes
+Dialogue: 0,0:00:16.47,0:00:16.59,Sub,,0,0,0,{\pos(720,1144)}de eso {\c&H00FC84C0&\fscx108\fscy108}ya{\r} los tengo\Nsabes
+Dialogue: 0,0:00:16.59,0:00:16.71,Sub,,0,0,0,{\pos(720,1144)}de eso ya {\c&H00FC84C0&\fscx108\fscy108}los{\r} tengo\Nsabes
+Dialogue: 0,0:00:16.71,0:00:16.99,Sub,,0,0,0,{\pos(720,1144)}de eso ya los {\c&H00FC84C0&\fscx108\fscy108}tengo{\r}\Nsabes
+Dialogue: 0,0:00:16.99,0:00:17.45,Sub,,0,0,0,{\pos(720,1144)}de eso ya los tengo\N{\c&H00FC84C0&\fscx108\fscy108}sabes{\r}
+Dialogue: 0,0:00:17.45,0:00:17.75,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}ya{\r} lo tengo
+Dialogue: 0,0:00:17.75,0:00:17.87,Sub,,0,0,0,{\pos(720,1144)}ya {\c&H00FC84C0&\fscx108\fscy108}lo{\r} tengo
+Dialogue: 0,0:00:17.87,0:00:19.93,Sub,,0,0,0,{\pos(720,1144)}ya lo {\c&H00FC84C0&\fscx108\fscy108}tengo{\r}
+Dialogue: 0,0:00:19.93,0:00:20.53,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}ferrari{\r} lo guapo ferrari\Nlo guapo
+Dialogue: 0,0:00:20.53,0:00:20.69,Sub,,0,0,0,{\pos(720,1144)}ferrari {\c&H00FC84C0&\fscx108\fscy108}lo{\r} guapo ferrari\Nlo guapo
+Dialogue: 0,0:00:20.69,0:00:21.86,Sub,,0,0,0,{\pos(720,1144)}ferrari lo {\c&H00FC84C0&\fscx108\fscy108}guapo{\r} ferrari\Nlo guapo
+Dialogue: 0,0:00:21.86,0:00:22.46,Sub,,0,0,0,{\pos(720,1144)}ferrari lo guapo {\c&H00FC84C0&\fscx108\fscy108}ferrari{\r}\Nlo guapo
+Dialogue: 0,0:00:22.46,0:00:22.64,Sub,,0,0,0,{\pos(720,1144)}ferrari lo guapo ferrari\N{\c&H00FC84C0&\fscx108\fscy108}lo{\r} guapo
+Dialogue: 0,0:00:22.64,0:00:23.00,Sub,,0,0,0,{\pos(720,1144)}ferrari lo guapo ferrari\Nlo {\c&H00FC84C0&\fscx108\fscy108}guapo{\r}
+Dialogue: 0,0:00:23.00,0:00:24.97,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}yo{\r} creo que si
+Dialogue: 0,0:00:24.97,0:00:25.21,Sub,,0,0,0,{\pos(720,1144)}yo {\c&H00FC84C0&\fscx108\fscy108}creo{\r} que si
+Dialogue: 0,0:00:25.21,0:00:25.35,Sub,,0,0,0,{\pos(720,1144)}yo creo {\c&H00FC84C0&\fscx108\fscy108}que{\r} si
+Dialogue: 0,0:00:25.35,0:00:26.44,Sub,,0,0,0,{\pos(720,1144)}yo creo que {\c&H00FC84C0&\fscx108\fscy108}si{\r}
+Dialogue: 0,0:00:26.44,0:00:27.84,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}estamos{\r} todos
+Dialogue: 0,0:00:27.84,0:00:29.91,Sub,,0,0,0,{\pos(720,1144)}estamos {\c&H00FC84C0&\fscx108\fscy108}todos{\r}
+Dialogue: 0,0:00:29.91,0:00:31.31,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}bastante{\r} bien
+Dialogue: 0,0:00:31.31,0:00:32.71,Sub,,0,0,0,{\pos(720,1144)}bastante {\c&H00FC84C0&\fscx108\fscy108}bien{\r}
+Dialogue: 0,0:00:32.71,0:00:34.47,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}vaya{\r} la parejita wow
+Dialogue: 0,0:00:34.47,0:00:36.59,Sub,,0,0,0,{\pos(720,1144)}vaya {\c&H00FC84C0&\fscx108\fscy108}la{\r} parejita wow
+Dialogue: 0,0:00:36.59,0:00:37.15,Sub,,0,0,0,{\pos(720,1144)}vaya la {\c&H00FC84C0&\fscx108\fscy108}parejita{\r} wow
+Dialogue: 0,0:00:37.15,0:00:37.47,Sub,,0,0,0,{\pos(720,1144)}vaya la parejita {\c&H00FC84C0&\fscx108\fscy108}wow{\r}
+Dialogue: 0,0:00:37.47,0:00:37.97,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}911{\r} me encanta
+Dialogue: 0,0:00:37.97,0:00:38.33,Sub,,0,0,0,{\pos(720,1144)}911 {\c&H00FC84C0&\fscx108\fscy108}me{\r} encanta
+Dialogue: 0,0:00:38.33,0:00:39.71,Sub,,0,0,0,{\pos(720,1144)}911 me {\c&H00FC84C0&\fscx108\fscy108}encanta{\r}
+Dialogue: 0,0:00:39.71,0:00:40.03,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}well{\r} look oh you think\Nyou
+Dialogue: 0,0:00:40.03,0:00:40.35,Sub,,0,0,0,{\pos(720,1144)}well {\c&H00FC84C0&\fscx108\fscy108}look{\r} oh you think\Nyou
+Dialogue: 0,0:00:40.35,0:00:41.05,Sub,,0,0,0,{\pos(720,1144)}well look {\c&H00FC84C0&\fscx108\fscy108}oh{\r} you think\Nyou
+Dialogue: 0,0:00:41.05,0:00:41.17,Sub,,0,0,0,{\pos(720,1144)}well look oh {\c&H00FC84C0&\fscx108\fscy108}you{\r} think\Nyou
+Dialogue: 0,0:00:41.17,0:00:41.33,Sub,,0,0,0,{\pos(720,1144)}well look oh you {\c&H00FC84C0&\fscx108\fscy108}think{\r}\Nyou
+Dialogue: 0,0:00:41.33,0:00:41.43,Sub,,0,0,0,{\pos(720,1144)}well look oh you think\N{\c&H00FC84C0&\fscx108\fscy108}you{\r}
+Dialogue: 0,0:00:41.43,0:00:41.57,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}can{\r} keep up hit me on
+Dialogue: 0,0:00:41.57,0:00:41.73,Sub,,0,0,0,{\pos(720,1144)}can {\c&H00FC84C0&\fscx108\fscy108}keep{\r} up hit me on
+Dialogue: 0,0:00:41.73,0:00:42.51,Sub,,0,0,0,{\pos(720,1144)}can keep {\c&H00FC84C0&\fscx108\fscy108}up{\r} hit me on
+Dialogue: 0,0:00:42.51,0:00:42.85,Sub,,0,0,0,{\pos(720,1144)}can keep up {\c&H00FC84C0&\fscx108\fscy108}hit{\r} me on
+Dialogue: 0,0:00:42.85,0:00:42.95,Sub,,0,0,0,{\pos(720,1144)}can keep up hit {\c&H00FC84C0&\fscx108\fscy108}me{\r} on
+Dialogue: 0,0:00:42.95,0:00:43.11,Sub,,0,0,0,{\pos(720,1144)}can keep up hit me {\c&H00FC84C0&\fscx108\fscy108}on{\r}
+Dialogue: 0,0:00:43.11,0:00:43.21,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}the{\r} speakerphone saca
+Dialogue: 0,0:00:43.21,0:00:44.41,Sub,,0,0,0,{\pos(720,1144)}the {\c&H00FC84C0&\fscx108\fscy108}speakerphone{\r} saca
+Dialogue: 0,0:00:44.41,0:00:45.33,Sub,,0,0,0,{\pos(720,1144)}the speakerphone {\c&H00FC84C0&\fscx108\fscy108}saca{\r}

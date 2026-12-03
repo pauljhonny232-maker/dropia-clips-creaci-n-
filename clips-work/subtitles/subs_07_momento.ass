@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.10,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Vuelvo{\r} en los viejos\Ntiempos.
+Dialogue: 0,0:00:00.10,0:00:00.28,Sub,,0,0,0,{\pos(720,1144)}Vuelvo {\c&H00FC84C0&\fscx108\fscy108}en{\r} los viejos\Ntiempos.
+Dialogue: 0,0:00:00.28,0:00:00.28,Sub,,0,0,0,{\pos(720,1144)}Vuelvo en {\c&H00FC84C0&\fscx108\fscy108}los{\r} viejos\Ntiempos.
+Dialogue: 0,0:00:00.28,0:00:00.48,Sub,,0,0,0,{\pos(720,1144)}Vuelvo en los {\c&H00FC84C0&\fscx108\fscy108}viejos{\r}\Ntiempos.
+Dialogue: 0,0:00:00.48,0:00:05.93,Sub,,0,0,0,{\pos(720,1144)}Vuelvo en los viejos\N{\c&H00FC84C0&\fscx108\fscy108}tiempos.{\r}
+Dialogue: 0,0:00:05.93,0:00:06.37,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Pero{\r} qué hace?
+Dialogue: 0,0:00:06.37,0:00:06.55,Sub,,0,0,0,{\pos(720,1144)}¡Pero {\c&H00FC84C0&\fscx108\fscy108}qué{\r} hace?
+Dialogue: 0,0:00:06.55,0:00:08.23,Sub,,0,0,0,{\pos(720,1144)}¡Pero qué {\c&H00FC84C0&\fscx108\fscy108}hace?{\r}
+Dialogue: 0,0:00:08.23,0:00:08.61,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Está{\r} bobo, Raúl, este.
+Dialogue: 0,0:00:08.61,0:00:09.07,Sub,,0,0,0,{\pos(720,1144)}¡Está {\c&H00FC84C0&\fscx108\fscy108}bobo,{\r} Raúl, este.
+Dialogue: 0,0:00:09.07,0:00:09.47,Sub,,0,0,0,{\pos(720,1144)}¡Está bobo, {\c&H00FC84C0&\fscx108\fscy108}Raúl,{\r} este.
+Dialogue: 0,0:00:09.47,0:00:27.26,Sub,,0,0,0,{\pos(720,1144)}¡Está bobo, Raúl, {\c&H00FC84C0&\fscx108\fscy108}este.{\r}
+Dialogue: 0,0:00:27.26,0:00:27.70,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Pero{\r} si decía que era\Nuna
+Dialogue: 0,0:00:27.70,0:00:28.14,Sub,,0,0,0,{\pos(720,1144)}Pero {\c&H00FC84C0&\fscx108\fscy108}si{\r} decía que era\Nuna
+Dialogue: 0,0:00:28.14,0:00:28.34,Sub,,0,0,0,{\pos(720,1144)}Pero si {\c&H00FC84C0&\fscx108\fscy108}decía{\r} que era\Nuna
+Dialogue: 0,0:00:28.34,0:00:28.42,Sub,,0,0,0,{\pos(720,1144)}Pero si decía {\c&H00FC84C0&\fscx108\fscy108}que{\r} era\Nuna
+Dialogue: 0,0:00:28.42,0:00:28.64,Sub,,0,0,0,{\pos(720,1144)}Pero si decía que {\c&H00FC84C0&\fscx108\fscy108}era{\r}\Nuna
+Dialogue: 0,0:00:28.64,0:00:29.08,Sub,,0,0,0,{\pos(720,1144)}Pero si decía que era\N{\c&H00FC84C0&\fscx108\fscy108}una{\r}
+Dialogue: 0,0:00:29.08,0:00:29.46,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}herida{\r} limpia, decía,\N¿no?
+Dialogue: 0,0:00:29.46,0:00:29.84,Sub,,0,0,0,{\pos(720,1144)}herida {\c&H00FC84C0&\fscx108\fscy108}limpia,{\r} decía,\N¿no?
+Dialogue: 0,0:00:29.84,0:00:30.20,Sub,,0,0,0,{\pos(720,1144)}herida limpia, {\c&H00FC84C0&\fscx108\fscy108}decía,{\r}\N¿no?
+Dialogue: 0,0:00:30.20,0:00:49.40,Sub,,0,0,0,{\pos(720,1144)}herida limpia, decía,\N{\c&H00FC84C0&\fscx108\fscy108}¿no?{\r}
+Dialogue: 0,0:00:49.40,0:00:50.20,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Vamos!{\r}
+Dialogue: 0,0:00:50.20,0:00:50.90,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Vale,{\r} dale!
+Dialogue: 0,0:00:50.90,0:00:52.30,Sub,,0,0,0,{\pos(720,1144)}¡Vale, {\c&H00FC84C0&\fscx108\fscy108}dale!{\r}

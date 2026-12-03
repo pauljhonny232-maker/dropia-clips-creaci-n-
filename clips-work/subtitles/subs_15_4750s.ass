@@ -1,0 +1,123 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:01.11,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Venga,{\r} ya, toma,\N¿sabes?
+Dialogue: 0,0:00:01.11,0:00:01.39,Sub,,0,0,0,{\pos(720,1144)}Venga, {\c&H00FC84C0&\fscx108\fscy108}ya,{\r} toma,\N¿sabes?
+Dialogue: 0,0:00:01.39,0:00:01.83,Sub,,0,0,0,{\pos(720,1144)}Venga, ya, {\c&H00FC84C0&\fscx108\fscy108}toma,{\r}\N¿sabes?
+Dialogue: 0,0:00:01.83,0:00:03.77,Sub,,0,0,0,{\pos(720,1144)}Venga, ya, toma,\N{\c&H00FC84C0&\fscx108\fscy108}¿sabes?{\r}
+Dialogue: 0,0:00:03.77,0:00:04.13,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}El{\r} niño es un poquito\Nfalso,
+Dialogue: 0,0:00:04.13,0:00:04.25,Sub,,0,0,0,{\pos(720,1144)}El {\c&H00FC84C0&\fscx108\fscy108}niño{\r} es un poquito\Nfalso,
+Dialogue: 0,0:00:04.25,0:00:04.33,Sub,,0,0,0,{\pos(720,1144)}El niño {\c&H00FC84C0&\fscx108\fscy108}es{\r} un poquito\Nfalso,
+Dialogue: 0,0:00:04.33,0:00:04.41,Sub,,0,0,0,{\pos(720,1144)}El niño es {\c&H00FC84C0&\fscx108\fscy108}un{\r} poquito\Nfalso,
+Dialogue: 0,0:00:04.41,0:00:04.55,Sub,,0,0,0,{\pos(720,1144)}El niño es un {\c&H00FC84C0&\fscx108\fscy108}poquito{\r}\Nfalso,
+Dialogue: 0,0:00:04.55,0:00:05.13,Sub,,0,0,0,{\pos(720,1144)}El niño es un poquito\N{\c&H00FC84C0&\fscx108\fscy108}falso,{\r}
+Dialogue: 0,0:00:05.13,0:00:07.39,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¿eh?{\r} Dios mío, quedé\Nporque ya tengo
+Dialogue: 0,0:00:07.39,0:00:07.75,Sub,,0,0,0,{\pos(720,1144)}¿eh? {\c&H00FC84C0&\fscx108\fscy108}Dios{\r} mío, quedé\Nporque ya tengo
+Dialogue: 0,0:00:07.75,0:00:08.17,Sub,,0,0,0,{\pos(720,1144)}¿eh? Dios {\c&H00FC84C0&\fscx108\fscy108}mío,{\r} quedé\Nporque ya tengo
+Dialogue: 0,0:00:08.17,0:00:08.37,Sub,,0,0,0,{\pos(720,1144)}¿eh? Dios mío, {\c&H00FC84C0&\fscx108\fscy108}quedé{\r}\Nporque ya tengo
+Dialogue: 0,0:00:08.37,0:00:08.61,Sub,,0,0,0,{\pos(720,1144)}¿eh? Dios mío, quedé\N{\c&H00FC84C0&\fscx108\fscy108}porque{\r} ya tengo
+Dialogue: 0,0:00:08.61,0:00:08.85,Sub,,0,0,0,{\pos(720,1144)}¿eh? Dios mío, quedé\Nporque {\c&H00FC84C0&\fscx108\fscy108}ya{\r} tengo
+Dialogue: 0,0:00:08.85,0:00:09.07,Sub,,0,0,0,{\pos(720,1144)}¿eh? Dios mío, quedé\Nporque ya {\c&H00FC84C0&\fscx108\fscy108}tengo{\r}
+Dialogue: 0,0:00:09.07,0:00:09.23,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}por{\r} la casa, ¿cómo se\Npuede
+Dialogue: 0,0:00:09.23,0:00:09.33,Sub,,0,0,0,{\pos(720,1144)}por {\c&H00FC84C0&\fscx108\fscy108}la{\r} casa, ¿cómo se\Npuede
+Dialogue: 0,0:00:09.33,0:00:09.57,Sub,,0,0,0,{\pos(720,1144)}por la {\c&H00FC84C0&\fscx108\fscy108}casa,{\r} ¿cómo se\Npuede
+Dialogue: 0,0:00:09.57,0:00:09.71,Sub,,0,0,0,{\pos(720,1144)}por la casa, {\c&H00FC84C0&\fscx108\fscy108}¿cómo{\r} se\Npuede
+Dialogue: 0,0:00:09.71,0:00:09.85,Sub,,0,0,0,{\pos(720,1144)}por la casa, ¿cómo {\c&H00FC84C0&\fscx108\fscy108}se{\r}\Npuede
+Dialogue: 0,0:00:09.85,0:00:10.03,Sub,,0,0,0,{\pos(720,1144)}por la casa, ¿cómo se\N{\c&H00FC84C0&\fscx108\fscy108}puede{\r}
+Dialogue: 0,0:00:10.03,0:00:10.27,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}vivir{\r} así?
+Dialogue: 0,0:00:10.27,0:00:11.17,Sub,,0,0,0,{\pos(720,1144)}vivir {\c&H00FC84C0&\fscx108\fscy108}así?{\r}
+Dialogue: 0,0:00:11.17,0:00:11.35,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Pero{\r} muchacha, ya no\Nes por
+Dialogue: 0,0:00:11.35,0:00:11.91,Sub,,0,0,0,{\pos(720,1144)}Pero {\c&H00FC84C0&\fscx108\fscy108}muchacha,{\r} ya no\Nes por
+Dialogue: 0,0:00:11.91,0:00:12.01,Sub,,0,0,0,{\pos(720,1144)}Pero muchacha, {\c&H00FC84C0&\fscx108\fscy108}ya{\r} no\Nes por
+Dialogue: 0,0:00:12.01,0:00:12.13,Sub,,0,0,0,{\pos(720,1144)}Pero muchacha, ya {\c&H00FC84C0&\fscx108\fscy108}no{\r}\Nes por
+Dialogue: 0,0:00:12.13,0:00:12.21,Sub,,0,0,0,{\pos(720,1144)}Pero muchacha, ya no\N{\c&H00FC84C0&\fscx108\fscy108}es{\r} por
+Dialogue: 0,0:00:12.21,0:00:12.31,Sub,,0,0,0,{\pos(720,1144)}Pero muchacha, ya no\Nes {\c&H00FC84C0&\fscx108\fscy108}por{\r}
+Dialogue: 0,0:00:12.31,0:00:12.55,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}falta{\r} de espacio,\Nporque es que,
+Dialogue: 0,0:00:12.55,0:00:12.69,Sub,,0,0,0,{\pos(720,1144)}falta {\c&H00FC84C0&\fscx108\fscy108}de{\r} espacio,\Nporque es que,
+Dialogue: 0,0:00:12.69,0:00:12.93,Sub,,0,0,0,{\pos(720,1144)}falta de {\c&H00FC84C0&\fscx108\fscy108}espacio,{\r}\Nporque es que,
+Dialogue: 0,0:00:12.93,0:00:13.31,Sub,,0,0,0,{\pos(720,1144)}falta de espacio,\N{\c&H00FC84C0&\fscx108\fscy108}porque{\r} es que,
+Dialogue: 0,0:00:13.31,0:00:13.65,Sub,,0,0,0,{\pos(720,1144)}falta de espacio,\Nporque {\c&H00FC84C0&\fscx108\fscy108}es{\r} que,
+Dialogue: 0,0:00:13.65,0:00:13.91,Sub,,0,0,0,{\pos(720,1144)}falta de espacio,\Nporque es {\c&H00FC84C0&\fscx108\fscy108}que,{\r}
+Dialogue: 0,0:00:13.91,0:00:14.03,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}es{\r} decir, esto ya es que
+Dialogue: 0,0:00:14.03,0:00:14.23,Sub,,0,0,0,{\pos(720,1144)}es {\c&H00FC84C0&\fscx108\fscy108}decir,{\r} esto ya es que
+Dialogue: 0,0:00:14.23,0:00:14.41,Sub,,0,0,0,{\pos(720,1144)}es decir, {\c&H00FC84C0&\fscx108\fscy108}esto{\r} ya es que
+Dialogue: 0,0:00:14.41,0:00:14.57,Sub,,0,0,0,{\pos(720,1144)}es decir, esto {\c&H00FC84C0&\fscx108\fscy108}ya{\r} es que
+Dialogue: 0,0:00:14.57,0:00:14.69,Sub,,0,0,0,{\pos(720,1144)}es decir, esto ya {\c&H00FC84C0&\fscx108\fscy108}es{\r} que
+Dialogue: 0,0:00:14.69,0:00:14.73,Sub,,0,0,0,{\pos(720,1144)}es decir, esto ya es {\c&H00FC84C0&\fscx108\fscy108}que{\r}
+Dialogue: 0,0:00:14.73,0:00:14.81,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}tienes{\r} que colocar las\Ncosas por
+Dialogue: 0,0:00:14.81,0:00:14.93,Sub,,0,0,0,{\pos(720,1144)}tienes {\c&H00FC84C0&\fscx108\fscy108}que{\r} colocar las\Ncosas por
+Dialogue: 0,0:00:14.93,0:00:15.07,Sub,,0,0,0,{\pos(720,1144)}tienes que {\c&H00FC84C0&\fscx108\fscy108}colocar{\r} las\Ncosas por
+Dialogue: 0,0:00:15.07,0:00:15.31,Sub,,0,0,0,{\pos(720,1144)}tienes que colocar {\c&H00FC84C0&\fscx108\fscy108}las{\r}\Ncosas por
+Dialogue: 0,0:00:15.31,0:00:15.49,Sub,,0,0,0,{\pos(720,1144)}tienes que colocar las\N{\c&H00FC84C0&\fscx108\fscy108}cosas{\r} por
+Dialogue: 0,0:00:15.49,0:00:15.77,Sub,,0,0,0,{\pos(720,1144)}tienes que colocar las\Ncosas {\c&H00FC84C0&\fscx108\fscy108}por{\r}
+Dialogue: 0,0:00:15.77,0:00:16.87,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}descolocar.{\r} ¡El osito!
+Dialogue: 0,0:00:16.87,0:00:17.23,Sub,,0,0,0,{\pos(720,1144)}descolocar. {\c&H00FC84C0&\fscx108\fscy108}¡El{\r} osito!
+Dialogue: 0,0:00:17.23,0:00:18.40,Sub,,0,0,0,{\pos(720,1144)}descolocar. ¡El {\c&H00FC84C0&\fscx108\fscy108}osito!{\r}
+Dialogue: 0,0:00:18.40,0:00:18.76,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¿Dú{\r} qué es el peluchito,\Nniño?
+Dialogue: 0,0:00:18.76,0:00:18.90,Sub,,0,0,0,{\pos(720,1144)}¿Dú {\c&H00FC84C0&\fscx108\fscy108}qué{\r} es el peluchito,\Nniño?
+Dialogue: 0,0:00:18.90,0:00:19.10,Sub,,0,0,0,{\pos(720,1144)}¿Dú qué {\c&H00FC84C0&\fscx108\fscy108}es{\r} el peluchito,\Nniño?
+Dialogue: 0,0:00:19.10,0:00:19.30,Sub,,0,0,0,{\pos(720,1144)}¿Dú qué es {\c&H00FC84C0&\fscx108\fscy108}el{\r} peluchito,\Nniño?
+Dialogue: 0,0:00:19.30,0:00:19.86,Sub,,0,0,0,{\pos(720,1144)}¿Dú qué es el {\c&H00FC84C0&\fscx108\fscy108}peluchito,{\r}\Nniño?
+Dialogue: 0,0:00:19.86,0:00:21.16,Sub,,0,0,0,{\pos(720,1144)}¿Dú qué es el peluchito,\N{\c&H00FC84C0&\fscx108\fscy108}niño?{\r}
+Dialogue: 0,0:00:21.16,0:00:21.40,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Toma{\r} el peluchito!\N¡Toma el
+Dialogue: 0,0:00:21.40,0:00:21.52,Sub,,0,0,0,{\pos(720,1144)}¡Toma {\c&H00FC84C0&\fscx108\fscy108}el{\r} peluchito!\N¡Toma el
+Dialogue: 0,0:00:21.52,0:00:22.02,Sub,,0,0,0,{\pos(720,1144)}¡Toma el {\c&H00FC84C0&\fscx108\fscy108}peluchito!{\r}\N¡Toma el
+Dialogue: 0,0:00:22.02,0:00:23.83,Sub,,0,0,0,{\pos(720,1144)}¡Toma el peluchito!\N{\c&H00FC84C0&\fscx108\fscy108}¡Toma{\r} el
+Dialogue: 0,0:00:23.83,0:00:23.99,Sub,,0,0,0,{\pos(720,1144)}¡Toma el peluchito!\N¡Toma {\c&H00FC84C0&\fscx108\fscy108}el{\r}
+Dialogue: 0,0:00:23.99,0:00:25.49,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}peluchito!{\r} ¡Toma el\Npeluchito!
+Dialogue: 0,0:00:25.49,0:00:25.87,Sub,,0,0,0,{\pos(720,1144)}peluchito! {\c&H00FC84C0&\fscx108\fscy108}¡Toma{\r} el\Npeluchito!
+Dialogue: 0,0:00:25.87,0:00:26.01,Sub,,0,0,0,{\pos(720,1144)}peluchito! ¡Toma {\c&H00FC84C0&\fscx108\fscy108}el{\r}\Npeluchito!
+Dialogue: 0,0:00:26.01,0:00:27.55,Sub,,0,0,0,{\pos(720,1144)}peluchito! ¡Toma el\N{\c&H00FC84C0&\fscx108\fscy108}peluchito!{\r}
+Dialogue: 0,0:00:27.55,0:00:27.95,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Toma{\r} el peluchito!\N¡Mira qué bonito!
+Dialogue: 0,0:00:27.95,0:00:28.11,Sub,,0,0,0,{\pos(720,1144)}¡Toma {\c&H00FC84C0&\fscx108\fscy108}el{\r} peluchito!\N¡Mira qué bonito!
+Dialogue: 0,0:00:28.11,0:00:29.17,Sub,,0,0,0,{\pos(720,1144)}¡Toma el {\c&H00FC84C0&\fscx108\fscy108}peluchito!{\r}\N¡Mira qué bonito!
+Dialogue: 0,0:00:29.17,0:00:29.45,Sub,,0,0,0,{\pos(720,1144)}¡Toma el peluchito!\N{\c&H00FC84C0&\fscx108\fscy108}¡Mira{\r} qué bonito!
+Dialogue: 0,0:00:29.45,0:00:29.83,Sub,,0,0,0,{\pos(720,1144)}¡Toma el peluchito!\N¡Mira {\c&H00FC84C0&\fscx108\fscy108}qué{\r} bonito!
+Dialogue: 0,0:00:29.83,0:00:31.65,Sub,,0,0,0,{\pos(720,1144)}¡Toma el peluchito!\N¡Mira qué {\c&H00FC84C0&\fscx108\fscy108}bonito!{\r}
+Dialogue: 0,0:00:31.65,0:00:31.83,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Y{\r} te va a matar!
+Dialogue: 0,0:00:31.83,0:00:32.01,Sub,,0,0,0,{\pos(720,1144)}¡Y {\c&H00FC84C0&\fscx108\fscy108}te{\r} va a matar!
+Dialogue: 0,0:00:32.01,0:00:32.23,Sub,,0,0,0,{\pos(720,1144)}¡Y te {\c&H00FC84C0&\fscx108\fscy108}va{\r} a matar!
+Dialogue: 0,0:00:32.23,0:00:32.33,Sub,,0,0,0,{\pos(720,1144)}¡Y te va {\c&H00FC84C0&\fscx108\fscy108}a{\r} matar!
+Dialogue: 0,0:00:32.33,0:00:33.63,Sub,,0,0,0,{\pos(720,1144)}¡Y te va a {\c&H00FC84C0&\fscx108\fscy108}matar!{\r}
+Dialogue: 0,0:00:33.63,0:00:33.91,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Si{\r} no, vas a dormir.
+Dialogue: 0,0:00:33.91,0:00:34.31,Sub,,0,0,0,{\pos(720,1144)}Si {\c&H00FC84C0&\fscx108\fscy108}no,{\r} vas a dormir.
+Dialogue: 0,0:00:34.31,0:00:34.35,Sub,,0,0,0,{\pos(720,1144)}Si no, {\c&H00FC84C0&\fscx108\fscy108}vas{\r} a dormir.
+Dialogue: 0,0:00:34.35,0:00:34.47,Sub,,0,0,0,{\pos(720,1144)}Si no, vas {\c&H00FC84C0&\fscx108\fscy108}a{\r} dormir.
+Dialogue: 0,0:00:34.47,0:00:34.99,Sub,,0,0,0,{\pos(720,1144)}Si no, vas a {\c&H00FC84C0&\fscx108\fscy108}dormir.{\r}
+Dialogue: 0,0:00:34.99,0:00:35.21,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Vale,{\r} a ver, ¿qué\Nhacemos?
+Dialogue: 0,0:00:35.21,0:00:35.23,Sub,,0,0,0,{\pos(720,1144)}Vale, {\c&H00FC84C0&\fscx108\fscy108}a{\r} ver, ¿qué\Nhacemos?
+Dialogue: 0,0:00:35.23,0:00:35.67,Sub,,0,0,0,{\pos(720,1144)}Vale, a {\c&H00FC84C0&\fscx108\fscy108}ver,{\r} ¿qué\Nhacemos?
+Dialogue: 0,0:00:35.67,0:00:36.75,Sub,,0,0,0,{\pos(720,1144)}Vale, a ver, {\c&H00FC84C0&\fscx108\fscy108}¿qué{\r}\Nhacemos?
+Dialogue: 0,0:00:36.75,0:00:37.63,Sub,,0,0,0,{\pos(720,1144)}Vale, a ver, ¿qué\N{\c&H00FC84C0&\fscx108\fscy108}hacemos?{\r}
+Dialogue: 0,0:00:37.63,0:00:37.89,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Ah,{\r} ¿qué se puede así\Ncon
+Dialogue: 0,0:00:37.89,0:00:37.95,Sub,,0,0,0,{\pos(720,1144)}Ah, {\c&H00FC84C0&\fscx108\fscy108}¿qué{\r} se puede así\Ncon
+Dialogue: 0,0:00:37.95,0:00:38.09,Sub,,0,0,0,{\pos(720,1144)}Ah, ¿qué {\c&H00FC84C0&\fscx108\fscy108}se{\r} puede así\Ncon
+Dialogue: 0,0:00:38.09,0:00:38.19,Sub,,0,0,0,{\pos(720,1144)}Ah, ¿qué se {\c&H00FC84C0&\fscx108\fscy108}puede{\r} así\Ncon
+Dialogue: 0,0:00:38.19,0:00:38.39,Sub,,0,0,0,{\pos(720,1144)}Ah, ¿qué se puede {\c&H00FC84C0&\fscx108\fscy108}así{\r}\Ncon
+Dialogue: 0,0:00:38.39,0:00:38.51,Sub,,0,0,0,{\pos(720,1144)}Ah, ¿qué se puede así\N{\c&H00FC84C0&\fscx108\fscy108}con{\r}
+Dialogue: 0,0:00:38.51,0:00:41.35,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}los...{\r} No, ¿tienes otra\Ncosa?
+Dialogue: 0,0:00:41.35,0:00:41.91,Sub,,0,0,0,{\pos(720,1144)}los... {\c&H00FC84C0&\fscx108\fscy108}No,{\r} ¿tienes otra\Ncosa?
+Dialogue: 0,0:00:41.91,0:00:42.47,Sub,,0,0,0,{\pos(720,1144)}los... No, {\c&H00FC84C0&\fscx108\fscy108}¿tienes{\r} otra\Ncosa?
+Dialogue: 0,0:00:42.47,0:00:42.53,Sub,,0,0,0,{\pos(720,1144)}los... No, ¿tienes {\c&H00FC84C0&\fscx108\fscy108}otra{\r}\Ncosa?
+Dialogue: 0,0:00:42.53,0:00:42.99,Sub,,0,0,0,{\pos(720,1144)}los... No, ¿tienes otra\N{\c&H00FC84C0&\fscx108\fscy108}cosa?{\r}
+Dialogue: 0,0:00:42.99,0:00:43.27,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Toma{\r} el zonajero!
+Dialogue: 0,0:00:43.27,0:00:43.47,Sub,,0,0,0,{\pos(720,1144)}¡Toma {\c&H00FC84C0&\fscx108\fscy108}el{\r} zonajero!
+Dialogue: 0,0:00:43.47,0:00:45.09,Sub,,0,0,0,{\pos(720,1144)}¡Toma el {\c&H00FC84C0&\fscx108\fscy108}zonajero!{\r}
+Dialogue: 0,0:00:45.09,0:00:45.45,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Mira{\r} qué bonito!
+Dialogue: 0,0:00:45.45,0:00:45.75,Sub,,0,0,0,{\pos(720,1144)}¡Mira {\c&H00FC84C0&\fscx108\fscy108}qué{\r} bonito!
+Dialogue: 0,0:00:45.75,0:00:48.17,Sub,,0,0,0,{\pos(720,1144)}¡Mira qué {\c&H00FC84C0&\fscx108\fscy108}bonito!{\r}
+Dialogue: 0,0:00:48.17,0:00:48.59,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}¡Como{\r} no te calles!
+Dialogue: 0,0:00:48.59,0:00:48.87,Sub,,0,0,0,{\pos(720,1144)}¡Como {\c&H00FC84C0&\fscx108\fscy108}no{\r} te calles!
+Dialogue: 0,0:00:48.87,0:00:49.09,Sub,,0,0,0,{\pos(720,1144)}¡Como no {\c&H00FC84C0&\fscx108\fscy108}te{\r} calles!
+Dialogue: 0,0:00:49.09,0:00:50.35,Sub,,0,0,0,{\pos(720,1144)}¡Como no te {\c&H00FC84C0&\fscx108\fscy108}calles!{\r}

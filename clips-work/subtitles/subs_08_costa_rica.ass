@@ -1,0 +1,216 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.08,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}lo{\r} que sea, que no suele
+Dialogue: 0,0:00:00.08,0:00:00.22,Sub,,0,0,0,{\pos(720,1144)}lo {\c&H00FC84C0&\fscx108\fscy108}que{\r} sea, que no suele
+Dialogue: 0,0:00:00.22,0:00:00.44,Sub,,0,0,0,{\pos(720,1144)}lo que {\c&H00FC84C0&\fscx108\fscy108}sea,{\r} que no suele
+Dialogue: 0,0:00:00.44,0:00:00.52,Sub,,0,0,0,{\pos(720,1144)}lo que sea, {\c&H00FC84C0&\fscx108\fscy108}que{\r} no suele
+Dialogue: 0,0:00:00.52,0:00:00.62,Sub,,0,0,0,{\pos(720,1144)}lo que sea, que {\c&H00FC84C0&\fscx108\fscy108}no{\r} suele
+Dialogue: 0,0:00:00.62,0:00:00.82,Sub,,0,0,0,{\pos(720,1144)}lo que sea, que no {\c&H00FC84C0&\fscx108\fscy108}suele{\r}
+Dialogue: 0,0:00:00.82,0:00:01.36,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}pasarme,{\r} porque aún\Nno me conoce,
+Dialogue: 0,0:00:01.36,0:00:01.62,Sub,,0,0,0,{\pos(720,1144)}pasarme, {\c&H00FC84C0&\fscx108\fscy108}porque{\r} aún\Nno me conoce,
+Dialogue: 0,0:00:01.62,0:00:02.20,Sub,,0,0,0,{\pos(720,1144)}pasarme, porque {\c&H00FC84C0&\fscx108\fscy108}aún{\r}\Nno me conoce,
+Dialogue: 0,0:00:02.20,0:00:02.30,Sub,,0,0,0,{\pos(720,1144)}pasarme, porque aún\N{\c&H00FC84C0&\fscx108\fscy108}no{\r} me conoce,
+Dialogue: 0,0:00:02.30,0:00:02.38,Sub,,0,0,0,{\pos(720,1144)}pasarme, porque aún\Nno {\c&H00FC84C0&\fscx108\fscy108}me{\r} conoce,
+Dialogue: 0,0:00:02.38,0:00:03.08,Sub,,0,0,0,{\pos(720,1144)}pasarme, porque aún\Nno me {\c&H00FC84C0&\fscx108\fscy108}conoce,{\r}
+Dialogue: 0,0:00:03.08,0:00:04.12,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}y{\r} tal, pero imagínate\Nque se da
+Dialogue: 0,0:00:04.12,0:00:04.30,Sub,,0,0,0,{\pos(720,1144)}y {\c&H00FC84C0&\fscx108\fscy108}tal,{\r} pero imagínate\Nque se da
+Dialogue: 0,0:00:04.30,0:00:04.84,Sub,,0,0,0,{\pos(720,1144)}y tal, {\c&H00FC84C0&\fscx108\fscy108}pero{\r} imagínate\Nque se da
+Dialogue: 0,0:00:04.84,0:00:05.00,Sub,,0,0,0,{\pos(720,1144)}y tal, pero {\c&H00FC84C0&\fscx108\fscy108}imagínate{\r}\Nque se da
+Dialogue: 0,0:00:05.00,0:00:05.12,Sub,,0,0,0,{\pos(720,1144)}y tal, pero imagínate\N{\c&H00FC84C0&\fscx108\fscy108}que{\r} se da
+Dialogue: 0,0:00:05.12,0:00:05.20,Sub,,0,0,0,{\pos(720,1144)}y tal, pero imagínate\Nque {\c&H00FC84C0&\fscx108\fscy108}se{\r} da
+Dialogue: 0,0:00:05.20,0:00:05.28,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}la{\r} situación y es un\Npoco
+Dialogue: 0,0:00:05.28,0:00:05.60,Sub,,0,0,0,{\pos(720,1144)}la {\c&H00FC84C0&\fscx108\fscy108}situación{\r} y es un\Npoco
+Dialogue: 0,0:00:05.60,0:00:05.90,Sub,,0,0,0,{\pos(720,1144)}la situación {\c&H00FC84C0&\fscx108\fscy108}y{\r} es un\Npoco
+Dialogue: 0,0:00:05.90,0:00:05.98,Sub,,0,0,0,{\pos(720,1144)}la situación y {\c&H00FC84C0&\fscx108\fscy108}es{\r} un\Npoco
+Dialogue: 0,0:00:05.98,0:00:06.12,Sub,,0,0,0,{\pos(720,1144)}la situación y es {\c&H00FC84C0&\fscx108\fscy108}un{\r}\Npoco
+Dialogue: 0,0:00:06.12,0:00:06.28,Sub,,0,0,0,{\pos(720,1144)}la situación y es un\N{\c&H00FC84C0&\fscx108\fscy108}poco{\r}
+Dialogue: 0,0:00:06.28,0:00:06.62,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}incómodo{\r} porque estás\Nsiempre en el
+Dialogue: 0,0:00:06.62,0:00:06.80,Sub,,0,0,0,{\pos(720,1144)}incómodo {\c&H00FC84C0&\fscx108\fscy108}porque{\r} estás\Nsiempre en el
+Dialogue: 0,0:00:06.80,0:00:06.98,Sub,,0,0,0,{\pos(720,1144)}incómodo porque {\c&H00FC84C0&\fscx108\fscy108}estás{\r}\Nsiempre en el
+Dialogue: 0,0:00:06.98,0:00:07.40,Sub,,0,0,0,{\pos(720,1144)}incómodo porque estás\N{\c&H00FC84C0&\fscx108\fscy108}siempre{\r} en el
+Dialogue: 0,0:00:07.40,0:00:07.52,Sub,,0,0,0,{\pos(720,1144)}incómodo porque estás\Nsiempre {\c&H00FC84C0&\fscx108\fscy108}en{\r} el
+Dialogue: 0,0:00:07.52,0:00:07.60,Sub,,0,0,0,{\pos(720,1144)}incómodo porque estás\Nsiempre en {\c&H00FC84C0&\fscx108\fscy108}el{\r}
+Dialogue: 0,0:00:07.60,0:00:07.78,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}mismo{\r} barco, porque sé\Nque hay
+Dialogue: 0,0:00:07.78,0:00:08.30,Sub,,0,0,0,{\pos(720,1144)}mismo {\c&H00FC84C0&\fscx108\fscy108}barco,{\r} porque sé\Nque hay
+Dialogue: 0,0:00:08.30,0:00:08.86,Sub,,0,0,0,{\pos(720,1144)}mismo barco, {\c&H00FC84C0&\fscx108\fscy108}porque{\r} sé\Nque hay
+Dialogue: 0,0:00:08.86,0:00:08.98,Sub,,0,0,0,{\pos(720,1144)}mismo barco, porque {\c&H00FC84C0&\fscx108\fscy108}sé{\r}\Nque hay
+Dialogue: 0,0:00:08.98,0:00:09.06,Sub,,0,0,0,{\pos(720,1144)}mismo barco, porque sé\N{\c&H00FC84C0&\fscx108\fscy108}que{\r} hay
+Dialogue: 0,0:00:09.06,0:00:09.14,Sub,,0,0,0,{\pos(720,1144)}mismo barco, porque sé\Nque {\c&H00FC84C0&\fscx108\fscy108}hay{\r}
+Dialogue: 0,0:00:09.14,0:00:09.34,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}barcos{\r} gigantes, no lo\Nsé, en
+Dialogue: 0,0:00:09.34,0:00:10.04,Sub,,0,0,0,{\pos(720,1144)}barcos {\c&H00FC84C0&\fscx108\fscy108}gigantes,{\r} no lo\Nsé, en
+Dialogue: 0,0:00:10.04,0:00:10.22,Sub,,0,0,0,{\pos(720,1144)}barcos gigantes, {\c&H00FC84C0&\fscx108\fscy108}no{\r} lo\Nsé, en
+Dialogue: 0,0:00:10.22,0:00:10.32,Sub,,0,0,0,{\pos(720,1144)}barcos gigantes, no {\c&H00FC84C0&\fscx108\fscy108}lo{\r}\Nsé, en
+Dialogue: 0,0:00:10.32,0:00:10.68,Sub,,0,0,0,{\pos(720,1144)}barcos gigantes, no lo\N{\c&H00FC84C0&\fscx108\fscy108}sé,{\r} en
+Dialogue: 0,0:00:10.68,0:00:10.82,Sub,,0,0,0,{\pos(720,1144)}barcos gigantes, no lo\Nsé, {\c&H00FC84C0&\fscx108\fscy108}en{\r}
+Dialogue: 0,0:00:10.82,0:00:10.96,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}ese{\r} aspecto mejor me\Nda un
+Dialogue: 0,0:00:10.96,0:00:11.30,Sub,,0,0,0,{\pos(720,1144)}ese {\c&H00FC84C0&\fscx108\fscy108}aspecto{\r} mejor me\Nda un
+Dialogue: 0,0:00:11.30,0:00:11.54,Sub,,0,0,0,{\pos(720,1144)}ese aspecto {\c&H00FC84C0&\fscx108\fscy108}mejor{\r} me\Nda un
+Dialogue: 0,0:00:11.54,0:00:11.72,Sub,,0,0,0,{\pos(720,1144)}ese aspecto mejor {\c&H00FC84C0&\fscx108\fscy108}me{\r}\Nda un
+Dialogue: 0,0:00:11.72,0:00:11.74,Sub,,0,0,0,{\pos(720,1144)}ese aspecto mejor me\N{\c&H00FC84C0&\fscx108\fscy108}da{\r} un
+Dialogue: 0,0:00:11.74,0:00:11.82,Sub,,0,0,0,{\pos(720,1144)}ese aspecto mejor me\Nda {\c&H00FC84C0&\fscx108\fscy108}un{\r}
+Dialogue: 0,0:00:11.82,0:00:11.96,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}poco{\r} más de reparo,\Ntampoco me
+Dialogue: 0,0:00:11.96,0:00:12.12,Sub,,0,0,0,{\pos(720,1144)}poco {\c&H00FC84C0&\fscx108\fscy108}más{\r} de reparo,\Ntampoco me
+Dialogue: 0,0:00:12.12,0:00:12.22,Sub,,0,0,0,{\pos(720,1144)}poco más {\c&H00FC84C0&\fscx108\fscy108}de{\r} reparo,\Ntampoco me
+Dialogue: 0,0:00:12.22,0:00:12.54,Sub,,0,0,0,{\pos(720,1144)}poco más de {\c&H00FC84C0&\fscx108\fscy108}reparo,{\r}\Ntampoco me
+Dialogue: 0,0:00:12.54,0:00:12.78,Sub,,0,0,0,{\pos(720,1144)}poco más de reparo,\N{\c&H00FC84C0&\fscx108\fscy108}tampoco{\r} me
+Dialogue: 0,0:00:12.78,0:00:12.96,Sub,,0,0,0,{\pos(720,1144)}poco más de reparo,\Ntampoco {\c&H00FC84C0&\fscx108\fscy108}me{\r}
+Dialogue: 0,0:00:12.96,0:00:14.22,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}importaría,{\r} pero sí que\Nes, no me
+Dialogue: 0,0:00:14.22,0:00:14.36,Sub,,0,0,0,{\pos(720,1144)}importaría, {\c&H00FC84C0&\fscx108\fscy108}pero{\r} sí que\Nes, no me
+Dialogue: 0,0:00:14.36,0:00:14.52,Sub,,0,0,0,{\pos(720,1144)}importaría, pero {\c&H00FC84C0&\fscx108\fscy108}sí{\r} que\Nes, no me
+Dialogue: 0,0:00:14.52,0:00:14.64,Sub,,0,0,0,{\pos(720,1144)}importaría, pero sí {\c&H00FC84C0&\fscx108\fscy108}que{\r}\Nes, no me
+Dialogue: 0,0:00:14.64,0:00:15.14,Sub,,0,0,0,{\pos(720,1144)}importaría, pero sí que\N{\c&H00FC84C0&\fscx108\fscy108}es,{\r} no me
+Dialogue: 0,0:00:15.14,0:00:15.38,Sub,,0,0,0,{\pos(720,1144)}importaría, pero sí que\Nes, {\c&H00FC84C0&\fscx108\fscy108}no{\r} me
+Dialogue: 0,0:00:15.38,0:00:15.50,Sub,,0,0,0,{\pos(720,1144)}importaría, pero sí que\Nes, no {\c&H00FC84C0&\fscx108\fscy108}me{\r}
+Dialogue: 0,0:00:15.50,0:00:15.58,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}he{\r} sido tan, hay que\Npensar
+Dialogue: 0,0:00:15.58,0:00:15.68,Sub,,0,0,0,{\pos(720,1144)}he {\c&H00FC84C0&\fscx108\fscy108}sido{\r} tan, hay que\Npensar
+Dialogue: 0,0:00:15.68,0:00:16.04,Sub,,0,0,0,{\pos(720,1144)}he sido {\c&H00FC84C0&\fscx108\fscy108}tan,{\r} hay que\Npensar
+Dialogue: 0,0:00:16.04,0:00:16.18,Sub,,0,0,0,{\pos(720,1144)}he sido tan, {\c&H00FC84C0&\fscx108\fscy108}hay{\r} que\Npensar
+Dialogue: 0,0:00:16.18,0:00:16.28,Sub,,0,0,0,{\pos(720,1144)}he sido tan, hay {\c&H00FC84C0&\fscx108\fscy108}que{\r}\Npensar
+Dialogue: 0,0:00:16.28,0:00:16.54,Sub,,0,0,0,{\pos(720,1144)}he sido tan, hay que\N{\c&H00FC84C0&\fscx108\fscy108}pensar{\r}
+Dialogue: 0,0:00:16.54,0:00:16.70,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}que{\r} no me sentiría tan\Nincómodo
+Dialogue: 0,0:00:16.70,0:00:16.80,Sub,,0,0,0,{\pos(720,1144)}que {\c&H00FC84C0&\fscx108\fscy108}no{\r} me sentiría tan\Nincómodo
+Dialogue: 0,0:00:16.80,0:00:16.90,Sub,,0,0,0,{\pos(720,1144)}que no {\c&H00FC84C0&\fscx108\fscy108}me{\r} sentiría tan\Nincómodo
+Dialogue: 0,0:00:16.90,0:00:17.22,Sub,,0,0,0,{\pos(720,1144)}que no me {\c&H00FC84C0&\fscx108\fscy108}sentiría{\r} tan\Nincómodo
+Dialogue: 0,0:00:17.22,0:00:17.36,Sub,,0,0,0,{\pos(720,1144)}que no me sentiría {\c&H00FC84C0&\fscx108\fscy108}tan{\r}\Nincómodo
+Dialogue: 0,0:00:17.36,0:00:17.68,Sub,,0,0,0,{\pos(720,1144)}que no me sentiría tan\N{\c&H00FC84C0&\fscx108\fscy108}incómodo{\r}
+Dialogue: 0,0:00:17.68,0:00:18.74,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}pues,{\r} con tanta gente,\Nvoy a
+Dialogue: 0,0:00:18.74,0:00:18.96,Sub,,0,0,0,{\pos(720,1144)}pues, {\c&H00FC84C0&\fscx108\fscy108}con{\r} tanta gente,\Nvoy a
+Dialogue: 0,0:00:18.96,0:00:19.16,Sub,,0,0,0,{\pos(720,1144)}pues, con {\c&H00FC84C0&\fscx108\fscy108}tanta{\r} gente,\Nvoy a
+Dialogue: 0,0:00:19.16,0:00:19.66,Sub,,0,0,0,{\pos(720,1144)}pues, con tanta {\c&H00FC84C0&\fscx108\fscy108}gente,{\r}\Nvoy a
+Dialogue: 0,0:00:19.66,0:00:19.84,Sub,,0,0,0,{\pos(720,1144)}pues, con tanta gente,\N{\c&H00FC84C0&\fscx108\fscy108}voy{\r} a
+Dialogue: 0,0:00:19.84,0:00:19.94,Sub,,0,0,0,{\pos(720,1144)}pues, con tanta gente,\Nvoy {\c&H00FC84C0&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:19.94,0:00:20.02,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}la{\r} piscina del barco, a\Nlo
+Dialogue: 0,0:00:20.02,0:00:20.32,Sub,,0,0,0,{\pos(720,1144)}la {\c&H00FC84C0&\fscx108\fscy108}piscina{\r} del barco, a\Nlo
+Dialogue: 0,0:00:20.32,0:00:20.50,Sub,,0,0,0,{\pos(720,1144)}la piscina {\c&H00FC84C0&\fscx108\fscy108}del{\r} barco, a\Nlo
+Dialogue: 0,0:00:20.50,0:00:20.92,Sub,,0,0,0,{\pos(720,1144)}la piscina del {\c&H00FC84C0&\fscx108\fscy108}barco,{\r} a\Nlo
+Dialogue: 0,0:00:20.92,0:00:21.00,Sub,,0,0,0,{\pos(720,1144)}la piscina del barco, {\c&H00FC84C0&\fscx108\fscy108}a{\r}\Nlo
+Dialogue: 0,0:00:21.00,0:00:21.08,Sub,,0,0,0,{\pos(720,1144)}la piscina del barco, a\N{\c&H00FC84C0&\fscx108\fscy108}lo{\r}
+Dialogue: 0,0:00:21.08,0:00:21.24,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}mejor{\r} esté ahí en\Nbañador o
+Dialogue: 0,0:00:21.24,0:00:21.46,Sub,,0,0,0,{\pos(720,1144)}mejor {\c&H00FC84C0&\fscx108\fscy108}esté{\r} ahí en\Nbañador o
+Dialogue: 0,0:00:21.46,0:00:21.76,Sub,,0,0,0,{\pos(720,1144)}mejor esté {\c&H00FC84C0&\fscx108\fscy108}ahí{\r} en\Nbañador o
+Dialogue: 0,0:00:21.76,0:00:22.02,Sub,,0,0,0,{\pos(720,1144)}mejor esté ahí {\c&H00FC84C0&\fscx108\fscy108}en{\r}\Nbañador o
+Dialogue: 0,0:00:22.02,0:00:22.32,Sub,,0,0,0,{\pos(720,1144)}mejor esté ahí en\N{\c&H00FC84C0&\fscx108\fscy108}bañador{\r} o
+Dialogue: 0,0:00:22.32,0:00:22.46,Sub,,0,0,0,{\pos(720,1144)}mejor esté ahí en\Nbañador {\c&H00FC84C0&\fscx108\fscy108}o{\r}
+Dialogue: 0,0:00:22.46,0:00:22.54,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}lo{\r} que sea y ya me
+Dialogue: 0,0:00:22.54,0:00:22.64,Sub,,0,0,0,{\pos(720,1144)}lo {\c&H00FC84C0&\fscx108\fscy108}que{\r} sea y ya me
+Dialogue: 0,0:00:22.64,0:00:22.92,Sub,,0,0,0,{\pos(720,1144)}lo que {\c&H00FC84C0&\fscx108\fscy108}sea{\r} y ya me
+Dialogue: 0,0:00:22.92,0:00:23.28,Sub,,0,0,0,{\pos(720,1144)}lo que sea {\c&H00FC84C0&\fscx108\fscy108}y{\r} ya me
+Dialogue: 0,0:00:23.28,0:00:23.42,Sub,,0,0,0,{\pos(720,1144)}lo que sea y {\c&H00FC84C0&\fscx108\fscy108}ya{\r} me
+Dialogue: 0,0:00:23.42,0:00:23.86,Sub,,0,0,0,{\pos(720,1144)}lo que sea y ya {\c&H00FC84C0&\fscx108\fscy108}me{\r}
+Dialogue: 0,0:00:23.86,0:00:24.00,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}siento{\r} un poco más\Ncuidido, esto
+Dialogue: 0,0:00:24.00,0:00:24.16,Sub,,0,0,0,{\pos(720,1144)}siento {\c&H00FC84C0&\fscx108\fscy108}un{\r} poco más\Ncuidido, esto
+Dialogue: 0,0:00:24.16,0:00:24.28,Sub,,0,0,0,{\pos(720,1144)}siento un {\c&H00FC84C0&\fscx108\fscy108}poco{\r} más\Ncuidido, esto
+Dialogue: 0,0:00:24.28,0:00:24.44,Sub,,0,0,0,{\pos(720,1144)}siento un poco {\c&H00FC84C0&\fscx108\fscy108}más{\r}\Ncuidido, esto
+Dialogue: 0,0:00:24.44,0:00:24.80,Sub,,0,0,0,{\pos(720,1144)}siento un poco más\N{\c&H00FC84C0&\fscx108\fscy108}cuidido,{\r} esto
+Dialogue: 0,0:00:24.80,0:00:24.90,Sub,,0,0,0,{\pos(720,1144)}siento un poco más\Ncuidido, {\c&H00FC84C0&\fscx108\fscy108}esto{\r}
+Dialogue: 0,0:00:24.90,0:00:25.00,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}me{\r} pasó un poco en\NCosta
+Dialogue: 0,0:00:25.00,0:00:25.18,Sub,,0,0,0,{\pos(720,1144)}me {\c&H00FC84C0&\fscx108\fscy108}pasó{\r} un poco en\NCosta
+Dialogue: 0,0:00:25.18,0:00:25.32,Sub,,0,0,0,{\pos(720,1144)}me pasó {\c&H00FC84C0&\fscx108\fscy108}un{\r} poco en\NCosta
+Dialogue: 0,0:00:25.32,0:00:25.50,Sub,,0,0,0,{\pos(720,1144)}me pasó un {\c&H00FC84C0&\fscx108\fscy108}poco{\r} en\NCosta
+Dialogue: 0,0:00:25.50,0:00:25.88,Sub,,0,0,0,{\pos(720,1144)}me pasó un poco {\c&H00FC84C0&\fscx108\fscy108}en{\r}\NCosta
+Dialogue: 0,0:00:25.88,0:00:26.72,Sub,,0,0,0,{\pos(720,1144)}me pasó un poco en\N{\c&H00FC84C0&\fscx108\fscy108}Costa{\r}
+Dialogue: 0,0:00:26.72,0:00:27.90,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Rica,{\r} Costa Rica, me\Nencantaba lo
+Dialogue: 0,0:00:27.90,0:00:28.80,Sub,,0,0,0,{\pos(720,1144)}Rica, {\c&H00FC84C0&\fscx108\fscy108}Costa{\r} Rica, me\Nencantaba lo
+Dialogue: 0,0:00:28.80,0:00:29.08,Sub,,0,0,0,{\pos(720,1144)}Rica, Costa {\c&H00FC84C0&\fscx108\fscy108}Rica,{\r} me\Nencantaba lo
+Dialogue: 0,0:00:29.08,0:00:29.24,Sub,,0,0,0,{\pos(720,1144)}Rica, Costa Rica, {\c&H00FC84C0&\fscx108\fscy108}me{\r}\Nencantaba lo
+Dialogue: 0,0:00:29.24,0:00:29.70,Sub,,0,0,0,{\pos(720,1144)}Rica, Costa Rica, me\N{\c&H00FC84C0&\fscx108\fscy108}encantaba{\r} lo
+Dialogue: 0,0:00:29.70,0:00:29.88,Sub,,0,0,0,{\pos(720,1144)}Rica, Costa Rica, me\Nencantaba {\c&H00FC84C0&\fscx108\fscy108}lo{\r}
+Dialogue: 0,0:00:29.88,0:00:30.00,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}que{\r} pasa que Costa\NRica por
+Dialogue: 0,0:00:30.00,0:00:30.22,Sub,,0,0,0,{\pos(720,1144)}que {\c&H00FC84C0&\fscx108\fscy108}pasa{\r} que Costa\NRica por
+Dialogue: 0,0:00:30.22,0:00:30.44,Sub,,0,0,0,{\pos(720,1144)}que pasa {\c&H00FC84C0&\fscx108\fscy108}que{\r} Costa\NRica por
+Dialogue: 0,0:00:30.44,0:00:30.82,Sub,,0,0,0,{\pos(720,1144)}que pasa que {\c&H00FC84C0&\fscx108\fscy108}Costa{\r}\NRica por
+Dialogue: 0,0:00:30.82,0:00:31.12,Sub,,0,0,0,{\pos(720,1144)}que pasa que Costa\N{\c&H00FC84C0&\fscx108\fscy108}Rica{\r} por
+Dialogue: 0,0:00:31.12,0:00:31.44,Sub,,0,0,0,{\pos(720,1144)}que pasa que Costa\NRica {\c&H00FC84C0&\fscx108\fscy108}por{\r}
+Dialogue: 0,0:00:31.44,0:00:31.60,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}lo{\r} que sea me\Nconocieron mil
+Dialogue: 0,0:00:31.60,0:00:31.72,Sub,,0,0,0,{\pos(720,1144)}lo {\c&H00FC84C0&\fscx108\fscy108}que{\r} sea me\Nconocieron mil
+Dialogue: 0,0:00:31.72,0:00:32.00,Sub,,0,0,0,{\pos(720,1144)}lo que {\c&H00FC84C0&\fscx108\fscy108}sea{\r} me\Nconocieron mil
+Dialogue: 0,0:00:32.00,0:00:33.08,Sub,,0,0,0,{\pos(720,1144)}lo que sea {\c&H00FC84C0&\fscx108\fscy108}me{\r}\Nconocieron mil
+Dialogue: 0,0:00:33.08,0:00:33.58,Sub,,0,0,0,{\pos(720,1144)}lo que sea me\N{\c&H00FC84C0&\fscx108\fscy108}conocieron{\r} mil
+Dialogue: 0,0:00:33.58,0:00:34.20,Sub,,0,0,0,{\pos(720,1144)}lo que sea me\Nconocieron {\c&H00FC84C0&\fscx108\fscy108}mil{\r}
+Dialogue: 0,0:00:34.20,0:00:34.44,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}veces{\r} más pero cuando\Ndigo mil
+Dialogue: 0,0:00:34.44,0:00:34.72,Sub,,0,0,0,{\pos(720,1144)}veces {\c&H00FC84C0&\fscx108\fscy108}más{\r} pero cuando\Ndigo mil
+Dialogue: 0,0:00:34.72,0:00:35.06,Sub,,0,0,0,{\pos(720,1144)}veces más {\c&H00FC84C0&\fscx108\fscy108}pero{\r} cuando\Ndigo mil
+Dialogue: 0,0:00:35.06,0:00:35.46,Sub,,0,0,0,{\pos(720,1144)}veces más pero {\c&H00FC84C0&\fscx108\fscy108}cuando{\r}\Ndigo mil
+Dialogue: 0,0:00:35.46,0:00:35.60,Sub,,0,0,0,{\pos(720,1144)}veces más pero cuando\N{\c&H00FC84C0&\fscx108\fscy108}digo{\r} mil
+Dialogue: 0,0:00:35.60,0:00:35.82,Sub,,0,0,0,{\pos(720,1144)}veces más pero cuando\Ndigo {\c&H00FC84C0&\fscx108\fscy108}mil{\r}
+Dialogue: 0,0:00:35.82,0:00:36.06,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}veces{\r} más es dos mil\Nveces
+Dialogue: 0,0:00:36.06,0:00:36.28,Sub,,0,0,0,{\pos(720,1144)}veces {\c&H00FC84C0&\fscx108\fscy108}más{\r} es dos mil\Nveces
+Dialogue: 0,0:00:36.28,0:00:36.52,Sub,,0,0,0,{\pos(720,1144)}veces más {\c&H00FC84C0&\fscx108\fscy108}es{\r} dos mil\Nveces
+Dialogue: 0,0:00:36.52,0:00:37.16,Sub,,0,0,0,{\pos(720,1144)}veces más es {\c&H00FC84C0&\fscx108\fscy108}dos{\r} mil\Nveces
+Dialogue: 0,0:00:37.16,0:00:37.40,Sub,,0,0,0,{\pos(720,1144)}veces más es dos {\c&H00FC84C0&\fscx108\fscy108}mil{\r}\Nveces
+Dialogue: 0,0:00:37.40,0:00:37.64,Sub,,0,0,0,{\pos(720,1144)}veces más es dos mil\N{\c&H00FC84C0&\fscx108\fscy108}veces{\r}
+Dialogue: 0,0:00:37.64,0:00:37.88,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}más{\r} que en España me\Nhice
+Dialogue: 0,0:00:37.88,0:00:38.06,Sub,,0,0,0,{\pos(720,1144)}más {\c&H00FC84C0&\fscx108\fscy108}que{\r} en España me\Nhice
+Dialogue: 0,0:00:38.06,0:00:38.14,Sub,,0,0,0,{\pos(720,1144)}más que {\c&H00FC84C0&\fscx108\fscy108}en{\r} España me\Nhice
+Dialogue: 0,0:00:38.14,0:00:38.62,Sub,,0,0,0,{\pos(720,1144)}más que en {\c&H00FC84C0&\fscx108\fscy108}España{\r} me\Nhice
+Dialogue: 0,0:00:38.62,0:00:39.66,Sub,,0,0,0,{\pos(720,1144)}más que en España {\c&H00FC84C0&\fscx108\fscy108}me{\r}\Nhice
+Dialogue: 0,0:00:39.66,0:00:39.84,Sub,,0,0,0,{\pos(720,1144)}más que en España me\N{\c&H00FC84C0&\fscx108\fscy108}hice{\r}
+Dialogue: 0,0:00:39.84,0:00:40.20,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}fotos{\r} con casi todo el\Nhotel
+Dialogue: 0,0:00:40.20,0:00:40.58,Sub,,0,0,0,{\pos(720,1144)}fotos {\c&H00FC84C0&\fscx108\fscy108}con{\r} casi todo el\Nhotel
+Dialogue: 0,0:00:40.58,0:00:40.82,Sub,,0,0,0,{\pos(720,1144)}fotos con {\c&H00FC84C0&\fscx108\fscy108}casi{\r} todo el\Nhotel
+Dialogue: 0,0:00:40.82,0:00:41.14,Sub,,0,0,0,{\pos(720,1144)}fotos con casi {\c&H00FC84C0&\fscx108\fscy108}todo{\r} el\Nhotel
+Dialogue: 0,0:00:41.14,0:00:41.26,Sub,,0,0,0,{\pos(720,1144)}fotos con casi todo {\c&H00FC84C0&\fscx108\fscy108}el{\r}\Nhotel
+Dialogue: 0,0:00:41.26,0:00:41.40,Sub,,0,0,0,{\pos(720,1144)}fotos con casi todo el\N{\c&H00FC84C0&\fscx108\fscy108}hotel{\r}
+Dialogue: 0,0:00:41.40,0:00:41.54,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}donde{\r} estaba me daba\Ncoraje ir
+Dialogue: 0,0:00:41.54,0:00:41.86,Sub,,0,0,0,{\pos(720,1144)}donde {\c&H00FC84C0&\fscx108\fscy108}estaba{\r} me daba\Ncoraje ir
+Dialogue: 0,0:00:41.86,0:00:42.22,Sub,,0,0,0,{\pos(720,1144)}donde estaba {\c&H00FC84C0&\fscx108\fscy108}me{\r} daba\Ncoraje ir
+Dialogue: 0,0:00:42.22,0:00:42.38,Sub,,0,0,0,{\pos(720,1144)}donde estaba me {\c&H00FC84C0&\fscx108\fscy108}daba{\r}\Ncoraje ir
+Dialogue: 0,0:00:42.38,0:00:42.88,Sub,,0,0,0,{\pos(720,1144)}donde estaba me daba\N{\c&H00FC84C0&\fscx108\fscy108}coraje{\r} ir
+Dialogue: 0,0:00:42.88,0:00:43.12,Sub,,0,0,0,{\pos(720,1144)}donde estaba me daba\Ncoraje {\c&H00FC84C0&\fscx108\fscy108}ir{\r}
+Dialogue: 0,0:00:43.12,0:00:43.28,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}a{\r} decir yo que sé estoy
+Dialogue: 0,0:00:43.28,0:00:43.46,Sub,,0,0,0,{\pos(720,1144)}a {\c&H00FC84C0&\fscx108\fscy108}decir{\r} yo que sé estoy
+Dialogue: 0,0:00:43.46,0:00:44.58,Sub,,0,0,0,{\pos(720,1144)}a decir {\c&H00FC84C0&\fscx108\fscy108}yo{\r} que sé estoy
+Dialogue: 0,0:00:44.58,0:00:44.68,Sub,,0,0,0,{\pos(720,1144)}a decir yo {\c&H00FC84C0&\fscx108\fscy108}que{\r} sé estoy
+Dialogue: 0,0:00:44.68,0:00:44.78,Sub,,0,0,0,{\pos(720,1144)}a decir yo que {\c&H00FC84C0&\fscx108\fscy108}sé{\r} estoy
+Dialogue: 0,0:00:44.78,0:00:45.08,Sub,,0,0,0,{\pos(720,1144)}a decir yo que sé {\c&H00FC84C0&\fscx108\fscy108}estoy{\r}
+Dialogue: 0,0:00:45.08,0:00:45.20,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}de{\r} vacación estaba con\Nparganetal y
+Dialogue: 0,0:00:45.20,0:00:45.54,Sub,,0,0,0,{\pos(720,1144)}de {\c&H00FC84C0&\fscx108\fscy108}vacación{\r} estaba con\Nparganetal y
+Dialogue: 0,0:00:45.54,0:00:45.82,Sub,,0,0,0,{\pos(720,1144)}de vacación {\c&H00FC84C0&\fscx108\fscy108}estaba{\r} con\Nparganetal y
+Dialogue: 0,0:00:45.82,0:00:46.04,Sub,,0,0,0,{\pos(720,1144)}de vacación estaba {\c&H00FC84C0&\fscx108\fscy108}con{\r}\Nparganetal y
+Dialogue: 0,0:00:46.04,0:00:46.42,Sub,,0,0,0,{\pos(720,1144)}de vacación estaba con\N{\c&H00FC84C0&\fscx108\fscy108}parganetal{\r} y
+Dialogue: 0,0:00:46.42,0:00:46.78,Sub,,0,0,0,{\pos(720,1144)}de vacación estaba con\Nparganetal {\c&H00FC84C0&\fscx108\fscy108}y{\r}
+Dialogue: 0,0:00:46.78,0:00:46.90,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}me{\r} daba esta cosa\Ntomarme una
+Dialogue: 0,0:00:46.90,0:00:47.02,Sub,,0,0,0,{\pos(720,1144)}me {\c&H00FC84C0&\fscx108\fscy108}daba{\r} esta cosa\Ntomarme una
+Dialogue: 0,0:00:47.02,0:00:47.18,Sub,,0,0,0,{\pos(720,1144)}me daba {\c&H00FC84C0&\fscx108\fscy108}esta{\r} cosa\Ntomarme una
+Dialogue: 0,0:00:47.18,0:00:47.36,Sub,,0,0,0,{\pos(720,1144)}me daba esta {\c&H00FC84C0&\fscx108\fscy108}cosa{\r}\Ntomarme una
+Dialogue: 0,0:00:47.36,0:00:47.78,Sub,,0,0,0,{\pos(720,1144)}me daba esta cosa\N{\c&H00FC84C0&\fscx108\fscy108}tomarme{\r} una
+Dialogue: 0,0:00:47.78,0:00:47.86,Sub,,0,0,0,{\pos(720,1144)}me daba esta cosa\Ntomarme {\c&H00FC84C0&\fscx108\fscy108}una{\r}
+Dialogue: 0,0:00:47.86,0:00:48.92,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}copa{\r} o dos tres copitas\Nque
+Dialogue: 0,0:00:48.92,0:00:49.30,Sub,,0,0,0,{\pos(720,1144)}copa {\c&H00FC84C0&\fscx108\fscy108}o{\r} dos tres copitas\Nque
+Dialogue: 0,0:00:49.30,0:00:49.76,Sub,,0,0,0,{\pos(720,1144)}copa o {\c&H00FC84C0&\fscx108\fscy108}dos{\r} tres copitas\Nque
+Dialogue: 0,0:00:49.76,0:00:49.98,Sub,,0,0,0,{\pos(720,1144)}copa o dos {\c&H00FC84C0&\fscx108\fscy108}tres{\r} copitas\Nque
+Dialogue: 0,0:00:49.98,0:00:50.44,Sub,,0,0,0,{\pos(720,1144)}copa o dos tres {\c&H00FC84C0&\fscx108\fscy108}copitas{\r}\Nque
+Dialogue: 0,0:00:50.44,0:00:50.72,Sub,,0,0,0,{\pos(720,1144)}copa o dos tres copitas\N{\c&H00FC84C0&\fscx108\fscy108}que{\r}
+Dialogue: 0,0:00:50.72,0:00:51.02,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}digas{\r} oye no me quiero\Nponer
+Dialogue: 0,0:00:51.02,0:00:51.26,Sub,,0,0,0,{\pos(720,1144)}digas {\c&H00FC84C0&\fscx108\fscy108}oye{\r} no me quiero\Nponer
+Dialogue: 0,0:00:51.26,0:00:51.44,Sub,,0,0,0,{\pos(720,1144)}digas oye {\c&H00FC84C0&\fscx108\fscy108}no{\r} me quiero\Nponer
+Dialogue: 0,0:00:51.44,0:00:51.54,Sub,,0,0,0,{\pos(720,1144)}digas oye no {\c&H00FC84C0&\fscx108\fscy108}me{\r} quiero\Nponer
+Dialogue: 0,0:00:51.54,0:00:51.72,Sub,,0,0,0,{\pos(720,1144)}digas oye no me {\c&H00FC84C0&\fscx108\fscy108}quiero{\r}\Nponer
+Dialogue: 0,0:00:51.72,0:00:51.96,Sub,,0,0,0,{\pos(720,1144)}digas oye no me quiero\N{\c&H00FC84C0&\fscx108\fscy108}poner{\r}
+Dialogue: 0,0:00:51.96,0:00:53.06,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}simplemente{\r} por hecho\Nde no quiero
+Dialogue: 0,0:00:53.06,0:00:53.36,Sub,,0,0,0,{\pos(720,1144)}simplemente {\c&H00FC84C0&\fscx108\fscy108}por{\r} hecho\Nde no quiero
+Dialogue: 0,0:00:53.36,0:00:53.52,Sub,,0,0,0,{\pos(720,1144)}simplemente por {\c&H00FC84C0&\fscx108\fscy108}hecho{\r}\Nde no quiero
+Dialogue: 0,0:00:53.52,0:00:53.68,Sub,,0,0,0,{\pos(720,1144)}simplemente por hecho\N{\c&H00FC84C0&\fscx108\fscy108}de{\r} no quiero
+Dialogue: 0,0:00:53.68,0:00:53.82,Sub,,0,0,0,{\pos(720,1144)}simplemente por hecho\Nde {\c&H00FC84C0&\fscx108\fscy108}no{\r} quiero
+Dialogue: 0,0:00:53.82,0:00:54.00,Sub,,0,0,0,{\pos(720,1144)}simplemente por hecho\Nde no {\c&H00FC84C0&\fscx108\fscy108}quiero{\r}
+Dialogue: 0,0:00:54.00,0:00:54.38,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}estar{\r} en un estado un\Npoco
+Dialogue: 0,0:00:54.38,0:00:55.02,Sub,,0,0,0,{\pos(720,1144)}estar {\c&H00FC84C0&\fscx108\fscy108}en{\r} un estado un\Npoco
+Dialogue: 0,0:00:55.02,0:00:55.20,Sub,,0,0,0,{\pos(720,1144)}estar en {\c&H00FC84C0&\fscx108\fscy108}un{\r} estado un\Npoco
+Dialogue: 0,0:00:55.20,0:00:55.46,Sub,,0,0,0,{\pos(720,1144)}estar en un {\c&H00FC84C0&\fscx108\fscy108}estado{\r} un\Npoco
+Dialogue: 0,0:00:55.46,0:00:56.66,Sub,,0,0,0,{\pos(720,1144)}estar en un estado {\c&H00FC84C0&\fscx108\fscy108}un{\r}\Npoco
+Dialogue: 0,0:00:56.66,0:00:56.84,Sub,,0,0,0,{\pos(720,1144)}estar en un estado un\N{\c&H00FC84C0&\fscx108\fscy108}poco{\r}
+Dialogue: 0,0:00:56.84,0:00:57.96,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}contentillo{\r} o\Nborrachillo.
+Dialogue: 0,0:00:57.96,0:00:58.28,Sub,,0,0,0,{\pos(720,1144)}contentillo {\c&H00FC84C0&\fscx108\fscy108}o{\r}\Nborrachillo.
+Dialogue: 0,0:00:58.28,0:00:59.66,Sub,,0,0,0,{\pos(720,1144)}contentillo o\N{\c&H00FC84C0&\fscx108\fscy108}borrachillo.{\r}

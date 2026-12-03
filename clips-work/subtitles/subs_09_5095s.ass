@@ -1,0 +1,170 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Barlow Black Italic,112,&H00F755A8,&H00F755A8,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.84,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}capítulo{\r} 4 después
+Dialogue: 0,0:00:00.84,0:00:01.38,Sub,,0,0,0,{\pos(720,1144)}capítulo {\c&H00FC84C0&\fscx108\fscy108}4{\r} después
+Dialogue: 0,0:00:01.38,0:00:03.24,Sub,,0,0,0,{\pos(720,1144)}capítulo 4 {\c&H00FC84C0&\fscx108\fscy108}después{\r}
+Dialogue: 0,0:00:03.24,0:00:03.56,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}de{\r} tanto tiempo, aquí\Nestamos.
+Dialogue: 0,0:00:03.56,0:00:03.80,Sub,,0,0,0,{\pos(720,1144)}de {\c&H00FC84C0&\fscx108\fscy108}tanto{\r} tiempo, aquí\Nestamos.
+Dialogue: 0,0:00:03.80,0:00:04.42,Sub,,0,0,0,{\pos(720,1144)}de tanto {\c&H00FC84C0&\fscx108\fscy108}tiempo,{\r} aquí\Nestamos.
+Dialogue: 0,0:00:04.42,0:00:04.68,Sub,,0,0,0,{\pos(720,1144)}de tanto tiempo, {\c&H00FC84C0&\fscx108\fscy108}aquí{\r}\Nestamos.
+Dialogue: 0,0:00:04.68,0:00:05.38,Sub,,0,0,0,{\pos(720,1144)}de tanto tiempo, aquí\N{\c&H00FC84C0&\fscx108\fscy108}estamos.{\r}
+Dialogue: 0,0:00:05.38,0:00:05.78,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Viva{\r} Vice City.
+Dialogue: 0,0:00:05.78,0:00:06.02,Sub,,0,0,0,{\pos(720,1144)}Viva {\c&H00FC84C0&\fscx108\fscy108}Vice{\r} City.
+Dialogue: 0,0:00:06.02,0:00:06.76,Sub,,0,0,0,{\pos(720,1144)}Viva Vice {\c&H00FC84C0&\fscx108\fscy108}City.{\r}
+Dialogue: 0,0:00:06.76,0:00:07.34,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Viva{\r} Vice City. Wow\Nque
+Dialogue: 0,0:00:07.34,0:00:08.28,Sub,,0,0,0,{\pos(720,1144)}Viva {\c&H00FC84C0&\fscx108\fscy108}Vice{\r} City. Wow\Nque
+Dialogue: 0,0:00:08.28,0:00:09.22,Sub,,0,0,0,{\pos(720,1144)}Viva Vice {\c&H00FC84C0&\fscx108\fscy108}City.{\r} Wow\Nque
+Dialogue: 0,0:00:09.22,0:00:09.74,Sub,,0,0,0,{\pos(720,1144)}Viva Vice City. {\c&H00FC84C0&\fscx108\fscy108}Wow{\r}\Nque
+Dialogue: 0,0:00:09.74,0:00:10.14,Sub,,0,0,0,{\pos(720,1144)}Viva Vice City. Wow\N{\c&H00FC84C0&\fscx108\fscy108}que{\r}
+Dialogue: 0,0:00:10.14,0:00:10.62,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}comienzo{\r} de día, que\Ncomienzo de
+Dialogue: 0,0:00:10.62,0:00:10.76,Sub,,0,0,0,{\pos(720,1144)}comienzo {\c&H00FC84C0&\fscx108\fscy108}de{\r} día, que\Ncomienzo de
+Dialogue: 0,0:00:10.76,0:00:11.22,Sub,,0,0,0,{\pos(720,1144)}comienzo de {\c&H00FC84C0&\fscx108\fscy108}día,{\r} que\Ncomienzo de
+Dialogue: 0,0:00:11.22,0:00:11.38,Sub,,0,0,0,{\pos(720,1144)}comienzo de día, {\c&H00FC84C0&\fscx108\fscy108}que{\r}\Ncomienzo de
+Dialogue: 0,0:00:11.38,0:00:11.88,Sub,,0,0,0,{\pos(720,1144)}comienzo de día, que\N{\c&H00FC84C0&\fscx108\fscy108}comienzo{\r} de
+Dialogue: 0,0:00:11.88,0:00:12.02,Sub,,0,0,0,{\pos(720,1144)}comienzo de día, que\Ncomienzo {\c&H00FC84C0&\fscx108\fscy108}de{\r}
+Dialogue: 0,0:00:12.02,0:00:14.24,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}día.{\r} Oh hot dog, Vice\NCity baby.
+Dialogue: 0,0:00:14.24,0:00:14.52,Sub,,0,0,0,{\pos(720,1144)}día. {\c&H00FC84C0&\fscx108\fscy108}Oh{\r} hot dog, Vice\NCity baby.
+Dialogue: 0,0:00:14.52,0:00:14.90,Sub,,0,0,0,{\pos(720,1144)}día. Oh {\c&H00FC84C0&\fscx108\fscy108}hot{\r} dog, Vice\NCity baby.
+Dialogue: 0,0:00:14.90,0:00:15.70,Sub,,0,0,0,{\pos(720,1144)}día. Oh hot {\c&H00FC84C0&\fscx108\fscy108}dog,{\r} Vice\NCity baby.
+Dialogue: 0,0:00:15.70,0:00:16.18,Sub,,0,0,0,{\pos(720,1144)}día. Oh hot dog, {\c&H00FC84C0&\fscx108\fscy108}Vice{\r}\NCity baby.
+Dialogue: 0,0:00:16.18,0:00:16.48,Sub,,0,0,0,{\pos(720,1144)}día. Oh hot dog, Vice\N{\c&H00FC84C0&\fscx108\fscy108}City{\r} baby.
+Dialogue: 0,0:00:16.48,0:00:17.56,Sub,,0,0,0,{\pos(720,1144)}día. Oh hot dog, Vice\NCity {\c&H00FC84C0&\fscx108\fscy108}baby.{\r}
+Dialogue: 0,0:00:17.56,0:00:17.76,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Tienes{\r} tu armario de\Nnuevas prendas
+Dialogue: 0,0:00:17.76,0:00:17.86,Sub,,0,0,0,{\pos(720,1144)}Tienes {\c&H00FC84C0&\fscx108\fscy108}tu{\r} armario de\Nnuevas prendas
+Dialogue: 0,0:00:17.86,0:00:18.04,Sub,,0,0,0,{\pos(720,1144)}Tienes tu {\c&H00FC84C0&\fscx108\fscy108}armario{\r} de\Nnuevas prendas
+Dialogue: 0,0:00:18.04,0:00:18.16,Sub,,0,0,0,{\pos(720,1144)}Tienes tu armario {\c&H00FC84C0&\fscx108\fscy108}de{\r}\Nnuevas prendas
+Dialogue: 0,0:00:18.16,0:00:18.30,Sub,,0,0,0,{\pos(720,1144)}Tienes tu armario de\N{\c&H00FC84C0&\fscx108\fscy108}nuevas{\r} prendas
+Dialogue: 0,0:00:18.30,0:00:18.70,Sub,,0,0,0,{\pos(720,1144)}Tienes tu armario de\Nnuevas {\c&H00FC84C0&\fscx108\fscy108}prendas{\r}
+Dialogue: 0,0:00:18.70,0:00:18.88,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}de{\r} la última inteligencia\Nademás de
+Dialogue: 0,0:00:18.88,0:00:18.96,Sub,,0,0,0,{\pos(720,1144)}de {\c&H00FC84C0&\fscx108\fscy108}la{\r} última inteligencia\Nademás de
+Dialogue: 0,0:00:18.96,0:00:19.42,Sub,,0,0,0,{\pos(720,1144)}de la {\c&H00FC84C0&\fscx108\fscy108}última{\r} inteligencia\Nademás de
+Dialogue: 0,0:00:19.42,0:00:19.94,Sub,,0,0,0,{\pos(720,1144)}de la última {\c&H00FC84C0&\fscx108\fscy108}inteligencia{\r}\Nademás de
+Dialogue: 0,0:00:19.94,0:00:20.26,Sub,,0,0,0,{\pos(720,1144)}de la última inteligencia\N{\c&H00FC84C0&\fscx108\fscy108}además{\r} de
+Dialogue: 0,0:00:20.26,0:00:20.40,Sub,,0,0,0,{\pos(720,1144)}de la última inteligencia\Nademás {\c&H00FC84C0&\fscx108\fscy108}de{\r}
+Dialogue: 0,0:00:20.40,0:00:20.46,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}una{\r} embarcación\Ndisponible en el hotel
+Dialogue: 0,0:00:20.46,0:00:20.96,Sub,,0,0,0,{\pos(720,1144)}una {\c&H00FC84C0&\fscx108\fscy108}embarcación{\r}\Ndisponible en el hotel
+Dialogue: 0,0:00:20.96,0:00:21.44,Sub,,0,0,0,{\pos(720,1144)}una embarcación\N{\c&H00FC84C0&\fscx108\fscy108}disponible{\r} en el hotel
+Dialogue: 0,0:00:21.44,0:00:21.56,Sub,,0,0,0,{\pos(720,1144)}una embarcación\Ndisponible {\c&H00FC84C0&\fscx108\fscy108}en{\r} el hotel
+Dialogue: 0,0:00:21.56,0:00:21.64,Sub,,0,0,0,{\pos(720,1144)}una embarcación\Ndisponible en {\c&H00FC84C0&\fscx108\fscy108}el{\r} hotel
+Dialogue: 0,0:00:21.64,0:00:21.84,Sub,,0,0,0,{\pos(720,1144)}una embarcación\Ndisponible en el {\c&H00FC84C0&\fscx108\fscy108}hotel{\r}
+Dialogue: 0,0:00:21.84,0:00:23.70,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Y.{\r} Y. Enhorabuena se\Nha probado tu
+Dialogue: 0,0:00:23.70,0:00:24.96,Sub,,0,0,0,{\pos(720,1144)}Y. {\c&H00FC84C0&\fscx108\fscy108}Y.{\r} Enhorabuena se\Nha probado tu
+Dialogue: 0,0:00:24.96,0:00:25.48,Sub,,0,0,0,{\pos(720,1144)}Y. Y. {\c&H00FC84C0&\fscx108\fscy108}Enhorabuena{\r} se\Nha probado tu
+Dialogue: 0,0:00:25.48,0:00:25.66,Sub,,0,0,0,{\pos(720,1144)}Y. Y. Enhorabuena {\c&H00FC84C0&\fscx108\fscy108}se{\r}\Nha probado tu
+Dialogue: 0,0:00:25.66,0:00:25.70,Sub,,0,0,0,{\pos(720,1144)}Y. Y. Enhorabuena se\N{\c&H00FC84C0&\fscx108\fscy108}ha{\r} probado tu
+Dialogue: 0,0:00:25.70,0:00:25.96,Sub,,0,0,0,{\pos(720,1144)}Y. Y. Enhorabuena se\Nha {\c&H00FC84C0&\fscx108\fscy108}probado{\r} tu
+Dialogue: 0,0:00:25.96,0:00:26.08,Sub,,0,0,0,{\pos(720,1144)}Y. Y. Enhorabuena se\Nha probado {\c&H00FC84C0&\fscx108\fscy108}tu{\r}
+Dialogue: 0,0:00:26.08,0:00:26.28,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}acceso{\r} a la cuenta de\Ngente
+Dialogue: 0,0:00:26.28,0:00:26.44,Sub,,0,0,0,{\pos(720,1144)}acceso {\c&H00FC84C0&\fscx108\fscy108}a{\r} la cuenta de\Ngente
+Dialogue: 0,0:00:26.44,0:00:26.48,Sub,,0,0,0,{\pos(720,1144)}acceso a {\c&H00FC84C0&\fscx108\fscy108}la{\r} cuenta de\Ngente
+Dialogue: 0,0:00:26.48,0:00:26.72,Sub,,0,0,0,{\pos(720,1144)}acceso a la {\c&H00FC84C0&\fscx108\fscy108}cuenta{\r} de\Ngente
+Dialogue: 0,0:00:26.72,0:00:27.24,Sub,,0,0,0,{\pos(720,1144)}acceso a la cuenta {\c&H00FC84C0&\fscx108\fscy108}de{\r}\Ngente
+Dialogue: 0,0:00:27.24,0:00:27.56,Sub,,0,0,0,{\pos(720,1144)}acceso a la cuenta de\N{\c&H00FC84C0&\fscx108\fscy108}gente{\r}
+Dialogue: 0,0:00:27.56,0:00:27.86,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}con{\r} mucho dinero. Hay\Nnuevo diseño
+Dialogue: 0,0:00:27.86,0:00:28.22,Sub,,0,0,0,{\pos(720,1144)}con {\c&H00FC84C0&\fscx108\fscy108}mucho{\r} dinero. Hay\Nnuevo diseño
+Dialogue: 0,0:00:28.22,0:00:28.84,Sub,,0,0,0,{\pos(720,1144)}con mucho {\c&H00FC84C0&\fscx108\fscy108}dinero.{\r} Hay\Nnuevo diseño
+Dialogue: 0,0:00:28.84,0:00:29.02,Sub,,0,0,0,{\pos(720,1144)}con mucho dinero. {\c&H00FC84C0&\fscx108\fscy108}Hay{\r}\Nnuevo diseño
+Dialogue: 0,0:00:29.02,0:00:29.18,Sub,,0,0,0,{\pos(720,1144)}con mucho dinero. Hay\N{\c&H00FC84C0&\fscx108\fscy108}nuevo{\r} diseño
+Dialogue: 0,0:00:29.18,0:00:29.50,Sub,,0,0,0,{\pos(720,1144)}con mucho dinero. Hay\Nnuevo {\c&H00FC84C0&\fscx108\fscy108}diseño{\r}
+Dialogue: 0,0:00:29.50,0:00:29.62,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}de{\r} tatuajes disponibles\Nen la mayoría
+Dialogue: 0,0:00:29.62,0:00:29.92,Sub,,0,0,0,{\pos(720,1144)}de {\c&H00FC84C0&\fscx108\fscy108}tatuajes{\r} disponibles\Nen la mayoría
+Dialogue: 0,0:00:29.92,0:00:30.42,Sub,,0,0,0,{\pos(720,1144)}de tatuajes {\c&H00FC84C0&\fscx108\fscy108}disponibles{\r}\Nen la mayoría
+Dialogue: 0,0:00:30.42,0:00:30.56,Sub,,0,0,0,{\pos(720,1144)}de tatuajes disponibles\N{\c&H00FC84C0&\fscx108\fscy108}en{\r} la mayoría
+Dialogue: 0,0:00:30.56,0:00:30.60,Sub,,0,0,0,{\pos(720,1144)}de tatuajes disponibles\Nen {\c&H00FC84C0&\fscx108\fscy108}la{\r} mayoría
+Dialogue: 0,0:00:30.60,0:00:30.80,Sub,,0,0,0,{\pos(720,1144)}de tatuajes disponibles\Nen la {\c&H00FC84C0&\fscx108\fscy108}mayoría{\r}
+Dialogue: 0,0:00:30.80,0:00:30.94,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}de{\r} los estudios.
+Dialogue: 0,0:00:30.94,0:00:31.02,Sub,,0,0,0,{\pos(720,1144)}de {\c&H00FC84C0&\fscx108\fscy108}los{\r} estudios.
+Dialogue: 0,0:00:31.02,0:00:32.10,Sub,,0,0,0,{\pos(720,1144)}de los {\c&H00FC84C0&\fscx108\fscy108}estudios.{\r}
+Dialogue: 0,0:00:32.10,0:00:32.72,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Wow,{\r} wow, wow, wow,\Nwow, hui,
+Dialogue: 0,0:00:32.72,0:00:32.76,Sub,,0,0,0,{\pos(720,1144)}Wow, {\c&H00FC84C0&\fscx108\fscy108}wow,{\r} wow, wow,\Nwow, hui,
+Dialogue: 0,0:00:32.76,0:00:33.14,Sub,,0,0,0,{\pos(720,1144)}Wow, wow, {\c&H00FC84C0&\fscx108\fscy108}wow,{\r} wow,\Nwow, hui,
+Dialogue: 0,0:00:33.14,0:00:33.28,Sub,,0,0,0,{\pos(720,1144)}Wow, wow, wow, {\c&H00FC84C0&\fscx108\fscy108}wow,{\r}\Nwow, hui,
+Dialogue: 0,0:00:33.28,0:00:33.42,Sub,,0,0,0,{\pos(720,1144)}Wow, wow, wow, wow,\N{\c&H00FC84C0&\fscx108\fscy108}wow,{\r} hui,
+Dialogue: 0,0:00:33.42,0:00:33.98,Sub,,0,0,0,{\pos(720,1144)}Wow, wow, wow, wow,\Nwow, {\c&H00FC84C0&\fscx108\fscy108}hui,{\r}
+Dialogue: 0,0:00:33.98,0:00:34.14,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}hui,{\r} hui, hui, guá.
+Dialogue: 0,0:00:34.14,0:00:34.20,Sub,,0,0,0,{\pos(720,1144)}hui, {\c&H00FC84C0&\fscx108\fscy108}hui,{\r} hui, guá.
+Dialogue: 0,0:00:34.20,0:00:34.42,Sub,,0,0,0,{\pos(720,1144)}hui, hui, {\c&H00FC84C0&\fscx108\fscy108}hui,{\r} guá.
+Dialogue: 0,0:00:34.42,0:00:35.16,Sub,,0,0,0,{\pos(720,1144)}hui, hui, hui, {\c&H00FC84C0&\fscx108\fscy108}guá.{\r}
+Dialogue: 0,0:00:35.16,0:00:35.86,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Chicos,{\r} un nuevo\Nhombre apareció.
+Dialogue: 0,0:00:35.86,0:00:36.88,Sub,,0,0,0,{\pos(720,1144)}Chicos, {\c&H00FC84C0&\fscx108\fscy108}un{\r} nuevo\Nhombre apareció.
+Dialogue: 0,0:00:36.88,0:00:37.20,Sub,,0,0,0,{\pos(720,1144)}Chicos, un {\c&H00FC84C0&\fscx108\fscy108}nuevo{\r}\Nhombre apareció.
+Dialogue: 0,0:00:37.20,0:00:37.62,Sub,,0,0,0,{\pos(720,1144)}Chicos, un nuevo\N{\c&H00FC84C0&\fscx108\fscy108}hombre{\r} apareció.
+Dialogue: 0,0:00:37.62,0:00:38.66,Sub,,0,0,0,{\pos(720,1144)}Chicos, un nuevo\Nhombre {\c&H00FC84C0&\fscx108\fscy108}apareció.{\r}
+Dialogue: 0,0:00:38.66,0:00:38.78,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Voy{\r} a guardar la\Npartida donde
+Dialogue: 0,0:00:38.78,0:00:38.90,Sub,,0,0,0,{\pos(720,1144)}Voy {\c&H00FC84C0&\fscx108\fscy108}a{\r} guardar la\Npartida donde
+Dialogue: 0,0:00:38.90,0:00:39.20,Sub,,0,0,0,{\pos(720,1144)}Voy a {\c&H00FC84C0&\fscx108\fscy108}guardar{\r} la\Npartida donde
+Dialogue: 0,0:00:39.20,0:00:39.32,Sub,,0,0,0,{\pos(720,1144)}Voy a guardar {\c&H00FC84C0&\fscx108\fscy108}la{\r}\Npartida donde
+Dialogue: 0,0:00:39.32,0:00:39.66,Sub,,0,0,0,{\pos(720,1144)}Voy a guardar la\N{\c&H00FC84C0&\fscx108\fscy108}partida{\r} donde
+Dialogue: 0,0:00:39.66,0:00:40.06,Sub,,0,0,0,{\pos(720,1144)}Voy a guardar la\Npartida {\c&H00FC84C0&\fscx108\fscy108}donde{\r}
+Dialogue: 0,0:00:40.06,0:00:40.44,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}en{\r} la casa del Conde\Nvoy
+Dialogue: 0,0:00:40.44,0:00:40.54,Sub,,0,0,0,{\pos(720,1144)}en {\c&H00FC84C0&\fscx108\fscy108}la{\r} casa del Conde\Nvoy
+Dialogue: 0,0:00:40.54,0:00:40.68,Sub,,0,0,0,{\pos(720,1144)}en la {\c&H00FC84C0&\fscx108\fscy108}casa{\r} del Conde\Nvoy
+Dialogue: 0,0:00:40.68,0:00:40.86,Sub,,0,0,0,{\pos(720,1144)}en la casa {\c&H00FC84C0&\fscx108\fscy108}del{\r} Conde\Nvoy
+Dialogue: 0,0:00:40.86,0:00:41.12,Sub,,0,0,0,{\pos(720,1144)}en la casa del {\c&H00FC84C0&\fscx108\fscy108}Conde{\r}\Nvoy
+Dialogue: 0,0:00:41.12,0:00:41.44,Sub,,0,0,0,{\pos(720,1144)}en la casa del Conde\N{\c&H00FC84C0&\fscx108\fscy108}voy{\r}
+Dialogue: 0,0:00:41.44,0:00:41.62,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}a{\r} bajar aquí y voy a
+Dialogue: 0,0:00:41.62,0:00:41.96,Sub,,0,0,0,{\pos(720,1144)}a {\c&H00FC84C0&\fscx108\fscy108}bajar{\r} aquí y voy a
+Dialogue: 0,0:00:41.96,0:00:42.26,Sub,,0,0,0,{\pos(720,1144)}a bajar {\c&H00FC84C0&\fscx108\fscy108}aquí{\r} y voy a
+Dialogue: 0,0:00:42.26,0:00:43.30,Sub,,0,0,0,{\pos(720,1144)}a bajar aquí {\c&H00FC84C0&\fscx108\fscy108}y{\r} voy a
+Dialogue: 0,0:00:43.30,0:00:43.46,Sub,,0,0,0,{\pos(720,1144)}a bajar aquí y {\c&H00FC84C0&\fscx108\fscy108}voy{\r} a
+Dialogue: 0,0:00:43.46,0:00:43.60,Sub,,0,0,0,{\pos(720,1144)}a bajar aquí y voy {\c&H00FC84C0&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:43.60,0:00:43.90,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}cargar{\r} la penúltima e\Nintentar
+Dialogue: 0,0:00:43.90,0:00:44.24,Sub,,0,0,0,{\pos(720,1144)}cargar {\c&H00FC84C0&\fscx108\fscy108}la{\r} penúltima e\Nintentar
+Dialogue: 0,0:00:44.24,0:00:45.54,Sub,,0,0,0,{\pos(720,1144)}cargar la {\c&H00FC84C0&\fscx108\fscy108}penúltima{\r} e\Nintentar
+Dialogue: 0,0:00:45.54,0:00:46.26,Sub,,0,0,0,{\pos(720,1144)}cargar la penúltima {\c&H00FC84C0&\fscx108\fscy108}e{\r}\Nintentar
+Dialogue: 0,0:00:46.26,0:00:46.80,Sub,,0,0,0,{\pos(720,1144)}cargar la penúltima e\N{\c&H00FC84C0&\fscx108\fscy108}intentar{\r}
+Dialogue: 0,0:00:46.80,0:00:49.06,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}hacerlo{\r} perfecto.
+Dialogue: 0,0:00:49.06,0:00:50.82,Sub,,0,0,0,{\pos(720,1144)}hacerlo {\c&H00FC84C0&\fscx108\fscy108}perfecto.{\r}
+Dialogue: 0,0:00:50.82,0:00:51.32,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}El{\r} atraco perfecto.
+Dialogue: 0,0:00:51.32,0:00:51.82,Sub,,0,0,0,{\pos(720,1144)}El {\c&H00FC84C0&\fscx108\fscy108}atraco{\r} perfecto.
+Dialogue: 0,0:00:51.82,0:00:54.26,Sub,,0,0,0,{\pos(720,1144)}El atraco {\c&H00FC84C0&\fscx108\fscy108}perfecto.{\r}
+Dialogue: 0,0:00:54.26,0:00:54.86,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Podremos{\r} hacerlo.
+Dialogue: 0,0:00:54.86,0:00:56.16,Sub,,0,0,0,{\pos(720,1144)}Podremos {\c&H00FC84C0&\fscx108\fscy108}hacerlo.{\r}
+Dialogue: 0,0:00:56.16,0:00:56.68,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Lo{\r} voy a intentar\Nchicos.
+Dialogue: 0,0:00:56.68,0:00:56.82,Sub,,0,0,0,{\pos(720,1144)}Lo {\c&H00FC84C0&\fscx108\fscy108}voy{\r} a intentar\Nchicos.
+Dialogue: 0,0:00:56.82,0:00:56.88,Sub,,0,0,0,{\pos(720,1144)}Lo voy {\c&H00FC84C0&\fscx108\fscy108}a{\r} intentar\Nchicos.
+Dialogue: 0,0:00:56.88,0:00:57.10,Sub,,0,0,0,{\pos(720,1144)}Lo voy a {\c&H00FC84C0&\fscx108\fscy108}intentar{\r}\Nchicos.
+Dialogue: 0,0:00:57.10,0:00:58.40,Sub,,0,0,0,{\pos(720,1144)}Lo voy a intentar\N{\c&H00FC84C0&\fscx108\fscy108}chicos.{\r}
+Dialogue: 0,0:00:58.40,0:00:58.60,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}Ya{\r} sabemos que\Nestamos en nuestra
+Dialogue: 0,0:00:58.60,0:00:58.90,Sub,,0,0,0,{\pos(720,1144)}Ya {\c&H00FC84C0&\fscx108\fscy108}sabemos{\r} que\Nestamos en nuestra
+Dialogue: 0,0:00:58.90,0:00:59.14,Sub,,0,0,0,{\pos(720,1144)}Ya sabemos {\c&H00FC84C0&\fscx108\fscy108}que{\r}\Nestamos en nuestra
+Dialogue: 0,0:00:59.14,0:00:59.40,Sub,,0,0,0,{\pos(720,1144)}Ya sabemos que\N{\c&H00FC84C0&\fscx108\fscy108}estamos{\r} en nuestra
+Dialogue: 0,0:00:59.40,0:01:00.10,Sub,,0,0,0,{\pos(720,1144)}Ya sabemos que\Nestamos {\c&H00FC84C0&\fscx108\fscy108}en{\r} nuestra
+Dialogue: 0,0:01:00.10,0:01:00.44,Sub,,0,0,0,{\pos(720,1144)}Ya sabemos que\Nestamos en {\c&H00FC84C0&\fscx108\fscy108}nuestra{\r}
+Dialogue: 0,0:01:00.44,0:01:00.70,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}nueva{\r} habitación con\Nuna vida lujosa,
+Dialogue: 0,0:01:00.70,0:01:01.36,Sub,,0,0,0,{\pos(720,1144)}nueva {\c&H00FC84C0&\fscx108\fscy108}habitación{\r} con\Nuna vida lujosa,
+Dialogue: 0,0:01:01.36,0:01:01.90,Sub,,0,0,0,{\pos(720,1144)}nueva habitación {\c&H00FC84C0&\fscx108\fscy108}con{\r}\Nuna vida lujosa,
+Dialogue: 0,0:01:01.90,0:01:02.02,Sub,,0,0,0,{\pos(720,1144)}nueva habitación con\N{\c&H00FC84C0&\fscx108\fscy108}una{\r} vida lujosa,
+Dialogue: 0,0:01:02.02,0:01:02.20,Sub,,0,0,0,{\pos(720,1144)}nueva habitación con\Nuna {\c&H00FC84C0&\fscx108\fscy108}vida{\r} lujosa,
+Dialogue: 0,0:01:02.20,0:01:03.16,Sub,,0,0,0,{\pos(720,1144)}nueva habitación con\Nuna vida {\c&H00FC84C0&\fscx108\fscy108}lujosa,{\r}
+Dialogue: 0,0:01:03.16,0:01:03.38,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}pero{\r} y si lo hubiésemos\Nhecho
+Dialogue: 0,0:01:03.38,0:01:04.34,Sub,,0,0,0,{\pos(720,1144)}pero {\c&H00FC84C0&\fscx108\fscy108}y{\r} si lo hubiésemos\Nhecho
+Dialogue: 0,0:01:04.34,0:01:04.48,Sub,,0,0,0,{\pos(720,1144)}pero y {\c&H00FC84C0&\fscx108\fscy108}si{\r} lo hubiésemos\Nhecho
+Dialogue: 0,0:01:04.48,0:01:04.60,Sub,,0,0,0,{\pos(720,1144)}pero y si {\c&H00FC84C0&\fscx108\fscy108}lo{\r} hubiésemos\Nhecho
+Dialogue: 0,0:01:04.60,0:01:04.96,Sub,,0,0,0,{\pos(720,1144)}pero y si lo {\c&H00FC84C0&\fscx108\fscy108}hubiésemos{\r}\Nhecho
+Dialogue: 0,0:01:04.96,0:01:05.24,Sub,,0,0,0,{\pos(720,1144)}pero y si lo hubiésemos\N{\c&H00FC84C0&\fscx108\fscy108}hecho{\r}
+Dialogue: 0,0:01:05.24,0:01:06.06,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}de{\r} la siguiente manera\Ny si
+Dialogue: 0,0:01:06.06,0:01:06.14,Sub,,0,0,0,{\pos(720,1144)}de {\c&H00FC84C0&\fscx108\fscy108}la{\r} siguiente manera\Ny si
+Dialogue: 0,0:01:06.14,0:01:06.34,Sub,,0,0,0,{\pos(720,1144)}de la {\c&H00FC84C0&\fscx108\fscy108}siguiente{\r} manera\Ny si
+Dialogue: 0,0:01:06.34,0:01:06.76,Sub,,0,0,0,{\pos(720,1144)}de la siguiente {\c&H00FC84C0&\fscx108\fscy108}manera{\r}\Ny si
+Dialogue: 0,0:01:06.76,0:01:07.18,Sub,,0,0,0,{\pos(720,1144)}de la siguiente manera\N{\c&H00FC84C0&\fscx108\fscy108}y{\r} si
+Dialogue: 0,0:01:07.18,0:01:07.30,Sub,,0,0,0,{\pos(720,1144)}de la siguiente manera\Ny {\c&H00FC84C0&\fscx108\fscy108}si{\r}
+Dialogue: 0,0:01:07.30,0:01:07.42,Sub,,0,0,0,{\pos(720,1144)}{\c&H00FC84C0&\fscx108\fscy108}en{\r} vez de nueve bolsas\Nconseguimos diez.
+Dialogue: 0,0:01:07.42,0:01:07.50,Sub,,0,0,0,{\pos(720,1144)}en {\c&H00FC84C0&\fscx108\fscy108}vez{\r} de nueve bolsas\Nconseguimos diez.
+Dialogue: 0,0:01:07.50,0:01:07.68,Sub,,0,0,0,{\pos(720,1144)}en vez {\c&H00FC84C0&\fscx108\fscy108}de{\r} nueve bolsas\Nconseguimos diez.
+Dialogue: 0,0:01:07.68,0:01:08.00,Sub,,0,0,0,{\pos(720,1144)}en vez de {\c&H00FC84C0&\fscx108\fscy108}nueve{\r} bolsas\Nconseguimos diez.
+Dialogue: 0,0:01:08.00,0:01:08.40,Sub,,0,0,0,{\pos(720,1144)}en vez de nueve {\c&H00FC84C0&\fscx108\fscy108}bolsas{\r}\Nconseguimos diez.
+Dialogue: 0,0:01:08.40,0:01:09.20,Sub,,0,0,0,{\pos(720,1144)}en vez de nueve bolsas\N{\c&H00FC84C0&\fscx108\fscy108}conseguimos{\r} diez.
+Dialogue: 0,0:01:09.20,0:01:10.04,Sub,,0,0,0,{\pos(720,1144)}en vez de nueve bolsas\Nconseguimos {\c&H00FC84C0&\fscx108\fscy108}diez.{\r}
