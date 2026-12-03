@@ -1,0 +1,66 @@
+name: Recover failed Rubius build diagnostics
+on:
+  push:
+    paths:
+      - '.github/workflows/recover_action_logs.yml'
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: GitHub Actions run ID whose failed fetch log should be summarized
+        required: true
+        default: '46993084460'
+        type: string
+permissions:
+  actions: read
+  contents: write
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TARGET_RUN_ID: ${{ inputs.run_id || '46993084460' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - name: Retrieve and redact the failed run log
+        run: |
+          gh run view "$TARGET_RUN_ID" --log > /tmp/run.log
+          python - "$TARGET_RUN_ID" /tmp/run.log <<'PY'
+          import re, sys
+          from pathlib import Path
+          run_id, log_path = sys.argv[1:]
+          text = Path(log_path).read_text(encoding='utf-8', errors='replace')
+          interesting = []
+          for line in text.splitlines():
+              if ('### Bajando #' in line or re.search(r'\bOK #\d{2}:', line)
+                  or 'ERROR descarga #' in line or 'Fallaron los segmentos:' in line
+                  or 'Process completed with exit code' in line):
+                  line = re.sub(r'https?://\S+', '[URL redactada]', line)
+                  interesting.append(line[:1200])
+          if not interesting:
+              interesting = ['No encontré líneas resumibles en el log recuperado.']
+          target = Path('scouting/2946312362/rubius_reviews') / f'failed-run-{run_id}'
+          target.mkdir(parents=True, exist_ok=True)
+          output = target / 'fetch_diagnostics.txt'
+          output.write_text(
+              f'Run {run_id}: resumen de ventanas descargadas/fallidas.\n'
+              'Se omitieron URLs para no conservar enlaces firmados.\n\n'
+              + '\n'.join(interesting) + '\n', encoding='utf-8')
+          print(f'Escrito {output} con {len(interesting)} líneas de diagnóstico.')
+          PY
+      - name: Publish the redacted diagnostics
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "scouting/2946312362/rubius_reviews/failed-run-${TARGET_RUN_ID}/fetch_diagnostics.txt"
+          git commit -m "Record redacted fetch diagnostics for Rubius run ${TARGET_RUN_ID}"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase FETCH_HEAD
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+            sleep 5
+          done
+          echo 'Failed to publish the redacted diagnostics.' >&2
+          exit 1
