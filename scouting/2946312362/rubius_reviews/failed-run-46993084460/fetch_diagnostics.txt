@@ -1,0 +1,39 @@
+Run 46993084460: resumen de ventanas descargadas/fallidas.
+Se omitieron URLs para no conservar enlaces firmados.
+
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:17:07.6113675Z ### Bajando #01: 00:18:15–00:19:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:18:23.3987023Z OK #01: 10,557,772 bytes, mean_volume -20.3 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:18:23.3987907Z ### Bajando #02: 00:21:15–00:22:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:19:36.0924100Z OK #02: 10,592,171 bytes, mean_volume -21.2 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:19:36.0924848Z ### Bajando #03: 00:27:15–00:28:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:20:28.5981963Z OK #03: 7,204,668 bytes, mean_volume -21.4 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:20:28.5982875Z ### Bajando #04: 01:18:15–01:19:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:22:47.8493475Z OK #04: 42,442,782 bytes, mean_volume -26.2 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:22:47.8494287Z ### Bajando #05: 02:00:15–02:01:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:25:13.6143584Z OK #05: 44,271,216 bytes, mean_volume -18.8 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:25:13.6144537Z ### Bajando #06: 02:05:15–02:06:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:27:24.0209268Z OK #06: 34,270,536 bytes, mean_volume -28.9 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:27:24.0210112Z ### Bajando #07: 02:10:15–02:11:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:29:28.4103475Z OK #07: 36,169,980 bytes, mean_volume -22.6 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:29:28.4104292Z ### Bajando #08: 02:21:15–02:22:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:32:33.7571215Z OK #08: 67,095,778 bytes, mean_volume -20.5 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:32:33.7573721Z ### Bajando #09: 02:36:15–02:37:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:35:00.8692886Z OK #09: 48,089,537 bytes, mean_volume -25.0 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:35:00.8693691Z ### Bajando #10: 02:44:15–02:45:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:37:15.9119317Z OK #10: 36,182,763 bytes, mean_volume -25.9 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:37:15.9120003Z ### Bajando #11: 02:58:15–02:59:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:39:37.5930005Z OK #11: 40,154,657 bytes, mean_volume -23.6 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:39:37.5930911Z ### Bajando #12: 04:03:15–04:04:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:42:32.7532048Z ### Bajando #13: 05:26:15–05:27:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:44:31.4029012Z OK #13: 32,439,995 bytes, mean_volume -23.1 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:44:31.4029629Z ### Bajando #14: 05:48:15–05:49:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:46:43.4907669Z OK #14: 46,707,076 bytes, mean_volume -20.6 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:46:43.4908361Z ### Bajando #15: 06:35:15–06:36:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:48:43.2540884Z ### Bajando #16: 06:45:15–06:46:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:51:39.5433590Z OK #16: 71,679,442 bytes, mean_volume -20.2 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:51:39.5434571Z ### Bajando #17: 06:52:15–06:53:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:54:25.7807942Z OK #17: 54,650,951 bytes, mean_volume -21.7 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:54:25.7808819Z ### Bajando #18: 07:04:15–07:05:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:56:49.0101780Z ### Bajando #19: 07:07:15–07:08:30
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:59:33.0644488Z OK #19: 60,493,531 bytes, mean_volume -19.5 dB
+build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:59:33.0714994Z ##[error]Process completed with exit code 1.
