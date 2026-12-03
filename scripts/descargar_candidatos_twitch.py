@@ -72,6 +72,8 @@ def main():
     ap.add_argument("--picos", type=Path, default=DEFAULT_PICOS)
     ap.add_argument("--salida", type=Path, default=ROOT / "trabajo" / "2946312362_fuentes")
     ap.add_argument("--top", type=int, default=19)
+    ap.add_argument("--score-order", action="store_true",
+                    help="numera candidatos por puntuación (útil para encontrar reemplazos si hay audio silenciado)")
     ap.add_argument("--dur", type=int, default=75)
     ap.add_argument("--antes", type=int, default=45)
     ap.add_argument("--separacion", type=int, default=None,
@@ -93,6 +95,11 @@ def main():
     vod_id = vid_id(a.url)
     separation = a.separacion if a.separacion is not None else a.dur + a.antes
     plan = construir_plan(picos, a.dur, a.antes, a.top, separation, a.saltar)
+    if a.score_order:
+        plan.sort(key=lambda p: (-p["puntos_chat"], p["pico"]))
+        for n, p in enumerate(plan, 1):
+            p["n"] = n
+            p["archivo"] = f"fuente_{n:02}.mp4"
     if len(plan) < a.top:
         ap.error(f"solo hay {len(plan)} picos suficientemente separados; se pidieron {a.top}")
 

@@ -45,14 +45,72 @@ jobs:
             scripts/recover_github_blobs.py
           python scripts/descargar_candidatos_twitch.py \
             'https://www.twitch.tv/videos/2946312362' \
-            --top 19 --dur 75 --antes 45 --separacion 120 --saltar 300 \
+            --top 30 --score-order --dur 75 --antes 45 --separacion 120 --saltar 300 \
             --dry-run --salida work/rubius_batch
       - name: Fetch bounded Twitch ranges and verify audio
+        id: fetch
+        continue-on-error: true
         run: |
           python scripts/fetch_rubius_sources.py \
             --plan work/rubius_batch/plan_segmentos.json \
             --salida work/rubius_batch/fuentes \
             --ffmpeg "$FFMPEG"
+      - name: Publish sanitized fetch diagnostics and stop if any candidate phase failed
+        if: always()
+        env:
+          FETCH_OUTCOME: ${{ steps.fetch.outcome }}
+        run: |
+          RUN_REVIEW="scouting/2946312362/rubius_reviews/run-${GITHUB_RUN_ID}"
+          DIAG="$RUN_REVIEW/fetch_diagnostics"
+          mkdir -p "$DIAG"
+          python - "$FETCH_OUTCOME" work/rubius_batch/fuentes "$DIAG" <<'PY'
+          import json, re, sys
+          from pathlib import Path
+          outcome, source_dir, output_dir = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3])
+          output_dir.mkdir(parents=True, exist_ok=True)
+          report = {'outcome': outcome, 'download_logs': [], 'volume_checks': []}
+          if source_dir.exists():
+              for path in sorted(source_dir.glob('candidato_*.download.log')):
+                  text = path.read_text(encoding='utf-8', errors='replace')
+                  text = re.sub(r'https?://\S+', '[URL redactada]', text)
+                  text = re.sub(r'(?i)(authorization|token|sig|signature|oauth|access_token)([=:][^&\s]+)', r'\1=[REDACTADO]', text)
+                  target = output_dir / f'{path.stem}.txt'
+                  target.write_text(text, encoding='utf-8')
+                  report['download_logs'].append(target.name)
+              for path in sorted(source_dir.glob('candidato_*.volume.log')):
+                  text = path.read_text(encoding='utf-8', errors='replace')
+                  match = re.search(r'mean_volume:\s*(-?inf|[-\d.]+)\s*dB', text, re.I)
+                  report['volume_checks'].append({
+                      'candidate': path.name.replace('.volume.log', ''),
+                      'mean_volume_db': match.group(1) if match else None,
+                  })
+              for name in ('plan_candidatos.json', 'candidatos_descartados.json'):
+                  path = source_dir.parent / name
+                  if path.is_file():
+                      (output_dir / name).write_bytes(path.read_bytes())
+          (output_dir / 'summary.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(f"Fetch outcome={outcome}; logs={len(report['download_logs'])}; "
+                f"audio checks={len(report['volume_checks'])}")
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$DIAG"
+          git commit -m "Record sanitized Rubius fetch diagnostics for run ${GITHUB_RUN_ID}"
+          PUBLISHED=0
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase FETCH_HEAD
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then PUBLISHED=1; break; fi
+            sleep 5
+          done
+          if [[ "$PUBLISHED" != '1' ]]; then
+            echo 'Failed to publish fetch diagnostics.' >&2
+            exit 1
+          fi
+          if [[ "$FETCH_OUTCOME" != 'success' ]]; then
+            echo "Fetch failed; see $DIAG for sanitized candidate logs." >&2
+            exit 1
+          fi
       - name: Transcribe and build candidate contact sheets
         run: |
           python scripts/scan_rubius_candidates.py \
@@ -117,6 +175,8 @@ jobs:
               'inicio_hms': c['inicio_hms'], 'fin_hms': c['fin_hms'],
               'archivo_final': c['archivo_final'], 'bytes': c['bytes'],
               'sha256': c['sha256'], 'qa': c['qa'],
+              'candidato_n': c.get('candidato_n'),
+              'mean_volume_db': c.get('mean_volume_db'),
               'caption_words': c['caption_words'],
           } for c in report['clips']]
           with open(out_path, 'w', encoding='utf-8') as f:
