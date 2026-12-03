@@ -1,6 +1,3 @@
-Run 46993084460: resumen de ventanas descargadas/fallidas.
-Se omitieron URLs para no conservar enlaces firmados.
-
 build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:17:07.6113675Z ### Bajando #01: 00:18:15–00:19:30
 build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:18:23.3987023Z OK #01: 10,557,772 bytes, mean_volume -20.3 dB
 build	Fetch bounded Twitch ranges and verify audio	2026-12-02T23:18:23.3987907Z ### Bajando #02: 00:21:15–00:22:30
